@@ -1,0 +1,67 @@
+# Data notes
+
+Everything in `js/data/` is generated from source files, not typed by hand. This page records
+where each number came from, what is complete, and what is still open.
+
+## Snapshot
+
+- Game version: **7.3 "The World She Loves"**, live since 2026-12-16.
+- Data snapshot date: **2026-12-24**.
+- Roster in the app: **five characters** — Flins, Mitya, Varka, Wriothesley, Neuvillette.
+- The wider game roster (128 entries = 124 characters + Traveler and Manekin pairs) is kept as a
+  light index in `js/data/roster-index.js` so team slots and lore edges can name people who do
+  not have a dossier yet.
+
+## Sources
+
+| What | Source | How it was read |
+| --- | --- | --- |
+| Patch name, date, new characters, new artifacts, new reactions | Official 7.3 update page, <https://genshin.hoyoverse.com/en/news/detail/168359> | fetched 2026-12-24 |
+| Character identity, ascension materials, talent materials, talent names | genshin-db v7.3 (package 5.2.18, "Genshin Impact v7.3 JSON data", game-file derived) | raw JSON |
+| Talent book sets, domains, entrances, days | genshin-db v7.3 (`materials`, `domains`) | raw JSON |
+| Artifact sets and set bonuses | genshin-db v7.3 (`artifacts`) | raw JSON |
+| Weapons, base ATK, substat, R1 passive | genshin-db v7.3 (`weapons`) | raw JSON |
+| Release dates | Genshin wiki roster page (fextralife), last edited 2026-12-18 | parsed from the roster table |
+| Builds, talent priority, teams, rotations | Keqing Mains quick guides (123 guides fetched) | parsed; each character keeps its guide's own "updated for" version |
+| Mitya's build and teams | Mobalytics build guide, 2026-12-21 (KQM has no guide for him yet; their TCL page says findings are not added) | transcribed by hand into `overrides.json` |
+| Lore mention edges | genshin-db v7.3 (`voiceovers`), in-game "About X" lines | parsed, line text kept |
+
+## Coverage for the five
+
+| Character | Identity + materials | Build | Teams |
+| --- | --- | --- | --- |
+| Flins | complete | verified (KQM, Luna VI) | 1 archetype, 6 comps, 8 rotations |
+| Varka | complete | verified (KQM, 7.1) | 1 archetype, 6 comps, 8 rotations |
+| Wriothesley | complete | verified (KQM, 7.0) | 4 archetypes, 15 comps, 19 rotations |
+| Neuvillette | complete | verified (KQM, Luna IV) | 6 archetypes, 29 comps, 45 rotations |
+| Mitya | complete | verified (Mobalytics, 2026-12-21) | 2 archetypes, 2 comps, 2 rotations |
+
+Lore graph: 48 nodes (28 characters, 15 factions, 5 regions) and 102 edges, of which 46 are
+`mentioned_by` edges taken from real voice lines, each carrying the line text.
+
+## What is deliberately absent
+
+- **Quest and event nodes.** No reachable source verifies quest participation per character (the
+  Genshin wiki blocks automated reads). Rather than invent "appeared in" edges, the graph ships
+  character, faction and region nodes plus mention edges, and `meta.questNodes` is 0.
+- **Portraits.** The dataset has no images. The app draws a typographic monogram per character.
+- **Anything after 2026-12-24.** Nothing later exists in this snapshot.
+- **Guessed builds.** If a character had no source, the build block stays empty and the UI marks
+  it `needs_update` instead of filling it in.
+
+## Regenerating
+
+The generators live in `tools/` and read two inputs: the genshin-db v7.3 JSON (characters,
+talents, materials, artifacts, weapons, domains, voiceovers) and `kqm-extracted.json`, the parsed
+Keqing Mains output.
+
+```bash
+python3 tools/parse_kqm.py    # rebuild kqm-extracted.json from the saved guide pages
+python3 tools/gen_data.py     # characters.js, domains.js, artifacts.js, weapons.js, roster-index.js
+python3 tools/gen_teams.py    # teams.js
+python3 tools/gen_lore.py     # lore-graph.js
+```
+
+`active.json` lists which characters get full dossiers. Add an id there and rerun the three
+`gen_*` scripts to widen the app; `overrides.json` holds hand-transcribed builds for characters
+with no Keqing Mains guide, each with its own source and date.
