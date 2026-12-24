@@ -196,6 +196,8 @@
   border-radius: var(--r-2);
   min-width: 0;
 }
+.mat__icons { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-block-end: var(--s-1); }
+.mat__icon { width: 28px; height: 28px; }
 .mat__label {
   font-family: var(--font-mono);
   font-size: 0.5625rem;

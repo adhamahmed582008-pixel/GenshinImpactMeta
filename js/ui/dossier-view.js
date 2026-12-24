@@ -6,7 +6,7 @@ import {
 } from "./character-badges-and-monograms.js";
 import { portraitImage, splashImage, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
 import { section } from "./section-headings.js";
-import { materialsCalculator } from "./materials-calculator.js";
+import { materialsCalculator, materialIcon } from "./materials-calculator.js";
 // Character dossier: identity rail, talent priority, builds, materials.
 
 
@@ -45,9 +45,16 @@ function fact(labelKey, value) {
   ]);
 }
 
+// A card for one material. The value may be a single name or a chain
+// ("A → B → C"), and each name in it gets its icon.
 function matCard(labelKey, value, sub = null, accent = false) {
   if (!value) return null;
+  const icons = String(value)
+    .split(" → ")
+    .map((name) => materialIcon(name))
+    .filter(Boolean);
   return el("div.mat" + (accent ? ".mat--accent" : ""), {}, [
+    icons.length ? el("div.mat__icons", {}, icons) : null,
     el("span.mat__label", { text: t(labelKey) }),
     el("span.mat__value", { text: value }),
     sub ? el("span.mat__sub", { text: sub }) : null

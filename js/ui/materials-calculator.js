@@ -16,8 +16,29 @@ const SLOT_LABEL = {
   burst: "dossier.slotBurst"
 };
 
+const idByName = new Map(Object.entries(materialItems).map(([id, name]) => [name, id]));
+
 function itemName(id) {
   return materialItems[id] || id;
+}
+
+/**
+ * Icon for a material, by the name the game gives it. Gem cards name the
+ * family ("Varunada Lazurite"), so those fall back to the top tier's icon.
+ * Returns null when the name is not in the catalog, and the card then shows
+ * its text alone.
+ */
+export function materialIcon(name, className = "mat__icon") {
+  if (!name) return null;
+  const id = idByName.get(name) || idByName.get(name + " Gemstone");
+  if (!id) return null;
+  return el("img" + (className ? "." + className : ""), {
+    src: "assets/material-icons/" + id + ".webp",
+    alt: "",
+    width: 28,
+    height: 28,
+    loading: "lazy"
+  });
 }
 
 // 4957500 -> "4,957,500"
