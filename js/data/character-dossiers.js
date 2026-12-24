@@ -20320,7 +20320,170 @@ export const characters = [
     "burst"
    ],
    "talentNote": null
-  }
+  },
+  "travelerElements": [
+   {
+    "element": "Anemo",
+    "talents": {
+     "normal": "Foreign Ironwind",
+     "skill": "Palm Vortex",
+     "burst": "Gust Surge"
+    },
+    "talentBooks": {
+     "set": "Freedom",
+     "domain": "Domain of Mastery: Frosted Altar",
+     "entrance": "Forsaken Rift",
+     "region": "Mondstadt",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Dvalin's Sigh",
+     "source": "Lv. 70+ Stormterror"
+    }
+   },
+   {
+    "element": "Geo",
+    "talents": {
+     "normal": "Foreign Rockblade",
+     "skill": "Starfell Sword",
+     "burst": "Wake of Earth"
+    },
+    "talentBooks": {
+     "set": "Prosperity",
+     "domain": "Domain of Mastery: Altar of Flames",
+     "entrance": "Taishan Mansion",
+     "region": "Liyue",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Tail of Boreas",
+     "source": "Lv. 70+ Wolf of the North"
+    }
+   },
+   {
+    "element": "Electro",
+    "talents": {
+     "normal": "Foreign Thundershock",
+     "skill": "Lightning Blade",
+     "burst": "Bellowing Thunder"
+    },
+    "talentBooks": {
+     "set": "Transience",
+     "domain": "Domain of Mastery: Reign of Violet",
+     "entrance": "Violet Court",
+     "region": "Inazuma",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Dragon Lord's Crown",
+     "source": "Lv. 70+ Azhdaha"
+    }
+   },
+   {
+    "element": "Dendro",
+    "talents": {
+     "normal": "Foreign Fieldcleaver",
+     "skill": "Razorgrass Blade",
+     "burst": "Surgent Manifestation"
+    },
+    "talentBooks": {
+     "set": "Admonition",
+     "domain": "Domain of Mastery: Full Moon",
+     "entrance": "Steeple of Ignorance",
+     "region": "Sumeru",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Mudra of the Malefic General",
+     "source": "Lv. 70+ Guardian of Eternity"
+    }
+   },
+   {
+    "element": "Hydro",
+    "talents": {
+     "normal": "Foreign Stream",
+     "skill": "Aquacrest Saber",
+     "burst": "Rising Waters"
+    },
+    "talentBooks": {
+     "set": "Equity",
+     "domain": "Domain of Mastery: Rhyming Rhythm",
+     "entrance": "Pale Forgotten Glory",
+     "region": "Fontaine",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Worldspan Fern",
+     "source": "Lv. 70+ Guardian of Apep's Oasis"
+    }
+   },
+   {
+    "element": "Pyro",
+    "talents": {
+     "normal": "Foreign Blaze",
+     "skill": "Flowfire Blade",
+     "burst": "Plains Scorcher"
+    },
+    "talentBooks": {
+     "set": "Contention",
+     "domain": "Domain of Mastery: Sublime Turning",
+     "entrance": "Blazing Ruins",
+     "region": "Natlan",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "The Cornerstone of Stars and Flames",
+     "source": "Obtained from completed regional quests in Natlan"
+    }
+   },
+   {
+    "element": "Cryo",
+    "talents": {
+     "normal": "Foreign Frostglint",
+     "skill": "Ice Fog Piercer",
+     "burst": "Frostbound Javelin"
+    },
+    "talentBooks": {
+     "set": "Charity",
+     "domain": "Domain of Mastery: Contemplation",
+     "entrance": "Relics of the Fallen Grace",
+     "region": "Snezhnaya",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Ascended Sample: Queen",
+     "source": "Lv. 70+ The Game Before the Gate"
+    }
+   }
+  ]
  },
  {
   "id": "lumine",
@@ -20361,7 +20524,170 @@ export const characters = [
     "burst"
    ],
    "talentNote": null
-  }
+  },
+  "travelerElements": [
+   {
+    "element": "Anemo",
+    "talents": {
+     "normal": "Foreign Ironwind",
+     "skill": "Palm Vortex",
+     "burst": "Gust Surge"
+    },
+    "talentBooks": {
+     "set": "Freedom",
+     "domain": "Domain of Mastery: Frosted Altar",
+     "entrance": "Forsaken Rift",
+     "region": "Mondstadt",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Dvalin's Sigh",
+     "source": "Lv. 70+ Stormterror"
+    }
+   },
+   {
+    "element": "Geo",
+    "talents": {
+     "normal": "Foreign Rockblade",
+     "skill": "Starfell Sword",
+     "burst": "Wake of Earth"
+    },
+    "talentBooks": {
+     "set": "Prosperity",
+     "domain": "Domain of Mastery: Altar of Flames",
+     "entrance": "Taishan Mansion",
+     "region": "Liyue",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Tail of Boreas",
+     "source": "Lv. 70+ Wolf of the North"
+    }
+   },
+   {
+    "element": "Electro",
+    "talents": {
+     "normal": "Foreign Thundershock",
+     "skill": "Lightning Blade",
+     "burst": "Bellowing Thunder"
+    },
+    "talentBooks": {
+     "set": "Transience",
+     "domain": "Domain of Mastery: Reign of Violet",
+     "entrance": "Violet Court",
+     "region": "Inazuma",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Dragon Lord's Crown",
+     "source": "Lv. 70+ Azhdaha"
+    }
+   },
+   {
+    "element": "Dendro",
+    "talents": {
+     "normal": "Foreign Fieldcleaver",
+     "skill": "Razorgrass Blade",
+     "burst": "Surgent Manifestation"
+    },
+    "talentBooks": {
+     "set": "Admonition",
+     "domain": "Domain of Mastery: Full Moon",
+     "entrance": "Steeple of Ignorance",
+     "region": "Sumeru",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Mudra of the Malefic General",
+     "source": "Lv. 70+ Guardian of Eternity"
+    }
+   },
+   {
+    "element": "Hydro",
+    "talents": {
+     "normal": "Foreign Stream",
+     "skill": "Aquacrest Saber",
+     "burst": "Rising Waters"
+    },
+    "talentBooks": {
+     "set": "Equity",
+     "domain": "Domain of Mastery: Rhyming Rhythm",
+     "entrance": "Pale Forgotten Glory",
+     "region": "Fontaine",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Worldspan Fern",
+     "source": "Lv. 70+ Guardian of Apep's Oasis"
+    }
+   },
+   {
+    "element": "Pyro",
+    "talents": {
+     "normal": "Foreign Blaze",
+     "skill": "Flowfire Blade",
+     "burst": "Plains Scorcher"
+    },
+    "talentBooks": {
+     "set": "Contention",
+     "domain": "Domain of Mastery: Sublime Turning",
+     "entrance": "Blazing Ruins",
+     "region": "Natlan",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "The Cornerstone of Stars and Flames",
+     "source": "Obtained from completed regional quests in Natlan"
+    }
+   },
+   {
+    "element": "Cryo",
+    "talents": {
+     "normal": "Foreign Frostglint",
+     "skill": "Ice Fog Piercer",
+     "burst": "Frostbound Javelin"
+    },
+    "talentBooks": {
+     "set": "Charity",
+     "domain": "Domain of Mastery: Contemplation",
+     "entrance": "Relics of the Fallen Grace",
+     "region": "Snezhnaya",
+     "days": [
+      "Monday",
+      "Thursday",
+      "Sunday"
+     ]
+    },
+    "weeklyBoss": {
+     "item": "Ascended Sample: Queen",
+     "source": "Lv. 70+ The Game Before the Gate"
+    }
+   }
+  ]
  },
  {
   "id": "manekin",

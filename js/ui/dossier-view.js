@@ -4,7 +4,7 @@ import { pad2 } from "../utils/text-formatters.js";
 import {
   elementVar, elementStyle, monogram, elementBadge, weaponBadge, statusBadge, starsLine
 } from "./character-badges-and-monograms.js";
-import { portraitImage, splashImage, weaponIcon, artifactIcon } from "./artwork-images.js";
+import { portraitImage, splashImage, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
 import { section } from "./section-headings.js";
 // Character dossier: identity rail, talent priority, builds, materials.
 
@@ -91,11 +91,18 @@ function buildRows(items, kind) {
   }));
 }
 
-export function renderDossier(character, { characters, onSelect }) {
+export function renderDossier(character, { characters, onSelect, travelerElement, onTravelerElement }) {
   const wrap = el("div.sheet", { style: { "--el": elementVar(character.element) } });
 
   /* ---------------------------------------------------------------- rail */
   const priority = priorityRows(character.build);
+
+  // the Traveler has one talent set per element; the page shows the chosen one
+  const elementForms = character.travelerElements || [];
+  const activeForm = elementForms.find((form) => form.element === travelerElement) || elementForms[0] || null;
+  const talents = activeForm ? activeForm.talents : character.talents;
+  const books = activeForm ? activeForm.talentBooks : character.talentBooks;
+  const weekly = activeForm ? activeForm.weeklyBoss : character.weeklyBoss;
   const hero = splashImage(character, { className: "sheet__hero__img" });
   const rail = el("aside.sheet__rail", {}, [
     hero
@@ -118,7 +125,7 @@ export function renderDossier(character, { characters, onSelect }) {
       fact("fact.constellation", character.constellation),
       fact("fact.released", character.released)
     ]),
-    priority.rows.length || priority.unranked.length
+    priority.rows.length
       ? el("div.prio", {}, [
           el("span.prio__label", { text: t("dossier.priority") }),
           priority.note ? el("p.prio__note", { text: priority.note }) : null,
@@ -146,8 +153,23 @@ export function renderDossier(character, { characters, onSelect }) {
   /* ---------------------------------------------------------------- body */
   const body = el("div.sheet__body");
 
+  if (elementForms.length) {
+    body.append(section("dossier.element", [
+      el("div.chips.element-switch", {}, elementForms.map((form) => el(
+        "button.pill.pill--icon" + (form.element === (activeForm?.element) ? ".is-active" : ""),
+        {
+          type: "button",
+          "aria-pressed": form.element === activeForm?.element ? "true" : "false",
+          style: elementStyle(form.element),
+          onclick: () => onTravelerElement?.(form.element)
+        },
+        [elementIcon(form.element, { className: "pill__el-icon" }), el("span", { text: term("element", form.element) })]
+      ))),
+      el("p.table__note", { text: t("dossier.elementNote", { element: term("element", activeForm?.element) }) })
+    ]));
+  }
+
   // talents
-  const talents = character.talents;
   if (talents) {
     body.append(section("dossier.talents", [
       el("div.talent-list", {}, [
@@ -193,8 +215,6 @@ export function renderDossier(character, { characters, onSelect }) {
   ]));
 
   // talent books + weekly boss
-  const books = character.talentBooks;
-  const weekly = character.weeklyBoss;
   // no books recorded means no section: an empty heading reads as a bug
   if (books || weekly) {
     body.append(section("dossier.books", [

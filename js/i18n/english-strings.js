@@ -38,6 +38,8 @@ export default {
 
   "dossier.eyebrow": "Meta / Dossier",
   "dossier.switch": "Character",
+  "dossier.element": "Element",
+  "dossier.elementNote": "Showing the {element} Traveler. Talents and materials change with the element.",
   "dossier.talents": "Talents",
   "dossier.equal": "equal",
   "dossier.notRanked": "Lower priority",

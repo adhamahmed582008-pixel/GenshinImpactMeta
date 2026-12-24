@@ -27,7 +27,8 @@ const state = {
   view: "roster",
   characterId: characters[0]?.id || null,
   theme: store.get("theme", DEFAULT_THEME),
-  loreReady: false
+  loreReady: false,
+  travelerElement: "Anemo"
 };
 
 const dom = {
@@ -186,7 +187,12 @@ function renderDossierView() {
   clear(dom.dossierBody);
   dom.dossierBody.append(renderDossier(character, {
     characters,
-    onSelect: (id) => goTo("dossier", id)
+    onSelect: (id) => goTo("dossier", id),
+    travelerElement: state.travelerElement,
+    onTravelerElement: (element) => {
+      state.travelerElement = element;
+      renderDossierView();
+    }
   }));
 }
 

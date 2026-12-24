@@ -38,6 +38,8 @@ export default {
 
   "dossier.eyebrow": "الميتا / الملف",
   "dossier.switch": "الشخصية",
+  "dossier.element": "العنصر",
+  "dossier.elementNote": "يتم عرض المسافر بعنصر {element}. المواهب والمواد تتغير مع العنصر.",
   "dossier.talents": "المواهب",
   "dossier.equal": "متساويان",
   "dossier.notRanked": "أولوية أقل",
