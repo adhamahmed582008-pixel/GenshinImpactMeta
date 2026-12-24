@@ -28,39 +28,50 @@ export function createRoster(ctx) {
     ])
   );
 
-  function pillGroup(container, values, current, onPick, renderLabel, options = {}) {
-    const { dotFor = null, iconFor = null, labelKey = null } = options;
+  // One filter row: an "all" pill followed by one pill per value.
+  function pillGroup(container, values, current, onPick, { labelKey, labelFor, dotFor, iconFor }) {
     clear(container);
     if (labelKey) container.append(el("span.filter-group__label", { text: t(labelKey) }));
-    const makePill = (value, label, dot, icon) => el(
-      "button.pill" + (icon ? ".pill--icon" : "") + (current === value ? ".is-active" : ""),
-      {
-        type: "button",
-        "aria-pressed": current === value ? "true" : "false",
-        style: dot ? { "--dot": dot } : {},
-        onclick: () => onPick(value)
-      },
-      [
-        icon || null,
-        dot ? el("span.pill__dot", { style: { "--dot": dot } }) : null,
-        el("span", { text: label })
-      ]
-    );
-    container.append(makePill("all", t("roster.all"), null, null));
-    values.forEach((v) => container.append(
-      makePill(v, renderLabel(v), dotFor ? dotFor(v) : null, iconFor ? iconFor(v) : null)
-    ));
+
+    function pill(value, label, dot, icon) {
+      return el(
+        "button.pill" + (icon ? ".pill--icon" : "") + (current === value ? ".is-active" : ""),
+        {
+          type: "button",
+          "aria-pressed": current === value ? "true" : "false",
+          style: dot ? { "--dot": dot } : {},
+          onclick: () => onPick(value)
+        },
+        [
+          icon || null,
+          dot ? el("span.pill__dot", { style: { "--dot": dot } }) : null,
+          el("span", { text: label })
+        ]
+      );
+    }
+
+    container.append(pill("all", t("roster.all")));
+    for (const value of values) {
+      container.append(pill(
+        value,
+        labelFor(value),
+        dotFor ? dotFor(value) : null,
+        iconFor ? iconFor(value) : null
+      ));
+    }
   }
 
   function renderFilters() {
-    pillGroup(elementEl, elements, state.element, (v) => { state.element = v; renderFilters(); render(); },
-      (v) => term("element", v), {
-        dotFor: (v) => elementVar(v),
-        iconFor: (v) => elementIcon(v, { className: "pill__el-icon" }),
-        labelKey: "roster.filterElement"
-      });
-    pillGroup(weaponEl, weapons, state.weapon, (v) => { state.weapon = v; renderFilters(); render(); },
-      (v) => term("weapon", v), { labelKey: "roster.filterWeapon" });
+    pillGroup(elementEl, elements, state.element, (v) => { state.element = v; renderFilters(); render(); }, {
+      labelKey: "roster.filterElement",
+      labelFor: (v) => term("element", v),
+      dotFor: (v) => elementVar(v),
+      iconFor: (v) => elementIcon(v, { className: "pill__el-icon" })
+    });
+    pillGroup(weaponEl, weapons, state.weapon, (v) => { state.weapon = v; renderFilters(); render(); }, {
+      labelKey: "roster.filterWeapon",
+      labelFor: (v) => term("weapon", v)
+    });
   }
 
   function matches(character) {
@@ -69,6 +80,13 @@ export function createRoster(ctx) {
     const q = state.query.trim().toLowerCase();
     if (!q) return true;
     return (searchIndex.get(character.id) || "").includes(q);
+  }
+
+  function dayChips(books) {
+    if (!books?.days?.length) return null;
+    return el("div.chips", {}, books.days.map((day) =>
+      el("span.chip.chip--day", { text: term("day.short", day) })
+    ));
   }
 
   function card(character, index) {
@@ -102,11 +120,8 @@ export function createRoster(ctx) {
         ])
       ]),
       el("dl.card__rows", {}, rows),
-      books?.days?.length
-        ? el("div.chips", {}, books.days.map((day) =>
-            el("span.chip.chip--day", { text: term("day.short", day) })
-          ))
-        : hasDossier ? null : el("p.card__note", { text: t("roster.noBuild") })
+      dayChips(books),
+      !books?.days?.length && !hasDossier ? el("p.card__note", { text: t("roster.noBuild") }) : null
     ];
 
     // a card without a dossier is not a link: there is nothing behind it yet

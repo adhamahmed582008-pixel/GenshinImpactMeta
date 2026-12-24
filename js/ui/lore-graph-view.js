@@ -308,17 +308,14 @@ export function createLoreNetwork(ctx) {
   }
 
   /* ------------------------------------------------------------ inspector */
-  function edgeLineText(edge) {
-    return edge.text || "";
-  }
-
   function inspect(node) {
     state.selectedId = node.id;
     clear(inspector);
 
     const outgoing = model.edges.filter((e) => e.type === "mentioned_by" && e.source === node.id);
     const incoming = model.edges.filter((e) => e.type === "mentioned_by" && e.target === node.id);
-    const quote = outgoing[0] ? edgeLineText(outgoing[0]) : incoming[0] ? edgeLineText(incoming[0]) : "";
+    const lineEdge = outgoing[0] || incoming[0];
+    const quote = lineEdge ? lineEdge.text || "" : "";
 
     const art = node.type === "character" ? portraitPath(node.id) : null;
     const header = el("div.lore-inspector__head", {}, [
