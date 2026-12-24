@@ -1,0 +1,96 @@
+/* talent-domains.css — artwork for the talent-book schedule: the portrait
+   stack on each domain card and the avatar chips under "needed by". */
+
+.mat__head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-block-end: var(--s-2);
+  min-width: 0;
+}
+.mat__head-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.mat__head-text .badge { width: auto; align-self: flex-start; }
+
+.avatar-stack {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+.avatar-stack__item {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-inline-start: -11px;
+  background: color-mix(in srgb, var(--el, var(--accent)) 16%, var(--paper-2));
+  border: 1px solid color-mix(in srgb, var(--el, var(--accent)) 48%, var(--rule));
+  box-shadow: 0 0 0 2px var(--paper);
+}
+.avatar-stack__item:first-child { margin-inline-start: 0; }
+.avatar-stack__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  scale: 1.35;
+  transform-origin: 50% 6%;
+}
+.avatar-stack__initials {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  color: var(--ink-2);
+}
+.avatar-stack__more {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  color: var(--ink-3);
+  margin-inline-start: 6px;
+}
+.mat:hover .avatar-stack__item img { scale: 1.45; }
+.avatar-stack__item img { transition: scale 240ms ease; }
+
+.chip--avatar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-inline-start: 3px;
+  padding-block: 3px;
+}
+.chip__avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--el, var(--accent)) 18%, var(--paper-2));
+  border: 1px solid color-mix(in srgb, var(--el, var(--accent)) 45%, var(--rule));
+  flex: 0 0 auto;
+}
+.chip__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  scale: 1.4;
+  transform-origin: 50% 6%;
+}
+.chip__initials { font-family: var(--font-mono); font-size: 0.5rem; color: var(--ink-2); }
+
+@media (max-width: 640px) {
+  .avatar-stack__item { width: 28px; height: 28px; margin-inline-start: -9px; }
+  .mat__head { gap: var(--s-2); }
+}

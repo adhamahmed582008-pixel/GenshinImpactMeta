@@ -1,12 +1,13 @@
 import { t } from "../i18n/translation.js";
 import { el, append, clear, svgEl } from "../utils/dom-builders.js";
-import { elementVar } from "./character-badges-and-monograms.js";
+import { elementVar, elementStyle } from "./character-badges-and-monograms.js";
+import { portraitPath } from "./artwork-images.js";
 // Lore network: a small hand-rolled force layout on SVG with pan, zoom,
 // node dragging, edge filters and an inspector that shows the voice line.
 
 
 const TYPE_RADIUS = { character: 9, faction: 6.5, region: 8 };
-const ROSTER_RADIUS = 13;
+const ROSTER_RADIUS = 16;
 const SPRING = { mentioned_by: 96, faction_ally: 58, region: 122 };
 const EDGE_LABEL = {
   mentioned_by: "lore.legend.mention",
@@ -135,11 +136,24 @@ export function createLoreNetwork(ctx) {
   const edgeEls = new Map();
   const nodeEls = new Map();
 
+  // portraits sit in an HTML layer over the svg so the face can be cropped with
+  // plain CSS; it carries the same pan/zoom transform as the graph
+  const artLayer = el("div.lore-art-layer", { "aria-hidden": "true" });
+  stage.append(artLayer);
+  const artNodes = new Map();
+
   function measure() {
-    const rect = stage.getBoundingClientRect();
+    // measure the svg itself: its CSS box is what the viewBox maps onto, and
+    // the portrait layer is positioned against the same numbers
+    const rect = svg.getBoundingClientRect();
     width = Math.max(320, rect.width);
     height = Math.max(320, rect.height);
     svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+    // keep the viewBox and the CSS box the same size, so the HTML portrait
+    // layer lines up exactly with the svg coordinates
+    svg.setAttribute("width", width);
+    svg.setAttribute("height", height);
+    svg.setAttribute("preserveAspectRatio", "none");
   }
 
   function draw() {
@@ -155,6 +169,23 @@ export function createLoreNetwork(ctx) {
       });
       edgeLayer.append(line);
       edgeEls.set(i, line);
+    });
+
+    clear(artLayer);
+    artNodes.clear();
+    model.nodes.forEach((node) => {
+      const art = node.type === "character" ? portraitPath(node.id) : null;
+      if (art) {
+        const wrap = el("span.lore-art-node" + (node.inRoster ? ".is-roster" : ""), {
+          style: {
+            width: `${node.r * 2}px`,
+            height: `${node.r * 2}px`,
+            "--el": elementVar(node.element)
+          }
+        }, [el("img", { src: art, alt: "" })]);
+        artLayer.append(wrap);
+        artNodes.set(node.id, wrap);
+      }
     });
 
     model.nodes.forEach((node) => {
@@ -177,7 +208,7 @@ export function createLoreNetwork(ctx) {
       }
 
       const label = svgEl("text", {
-        x: 0, y: node.r + 12,
+        x: 0, y: node.r + (node.type === "character" ? 13 : 12),
         "text-anchor": "middle"
       });
       label.textContent = node.label;
@@ -192,6 +223,11 @@ export function createLoreNetwork(ctx) {
 
   function paint() {
     viewport.setAttribute("transform", `translate(${state.tx} ${state.ty}) scale(${state.k})`);
+    artLayer.style.transform = `translate(${state.tx}px, ${state.ty}px) scale(${state.k})`;
+    model.nodes.forEach((node) => {
+      const wrap = artNodes.get(node.id);
+      if (wrap) wrap.style.transform = `translate(${(node.x - node.r).toFixed(1)}px, ${(node.y - node.r).toFixed(1)}px)`;
+    });
 
     model.edges.forEach((edge, i) => {
       const line = edgeEls.get(i);
@@ -235,6 +271,7 @@ export function createLoreNetwork(ctx) {
     const active = state.selectedId || state.focusId;
     if (!active) {
       nodeEls.forEach((node) => node.classList.remove("is-dim", "is-focus"));
+      artNodes.forEach((wrap) => wrap.classList.remove("is-dim"));
       model.edges.forEach((edge, i) => {
         const line = edgeEls.get(i);
         if (line) line.classList.remove("is-dim", "is-focus");
@@ -246,6 +283,8 @@ export function createLoreNetwork(ctx) {
       const near = id === active || first.has(id);
       node.classList.toggle("is-dim", !near && !second.has(id));
       node.classList.toggle("is-focus", id === active);
+      const wrap = artNodes.get(id);
+      if (wrap) wrap.classList.toggle("is-dim", !near && !second.has(id));
     });
     model.edges.forEach((edge, i) => {
       const line = edgeEls.get(i);
@@ -269,7 +308,14 @@ export function createLoreNetwork(ctx) {
     const incoming = model.edges.filter((e) => e.type === "mentioned_by" && e.target === node.id);
     const quote = outgoing[0] ? edgeLineText(outgoing[0]) : incoming[0] ? edgeLineText(incoming[0]) : "";
 
-    const header = el("div", {}, [
+    const art = node.type === "character" ? portraitPath(node.id) : null;
+    const header = el("div.lore-inspector__head", {}, [
+      art
+        ? el("span.lore-inspector__avatar", { style: elementStyle(node.element) }, [
+            el("img", { src: art, alt: node.label })
+          ])
+        : null,
+      el("div.lore-inspector__headtext", {}, [
       el("span.lore-inspector__kicker", { text: `${t("lore.inspector.kicker")} · ${node.type}` }),
       el("h2.lore-inspector__name", { text: node.label }),
       el("div.lore-inspector__meta", {}, [
@@ -279,6 +325,7 @@ export function createLoreNetwork(ctx) {
         }) : null,
         node.region ? el("span.badge", { text: node.region }) : null,
         node.faction ? el("span.badge", { text: node.faction }) : null
+      ])
       ])
     ]);
 
@@ -498,7 +545,7 @@ export function createLoreNetwork(ctx) {
   });
 
   window.addEventListener("resize", () => {
-    const rect = stage.getBoundingClientRect();
+    const rect = svg.getBoundingClientRect();
     if (Math.abs(rect.width - width) > 40) {
       measure();
       simulate(model, width, height, 120);

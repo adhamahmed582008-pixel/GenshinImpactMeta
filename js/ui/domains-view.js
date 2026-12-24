@@ -1,6 +1,9 @@
 import { t, term } from "../i18n/translation.js";
 import { el, append, clear } from "../utils/dom-builders.js";
 import { store, weekdayForOffset, SERVER_OFFSETS, DAY_NAMES } from "../utils/browser-storage-and-time.js";
+import { elementStyle } from "./character-badges-and-monograms.js";
+import { portraitImage } from "./artwork-images.js";
+import { initials } from "../utils/text-formatters.js";
 // Domains view: the talent book schedule, today's state per server, and which
 // of the recorded characters need each set.
 
@@ -10,17 +13,32 @@ function todayFor(server) {
   return DAY_NAMES[weekdayForOffset(offset)];
 }
 
+function avatarStack(list, max = 4) {
+  if (!list.length) return null;
+  const shown = list.slice(0, max);
+  return el("div.avatar-stack", {}, [
+    ...shown.map((c) => el("span.avatar-stack__item", {
+      title: c.name,
+      style: elementStyle(c.element)
+    }, [portraitImage(c) || el("span.avatar-stack__initials", { text: initials(c.name) })])),
+    list.length > max ? el("span.avatar-stack__more", { text: `+${list.length - max}` }) : null
+  ]);
+}
+
 function setCard(set, { characters, today, highlight }) {
   const openToday = set.days.includes(today);
   const neededBy = characters.filter((c) => c.talentBooks?.set === set.set);
 
   return el("article.mat" + (highlight ? ".mat--accent" : ""), {}, [
-    el("div", { style: { display: "flex", justifyContent: "space-between", gap: "var(--s-3)", alignItems: "baseline" } }, [
-      el("span.mat__label", { text: set.region || "—" }),
-      el("span.badge" + (openToday ? ".badge--element" : ".badge--status"), {
-        style: openToday ? { "--el": "var(--accent)" } : {},
-        text: openToday ? t("domains.openToday") : t("domains.closedToday")
-      })
+    el("div.mat__head", {}, [
+      avatarStack(neededBy),
+      el("div.mat__head-text", {}, [
+        el("span.mat__label", { text: set.region || "—" }),
+        el("span.badge" + (openToday ? ".badge--element" : ".badge--status"), {
+          style: openToday ? { "--el": "var(--accent)" } : {},
+          text: openToday ? t("domains.openToday") : t("domains.closedToday")
+        })
+      ])
     ]),
     el("h3.mat__value", { text: set.set }),
     el("p.mat__sub", { text: `${set.domain}${set.entrance ? " · " + set.entrance : ""}` }),
@@ -31,7 +49,12 @@ function setCard(set, { characters, today, highlight }) {
       el("span.mat__label", { text: t("domains.neededBy") }),
       neededBy.length
         ? el("div.chips", { style: { marginBlockStart: "4px" } }, neededBy.map((c) =>
-            el("span.chip.chip--book", { text: c.name })))
+            el("span.chip.chip--book.chip--avatar", { style: elementStyle(c.element) }, [
+              el("span.chip__avatar", {}, [
+                portraitImage(c) || el("span.chip__initials", { text: initials(c.name) })
+              ]),
+              el("span", { text: c.name })
+            ])))
         : el("p.mat__sub", { text: t("domains.noneNeeded") })
     ])
   ]);

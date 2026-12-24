@@ -91,12 +91,43 @@
   stroke-width: 1;
   transition: fill var(--dur-1) var(--ease), stroke var(--dur-1) var(--ease), r var(--dur-1) var(--ease);
 }
-.lore-svg .node--character circle { fill: var(--paper); stroke: var(--el, var(--rule-strong)); }
-.lore-svg .node--character.is-roster circle { fill: color-mix(in srgb, var(--el, var(--accent)) 16%, var(--paper)); stroke: var(--el, var(--accent)); }
+.lore-svg .node--character circle { fill: color-mix(in srgb, var(--el, var(--rule-strong)) 14%, var(--paper-2)); stroke: var(--el, var(--rule-strong)); }
 .lore-svg .node--faction rect { fill: transparent; stroke: var(--rule-strong); stroke-dasharray: 2 2; }
 .lore-svg .node--region rect { fill: transparent; stroke: var(--rule); stroke-dasharray: 1 3; }
 
 .lore-svg .node { cursor: pointer; }
+
+/* portrait layer: same pan/zoom as the graph, faces cropped by CSS */
+.lore-art-layer {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 0;
+  pointer-events: none;
+  z-index: 1;
+}
+.lore-art-node {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  border-radius: 50%;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--el, var(--accent)) 20%, var(--paper-2));
+  box-shadow:
+    0 0 0 1.5px color-mix(in srgb, var(--el, var(--accent)) 65%, transparent),
+    0 6px 14px rgba(0, 0, 0, 0.4);
+  transition: opacity var(--dur-1) var(--ease);
+}
+.lore-art-node img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  scale: 1.9;
+  transform-origin: 50% 6%;
+}
+.lore-art-node.is-dim { opacity: 0.18; }
 .lore-svg .node:hover circle { stroke-width: 2; }
 
 .lore-svg .edge {
@@ -128,6 +159,7 @@
   border-radius: var(--r-2);
   box-shadow: var(--shadow-drawer);
 }
+.lore-inspector { z-index: 3; }
 .lore-inspector__close {
   position: absolute;
   inset-block-start: 6px;
@@ -143,6 +175,32 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--accent);
+}
+.lore-inspector__head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+}
+.lore-inspector__headtext { min-width: 0; }
+.lore-inspector__avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--el, var(--accent)) 18%, var(--paper-2));
+  border: 1px solid color-mix(in srgb, var(--el, var(--accent)) 55%, var(--rule));
+}
+.lore-inspector__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  scale: 1.35;
+  transform-origin: 50% 6%;
 }
 .lore-inspector__name {
   font-family: var(--font-display);
