@@ -1,6 +1,6 @@
 // app.js — router, view state, theme and locale switches, keyboard shortcuts.
 
-import { characters, PATCH } from "./data/character-dossiers.js";
+import { characters, featuredIds, PATCH } from "./data/character-dossiers.js";
 import { talentBookSets } from "./data/talent-book-domains.js";
 import { teamsByCharacter } from "./data/team-compositions.js";
 import { loreGraph } from "./data/lore-graph.js";
@@ -130,7 +130,8 @@ function currentCharacter() {
 /* ---------------------------------------------------------------- switches */
 function characterSwitch(container, activeId, onPick) {
   clear(container);
-  characters.forEach((character) => {
+  const shown = characters.filter((c) => featuredIds.includes(c.id) || c.id === activeId);
+  shown.forEach((character) => {
     const avatar = portraitImage(character, { className: "pill__avatar" });
     container.append(el(
       "button.pill.pill--character" + (character.id === activeId ? ".is-active" : ""),
@@ -154,7 +155,9 @@ const fullRoster = rosterIndex
   .filter((c) => !NON_PLAYABLE.has(c.id))
   .map((c) => {
     const dossier = dossierById.get(c.id);
-    return dossier ? { ...c, ...dossier, hasDossier: true } : { ...c, hasDossier: false };
+    if (!dossier) return { ...c, hasDossier: false };
+    const status = dossier.build?.dataStatus;
+    return { ...c, ...dossier, hasDossier: status !== "no_source" };
   });
 
 const roster = createRoster({

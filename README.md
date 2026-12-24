@@ -114,7 +114,7 @@ css/
 
 js/
   app.js                              router, view state, shortcuts, theme and locale switches
-  data/character-dossiers.js          the five dossiers (generated)
+  data/character-dossiers.js          every character dossier, with the parsed talent order (generated)
   data/team-compositions.js           comps and rotations (generated)
   data/talent-book-domains.js         book sets, domains, days (generated)
   data/artifact-sets.js               artifact sets and bonuses (generated)

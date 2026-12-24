@@ -106,7 +106,7 @@ export function createRoster(ctx) {
         ? el("div.chips", {}, books.days.map((day) =>
             el("span.chip.chip--day", { text: term("day.short", day) })
           ))
-        : el("p.card__note", { text: hasDossier ? "" : t("roster.noBuild") })
+        : hasDossier ? null : el("p.card__note", { text: t("roster.noBuild") })
     ];
 
     // a card without a dossier is not a link: there is nothing behind it yet

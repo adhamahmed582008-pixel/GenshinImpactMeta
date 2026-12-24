@@ -91,3 +91,12 @@ All 131 files are WebP except the element glyphs, 2.4 MB together. `assets/asset
 holds the source URL, original name, final size and pixel size for each one.
 `tools/fetch-artwork-assets.py` rebuilds the whole set; re-running skips files that already
 exist, and `FORCE_REFETCH=1` re-downloads.
+
+
+## Talent order
+
+Every dossier carries `talentOrder` (groups of talent keys, best first, equal talents in the
+same group) and `talentUnranked` (talents the source does not rank). It is parsed from the
+Keqing Mains talent priority line with character level and "level 90" removed, because the
+comparison assumes level 90 and only the three talents are ranked. Characters whose source
+gives no talent line are marked unranked rather than given an invented order.

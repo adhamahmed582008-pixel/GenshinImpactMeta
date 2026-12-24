@@ -9,53 +9,31 @@ import { section } from "./section-headings.js";
 // Character dossier: identity rail, talent priority, builds, materials.
 
 
-const PRIORITY_ALIASES = [
-  [/^(normal attack|normal|na)\b/i, "dossier.slotNormal"],
-  [/^(elemental skill|skill|e)\b/i, "dossier.slotSkill"],
-  [/^(elemental burst|burst|q)\b/i, "dossier.slotBurst"]
-];
+const SLOT_LABEL = {
+  normal: "dossier.slotNormal",
+  skill: "dossier.slotSkill",
+  burst: "dossier.slotBurst"
+};
 
-function priorityGroups(raw) {
-  if (!raw) return [];
-  const tokens = String(raw).split(/\s*(≥|≫|>>|>|=|·)\s*/).filter((s) => s !== "");
-  const groups = [];
-  let current = [];
-  let joiner = null;
+/**
+ * Talent priority rows built from the parsed order in the data file. Every
+ * comparison assumes level 90, so only the three talents are ranked; talents
+ * the source does not rank are listed as unranked instead of being placed.
+ */
+function priorityRows(build) {
+  const order = build?.talentOrder || [];
+  const unranked = build?.talentUnranked || [];
+  if (!order.length && !unranked.length) return { rows: [], unranked: [], note: null };
 
-  const flush = () => {
-    if (current.length) groups.push(current);
-    current = [];
-  };
-
-  tokens.forEach((token) => {
-    if (["≥", "≫", ">>", ">", "=", "·"].includes(token)) {
-      if (token === "=" || token === "≥") {
-        joiner = token;
-      } else {
-        flush();
-        joiner = null;
-      }
-      return;
-    }
-    if (joiner && current.length) current.push(token);
-    else {
-      flush();
-      current.push(token);
-    }
-    joiner = null;
-  });
-  flush();
-
-  return groups.map((group, index) => {
-    const labels = group.map((item) => {
-      for (const [re, key] of PRIORITY_ALIASES) {
-        if (re.test(item)) return t(key);
-      }
-      return item;
+  const rows = [];
+  let rank = 0;
+  order.forEach((group) => {
+    rank += 1;
+    group.forEach((key) => {
+      rows.push({ key, rank, equal: group.length > 1, label: t(SLOT_LABEL[key] || key) });
     });
-    const width = Math.max(34, 100 - index * 20);
-    return { label: labels.join(" = "), width };
   });
+  return { rows, unranked, note: build?.talentNote || null };
 }
 
 function fact(labelKey, value) {
@@ -113,7 +91,7 @@ export function renderDossier(character, { characters, onSelect }) {
   const wrap = el("div.sheet", { style: { "--el": elementVar(character.element) } });
 
   /* ---------------------------------------------------------------- rail */
-  const priority = priorityGroups(character.build?.talentPriority);
+  const priority = priorityRows(character.build);
   const hero = splashImage(character, { className: "sheet__hero__img" });
   const rail = el("aside.sheet__rail", {}, [
     hero
@@ -136,16 +114,29 @@ export function renderDossier(character, { characters, onSelect }) {
       fact("fact.constellation", character.constellation),
       fact("fact.released", character.released)
     ]),
-    priority.length
+    priority.rows.length || priority.unranked.length
       ? el("div.prio", {}, [
           el("span.prio__label", { text: t("dossier.priority") }),
-          ...priority.map((group) => el("div.prio__row", {}, [
-            el("span.prio__name", { text: group.label }),
-            el("span.prio__bar", {}, [el("span.prio__fill", { style: { "--w": group.width + "%" } })])
+          priority.note ? el("p.prio__note", { text: priority.note }) : null,
+          ...priority.rows.map((row) => el("div.prio__row", {}, [
+            el("span.prio__rank", { text: String(row.rank) }),
+            el("span.prio__name", { text: row.label }),
+            el("span.prio__bar", {}, [
+              el("span.prio__fill", { style: { "--w": Math.max(28, 100 - (row.rank - 1) * 26) + "%" } })
+            ]),
+            row.equal ? el("span.prio__equal", { text: t("dossier.equal") }) : null
           ])),
-          el("p.prio__raw", { text: character.build.talentPriority })
+          priority.unranked.length
+            ? el("p.prio__unranked", {
+                text: `${t("dossier.notRanked")}: ${priority.unranked.map((key) => t(SLOT_LABEL[key])).join(", ")}`
+              })
+            : null,
+          el("p.prio__raw", { text: t("dossier.priorityAssumption") })
         ])
-      : null
+      : el("div.prio", {}, [
+          el("span.prio__label", { text: t("dossier.priority") }),
+          el("p.prio__unranked", { text: t("dossier.noPriority") })
+        ])
   ]);
 
   /* ---------------------------------------------------------------- body */
@@ -196,16 +187,19 @@ export function renderDossier(character, { characters, onSelect }) {
   // talent books + weekly boss
   const books = character.talentBooks;
   const weekly = character.weeklyBoss;
-  body.append(section("dossier.books", [
-    el("div.mat-grid", {}, [
-      books ? matCard("mat.books", `Teachings of ${books.set}`, `${books.domain}${books.entrance ? " · " + books.entrance : ""}`) : null,
-      weekly ? matCard("mat.weekly", weekly.item, weekly.source) : null,
-      books ? el("div.mat", {}, [
-        el("span.mat__label", { text: t("mat.days") }),
-        el("div.chips", {}, books.days.map((day) => el("span.chip.chip--day", { text: term("day", day) })))
-      ]) : null
-    ])
-  ]));
+  // no books recorded means no section: an empty heading reads as a bug
+  if (books || weekly) {
+    body.append(section("dossier.books", [
+      el("div.mat-grid", {}, [
+        books ? matCard("mat.books", `Teachings of ${books.set}`, `${books.domain}${books.entrance ? " · " + books.entrance : ""}`) : null,
+        weekly ? matCard("mat.weekly", weekly.item, weekly.source) : null,
+        books ? el("div.mat", {}, [
+          el("span.mat__label", { text: t("mat.days") }),
+          el("div.chips", {}, books.days.map((day) => el("span.chip.chip--day", { text: term("day", day) })))
+        ]) : null
+      ])
+    ]));
+  }
 
   // provenance
   const source = character.build?.source;
@@ -231,4 +225,3 @@ function talentRow(slotKey, name) {
   ]);
 }
 
-export { priorityGroups };
