@@ -6,6 +6,7 @@ import {
 } from "./character-badges-and-monograms.js";
 import { portraitImage, splashImage, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
 import { section } from "./section-headings.js";
+import { materialsCalculator } from "./materials-calculator.js";
 // Character dossier: identity rail, talent priority, builds, materials.
 
 
@@ -213,6 +214,12 @@ export function renderDossier(character, { characters, onSelect, travelerElement
       matCard("mat.common", (asc.common || []).join(" → "), asc.commonSource)
     ])
   ]));
+
+  // what the rest of the climb costs
+  const calculator = materialsCalculator(character);
+  if (calculator) {
+    body.append(section("calc.title", [calculator]));
+  }
 
   // talent books + weekly boss
   // no books recorded means no section: an empty heading reads as a bug

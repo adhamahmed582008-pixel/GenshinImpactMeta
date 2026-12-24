@@ -78,12 +78,25 @@ team composition, and every character node in the lore network.
 | Element glyphs | 7 | Genshin wiki, SVG | none |
 | Weapon icons | 49 (every weapon named in a build row) | yatta | none |
 | Artifact set icons | 14 (every set named in a build row) | enka | none |
+| Material icons | 318 (every item in an ascension or talent cost) | yatta | none |
 
-All 201 files are WebP except the element glyphs, 3.7 MB together. `assets/asset-source-map.json`
+All 519 files are WebP except the element glyphs, 4.3 MB together. `assets/asset-source-map.json`
 holds the source URL, original name, final size and pixel size for each one.
 The whole set was rebuilt from the sources above; a rerun skips files that already
 exist, and `FORCE_REFETCH=1` re-downloads.
 
+
+## Materials calculator
+
+Every dossier carries the full cost tables from genshin-db v7.3: six ascension stages and nine
+talent steps, each a list of item id and count. The calculator on the dossier adds up the
+ascension stages still ahead of the level you set, plus the talent steps between each talent's
+current level and the target. It counts Mora and items for ascensions and talent levels only;
+levelling the character and its weapons is not in these tables, and the block says so on screen.
+
+The 318 material icons in `assets/material-icons/` are one WebP per item id that appears in those
+tables, from the same yatta mirror as the rest of the artwork, each recorded in
+`assets/asset-source-map.json`.
 
 ## Talent order
 

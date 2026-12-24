@@ -70,6 +70,13 @@ export default {
   "dossier.slotNormal": "Normal",
   "dossier.slotSkill": "Skill",
   "dossier.slotBurst": "Burst",
+  "calc.title": "What it still costs",
+  "calc.level": "Current level",
+  "calc.talentsTo": "Talents to",
+  "calc.ascension": "Ascension",
+  "calc.talents": "Talents",
+  "calc.nothingLeft": "Nothing left to buy here.",
+  "calc.note": "Mora and items for ascensions and talent levels only. Levelling the character and its weapons costs more Mora and EXP material, which this does not count. Costs are the 7.3 game data.",
 
   "fact.region": "Region",
   "fact.weapon": "Weapon",

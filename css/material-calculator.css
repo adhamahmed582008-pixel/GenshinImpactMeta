@@ -1,0 +1,115 @@
+/* ==========================================================================
+   material-calculator.css — the "what it still costs" block on a dossier:
+   level slider, talent selects, and the item lists they produce.
+   ========================================================================== */
+
+.calc { display: grid; gap: var(--s-5); }
+
+.calc__controls { display: grid; gap: var(--s-3); }
+
+.calc__level { gap: var(--s-3); }
+
+.calc__talents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+
+.calc__level input[type="range"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  appearance: none;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--rule-strong);
+  cursor: pointer;
+}
+
+.calc__level input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.calc__level input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--bg);
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.calc__level input[type="range"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.calc__value {
+  font-family: var(--font-mono);
+  font-size: var(--fs-300);
+  color: var(--ink);
+  min-width: 2.5ch;
+  text-align: end;
+}
+
+.calc__field { flex: 0 1 auto; min-width: 120px; }
+
+.calc__heading {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-block-end: var(--s-2);
+}
+
+.calc__heading:not(:first-child) { margin-block-start: var(--s-4); }
+
+.calc-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: var(--s-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.calc-item {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-2);
+}
+
+.calc-item__icon { width: 32px; height: 32px; flex: 0 0 auto; }
+
+.calc-item__name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--fs-200);
+  color: var(--ink-2);
+}
+
+.calc-item__count {
+  font-family: var(--font-mono);
+  font-size: var(--fs-200);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.calc__empty,
+.calc__note {
+  font-size: var(--fs-100);
+  color: var(--ink-3);
+  margin: 0;
+}
+
+.calc__note { border-block-start: 1px solid var(--rule); padding-block-start: var(--s-3); }
+
+@media (max-width: 560px) {
+  .calc-list { grid-template-columns: 1fr 1fr; }
+}

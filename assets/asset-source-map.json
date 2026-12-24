@@ -1,42 +1,242 @@
 [
  {
-  "file": "assets/character-portraits/flins.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Flins.png",
-  "original_name": "Flins",
-  "bytes": 17074,
+  "file": "assets/artifact-set-icons/a-day-carved-from-rising-winds.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15044_4.png",
+  "original_name": "A Day Carved From Rising Winds",
+  "bytes": 8534,
+  "pixels": "151x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/blizzard-strayer.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_14001_4.png",
+  "original_name": "Blizzard Strayer",
+  "bytes": 10324,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/desert-pavilion-chronicle.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15027_4.png",
+  "original_name": "Desert Pavilion Chronicle",
+  "bytes": 9562,
+  "pixels": "160x154",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/disenchantment-in-deep-shadow.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15046_4.png",
+  "original_name": "Disenchantment in Deep Shadow",
+  "bytes": 8806,
+  "pixels": "160x144",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/gilded-dreams.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15026_4.png",
+  "original_name": "Gilded Dreams",
+  "bytes": 7004,
+  "pixels": "143x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/gladiator-s-finale.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
+  "original_name": "Gladiator's Finale",
+  "bytes": 9758,
+  "pixels": "159x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/heart-of-depth.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15016_4.png",
+  "original_name": "Heart of Depth",
+  "bytes": 7542,
+  "pixels": "160x146",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/marechaussee-hunter.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15031_4.png",
+  "original_name": "Marechaussee Hunter",
+  "bytes": 8452,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/night-of-the-sky-s-unveiling.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15041_4.png",
+  "original_name": "Night of the Sky's Unveiling",
+  "bytes": 7228,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/nymph-s-dream.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15029_4.png",
+  "original_name": "Nymph's Dream",
+  "bytes": 8822,
+  "pixels": "160x142",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/scarlet-proof.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15047_4.png",
+  "original_name": "Scarlet Proof",
+  "bytes": 9326,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/shimenawa-s-reminiscence.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15019_4.png",
+  "original_name": "Shimenawa's Reminiscence",
+  "bytes": 7860,
+  "pixels": "155x155",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/thundering-fury.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15005_4.png",
+  "original_name": "Thundering Fury",
+  "bytes": 8406,
+  "pixels": "156x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/wanderer-s-troupe.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15003_4.png",
+  "original_name": "Wanderer's Troupe",
+  "bytes": 8222,
+  "pixels": "141x159",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/aether.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerBoy.png",
+  "original_name": "Aether",
+  "bytes": 17888,
+  "pixels": "220x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/aino.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png",
+  "original_name": "Aino",
+  "bytes": 21148,
   "pixels": "256x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
-  "file": "assets/character-portraits/mitya.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mitya.png",
-  "original_name": "Mitya",
-  "bytes": 21446,
+  "file": "assets/character-portraits/albedo.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Albedo.png",
+  "original_name": "Albedo",
+  "bytes": 18108,
   "pixels": "256x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
-  "file": "assets/character-portraits/varka.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varka.png",
-  "original_name": "Varka",
-  "bytes": 19848,
+  "file": "assets/character-portraits/alhaitham.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alhatham.png",
+  "original_name": "Alhaitham",
+  "bytes": 16574,
   "pixels": "256x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
-  "file": "assets/character-portraits/wriothesley.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wriothesley.png",
-  "original_name": "Wriothesley",
-  "bytes": 14116,
+  "file": "assets/character-portraits/aloy.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aloy.png",
+  "original_name": "Aloy",
+  "bytes": 16096,
+  "pixels": "225x252",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/alyosha.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alyosha.png",
+  "original_name": "Alyosha",
+  "bytes": 19474,
+  "pixels": "256x252",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/amber.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ambor.png",
+  "original_name": "Amber",
+  "bytes": 12960,
   "pixels": "256x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
-  "file": "assets/character-portraits/neuvillette.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Neuvillette.png",
-  "original_name": "Neuvillette",
-  "bytes": 18640,
+  "file": "assets/character-portraits/anastasya.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Anastasya.png",
+  "original_name": "Anastasya",
+  "bytes": 22248,
   "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/aratakiitto.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Itto.png",
+  "original_name": "Arataki Itto",
+  "bytes": 20148,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/arlecchino.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png",
+  "original_name": "Arlecchino",
+  "bytes": 16722,
+  "pixels": "233x248",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/baizhu.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Baizhuer.png",
+  "original_name": "Baizhu",
+  "bytes": 17396,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/barbara.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png",
+  "original_name": "Barbara",
+  "bytes": 22556,
+  "pixels": "237x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/beidou.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Beidou.png",
+  "original_name": "Beidou",
+  "bytes": 19706,
+  "pixels": "250x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/bennett.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png",
+  "original_name": "Bennett",
+  "bytes": 17052,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/candace.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Candace.png",
+  "original_name": "Candace",
+  "bytes": 17914,
+  "pixels": "226x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/charlotte.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Charlotte.png",
+  "original_name": "Charlotte",
+  "bytes": 18140,
+  "pixels": "248x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -48,6 +248,150 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/chevreuse.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png",
+  "original_name": "Chevreuse",
+  "bytes": 18462,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/chiori.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png",
+  "original_name": "Chiori",
+  "bytes": 17794,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/chongyun.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chongyun.png",
+  "original_name": "Chongyun",
+  "bytes": 16850,
+  "pixels": "239x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/citlali.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Citlali.png",
+  "original_name": "Citlali",
+  "bytes": 19628,
+  "pixels": "226x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/clorinde.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png",
+  "original_name": "Clorinde",
+  "bytes": 17492,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/collei.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Collei.png",
+  "original_name": "Collei",
+  "bytes": 17994,
+  "pixels": "242x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/columbina.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Columbina.png",
+  "original_name": "Columbina",
+  "bytes": 18826,
+  "pixels": "242x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/cyno.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Cyno.png",
+  "original_name": "Cyno",
+  "bytes": 17070,
+  "pixels": "226x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/dahlia.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dahlia.png",
+  "original_name": "Dahlia",
+  "bytes": 16236,
+  "pixels": "254x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/danica.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Danica.png",
+  "original_name": "Danica",
+  "bytes": 17196,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/dehya.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png",
+  "original_name": "Dehya",
+  "bytes": 17558,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/diluc.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png",
+  "original_name": "Diluc",
+  "bytes": 16094,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/diona.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diona.png",
+  "original_name": "Diona",
+  "bytes": 17826,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/dori.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dori.png",
+  "original_name": "Dori",
+  "bytes": 20088,
+  "pixels": "220x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/durin.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png",
+  "original_name": "Durin",
+  "bytes": 19582,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/emilie.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Emilie.png",
+  "original_name": "Emilie",
+  "bytes": 21964,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/escoffier.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png",
+  "original_name": "Escoffier",
+  "bytes": 21758,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/eula.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png",
+  "original_name": "Eula",
+  "bytes": 21050,
+  "pixels": "254x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/faruzan.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Faruzan.png",
   "original_name": "Faruzan",
@@ -56,11 +400,99 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/fischl.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png",
+  "original_name": "Fischl",
+  "bytes": 18024,
+  "pixels": "210x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/flins.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Flins.png",
+  "original_name": "Flins",
+  "bytes": 17074,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/freminet.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png",
+  "original_name": "Freminet",
+  "bytes": 16720,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/furina.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Furina.png",
+  "original_name": "Furina",
+  "bytes": 21240,
+  "pixels": "219x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/gaming.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gaming.png",
+  "original_name": "Gaming",
+  "bytes": 14078,
+  "pixels": "248x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/ganyu.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ganyu.png",
+  "original_name": "Ganyu",
+  "bytes": 17702,
+  "pixels": "232x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/gorou.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gorou.png",
+  "original_name": "Gorou",
+  "bytes": 20296,
+  "pixels": "255x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/hutao.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Hutao.png",
+  "original_name": "Hu Tao",
+  "bytes": 16120,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/iansan.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png",
+  "original_name": "Iansan",
+  "bytes": 18720,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/ifa.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ifa.png",
   "original_name": "Ifa",
   "bytes": 21156,
   "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/illuga.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Illuga.png",
+  "original_name": "Illuga",
+  "bytes": 16290,
+  "pixels": "249x241",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/ineffa.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ineffa.png",
+  "original_name": "Ineffa",
+  "bytes": 18300,
+  "pixels": "209x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -80,6 +512,14 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/kachina.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kachina.png",
+  "original_name": "Kachina",
+  "bytes": 20110,
+  "pixels": "199x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/kaedeharakazuha.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kazuha.png",
   "original_name": "Kaedehara Kazuha",
@@ -88,10 +528,138 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/kaeya.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png",
+  "original_name": "Kaeya",
+  "bytes": 15184,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kamisatoayaka.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayaka.png",
+  "original_name": "Kamisato Ayaka",
+  "bytes": 14934,
+  "pixels": "233x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kamisatoayato.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayato.png",
+  "original_name": "Kamisato Ayato",
+  "bytes": 18084,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kaveh.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaveh.png",
+  "original_name": "Kaveh",
+  "bytes": 18552,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/keqing.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png",
+  "original_name": "Keqing",
+  "bytes": 19992,
+  "pixels": "256x252",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kinich.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kinich.png",
+  "original_name": "Kinich",
+  "bytes": 15566,
+  "pixels": "222x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kirara.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Momoka.png",
+  "original_name": "Kirara",
+  "bytes": 18208,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/klee.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Klee.png",
+  "original_name": "Klee",
+  "bytes": 20746,
+  "pixels": "252x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kujousara.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sara.png",
+  "original_name": "Kujou Sara",
+  "bytes": 15422,
+  "pixels": "228x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kukishinobu.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shinobu.png",
+  "original_name": "Kuki Shinobu",
+  "bytes": 20782,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/lanyan.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lanyan.png",
   "original_name": "Lan Yan",
   "bytes": 17950,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/lauma.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lauma.png",
+  "original_name": "Lauma",
+  "bytes": 19236,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/layla.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Layla.png",
+  "original_name": "Layla",
+  "bytes": 16896,
+  "pixels": "256x252",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/linnea.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linnea.png",
+  "original_name": "Linnea",
+  "bytes": 23906,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/lisa.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lisa.png",
+  "original_name": "Lisa",
+  "bytes": 18760,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/lohen.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lohen.png",
+  "original_name": "Lohen",
+  "bytes": 20256,
+  "pixels": "256x248",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/lumine.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerGirl.png",
+  "original_name": "Lumine",
+  "bytes": 18726,
   "pixels": "256x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -104,11 +672,187 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/lyney.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png",
+  "original_name": "Lyney",
+  "bytes": 13852,
+  "pixels": "239x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/mavuika.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png",
+  "original_name": "Mavuika",
+  "bytes": 22192,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/mika.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mika.png",
+  "original_name": "Mika",
+  "bytes": 17854,
+  "pixels": "237x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/mitya.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mitya.png",
+  "original_name": "Mitya",
+  "bytes": 21446,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/mona.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png",
+  "original_name": "Mona",
+  "bytes": 23304,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/mualani.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mualani.png",
+  "original_name": "Mualani",
+  "bytes": 17190,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/nahida.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nahida.png",
+  "original_name": "Nahida",
+  "bytes": 22834,
+  "pixels": "250x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/navia.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png",
+  "original_name": "Navia",
+  "bytes": 23554,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/nefer.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nefer.png",
+  "original_name": "Nefer",
+  "bytes": 18120,
+  "pixels": "223x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/neuvillette.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Neuvillette.png",
+  "original_name": "Neuvillette",
+  "bytes": 18640,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/nicole.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nicole.png",
+  "original_name": "Nicole",
+  "bytes": 19642,
+  "pixels": "230x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/nilou.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nilou.png",
+  "original_name": "Nilou",
+  "bytes": 21942,
+  "pixels": "227x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/ningguang.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ningguang.png",
+  "original_name": "Ningguang",
+  "bytes": 19942,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/noelle.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png",
+  "original_name": "Noelle",
+  "bytes": 20088,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/odette.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Odette.png",
+  "original_name": "Odette",
+  "bytes": 19814,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/ororon.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Olorun.png",
+  "original_name": "Ororon",
+  "bytes": 20298,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/prune.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Prune.png",
   "original_name": "Prune",
   "bytes": 18556,
   "pixels": "231x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/qiqi.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png",
+  "original_name": "Qiqi",
+  "bytes": 17612,
+  "pixels": "198x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/raidenshogun.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shougun.png",
+  "original_name": "Raiden Shogun",
+  "bytes": 17682,
+  "pixels": "241x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/razor.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png",
+  "original_name": "Razor",
+  "bytes": 14542,
+  "pixels": "248x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/rosaria.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Rosaria.png",
+  "original_name": "Rosaria",
+  "bytes": 15800,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/sandrone.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_MarionetteNew.png",
+  "original_name": "Sandrone",
+  "bytes": 17660,
+  "pixels": "227x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/sangonomiyakokomi.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kokomi.png",
+  "original_name": "Sangonomiya Kokomi",
+  "bytes": 16468,
+  "pixels": "235x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -120,6 +864,22 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/sethos.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sethos.png",
+  "original_name": "Sethos",
+  "bytes": 17066,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/shenhe.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png",
+  "original_name": "Shenhe",
+  "bytes": 16584,
+  "pixels": "244x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/shikanoinheizou.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Heizo.png",
   "original_name": "Shikanoin Heizou",
@@ -128,10 +888,74 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/sigewinne.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png",
+  "original_name": "Sigewinne",
+  "bytes": 20756,
+  "pixels": "220x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/skirk.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_SkirkNew.png",
+  "original_name": "Skirk",
+  "bytes": 20366,
+  "pixels": "252x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/sucrose.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sucrose.png",
   "original_name": "Sucrose",
   "bytes": 19646,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/tartaglia.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png",
+  "original_name": "Tartaglia",
+  "bytes": 17584,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/thoma.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tohma.png",
+  "original_name": "Thoma",
+  "bytes": 15164,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/tighnari.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png",
+  "original_name": "Tighnari",
+  "bytes": 19090,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/valeriy.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png",
+  "original_name": "Valeriy",
+  "bytes": 18588,
+  "pixels": "256x252",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/varesa.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varesa.png",
+  "original_name": "Varesa",
+  "bytes": 23540,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/varka.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varka.png",
+  "original_name": "Varka",
+  "bytes": 19848,
   "pixels": "256x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -152,11 +976,35 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/vodyanitsa.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vodyanitsa.png",
+  "original_name": "Vodyanitsa",
+  "bytes": 20560,
+  "pixels": "256x241",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-portraits/wanderer.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wanderer.png",
   "original_name": "Wanderer",
   "bytes": 19368,
   "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/wriothesley.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Wriothesley.png",
+  "original_name": "Wriothesley",
+  "bytes": 14116,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/xiangling.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiangling.png",
+  "original_name": "Xiangling",
+  "bytes": 14716,
+  "pixels": "202x248",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -176,98 +1024,74 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
-  "file": "assets/character-portraits/yumemizukimizuki.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png",
-  "original_name": "Yumemizuki Mizuki",
-  "bytes": 22868,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/albedo.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Albedo.png",
-  "original_name": "Albedo",
-  "bytes": 18108,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/aratakiitto.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Itto.png",
-  "original_name": "Arataki Itto",
-  "bytes": 20148,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/chiori.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png",
-  "original_name": "Chiori",
-  "bytes": 17794,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/gorou.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gorou.png",
-  "original_name": "Gorou",
-  "bytes": 20296,
-  "pixels": "255x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/illuga.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Illuga.png",
-  "original_name": "Illuga",
-  "bytes": 16290,
-  "pixels": "249x241",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kachina.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kachina.png",
-  "original_name": "Kachina",
-  "bytes": 20110,
-  "pixels": "199x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/linnea.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Linnea.png",
-  "original_name": "Linnea",
-  "bytes": 23906,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/navia.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png",
-  "original_name": "Navia",
-  "bytes": 23554,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/ningguang.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ningguang.png",
-  "original_name": "Ningguang",
-  "bytes": 19942,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/noelle.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png",
-  "original_name": "Noelle",
-  "bytes": 20088,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
   "file": "assets/character-portraits/xilonen.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xilonen.png",
   "original_name": "Xilonen",
   "bytes": 23490,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/xingqiu.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png",
+  "original_name": "Xingqiu",
+  "bytes": 13606,
+  "pixels": "213x248",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/xinyan.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xinyan.png",
+  "original_name": "Xinyan",
+  "bytes": 17276,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/yaemiko.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yae.png",
+  "original_name": "Yae Miko",
+  "bytes": 19680,
+  "pixels": "233x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/yanfei.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Feiyan.png",
+  "original_name": "Yanfei",
+  "bytes": 23032,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/yaoyao.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yaoyao.png",
+  "original_name": "Yaoyao",
+  "bytes": 17368,
+  "pixels": "244x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/yelan.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png",
+  "original_name": "Yelan",
+  "bytes": 12782,
+  "pixels": "230x249",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/yoimiya.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yoimiya.png",
+  "original_name": "Yoimiya",
+  "bytes": 20802,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/yumemizukimizuki.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mizuki.png",
+  "original_name": "Yumemizuki Mizuki",
+  "bytes": 22868,
   "pixels": "256x256",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -296,718 +1120,6 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
-  "file": "assets/character-portraits/alyosha.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alyosha.png",
-  "original_name": "Alyosha",
-  "bytes": 19474,
-  "pixels": "256x252",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/beidou.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Beidou.png",
-  "original_name": "Beidou",
-  "bytes": 19706,
-  "pixels": "250x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/clorinde.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png",
-  "original_name": "Clorinde",
-  "bytes": 17492,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/cyno.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Cyno.png",
-  "original_name": "Cyno",
-  "bytes": 17070,
-  "pixels": "226x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/danica.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Danica.png",
-  "original_name": "Danica",
-  "bytes": 17196,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/dori.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dori.png",
-  "original_name": "Dori",
-  "bytes": 20088,
-  "pixels": "220x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/fischl.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Fischl.png",
-  "original_name": "Fischl",
-  "bytes": 18024,
-  "pixels": "210x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/iansan.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Iansan.png",
-  "original_name": "Iansan",
-  "bytes": 18720,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/ineffa.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ineffa.png",
-  "original_name": "Ineffa",
-  "bytes": 18300,
-  "pixels": "209x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/keqing.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Keqing.png",
-  "original_name": "Keqing",
-  "bytes": 19992,
-  "pixels": "256x252",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kujousara.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sara.png",
-  "original_name": "Kujou Sara",
-  "bytes": 15422,
-  "pixels": "228x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kukishinobu.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shinobu.png",
-  "original_name": "Kuki Shinobu",
-  "bytes": 20782,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/lisa.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lisa.png",
-  "original_name": "Lisa",
-  "bytes": 18760,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/ororon.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Olorun.png",
-  "original_name": "Ororon",
-  "bytes": 20298,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/raidenshogun.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shougun.png",
-  "original_name": "Raiden Shogun",
-  "bytes": 17682,
-  "pixels": "241x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/razor.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png",
-  "original_name": "Razor",
-  "bytes": 14542,
-  "pixels": "248x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/sethos.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sethos.png",
-  "original_name": "Sethos",
-  "bytes": 17066,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/valeriy.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Valeriy.png",
-  "original_name": "Valeriy",
-  "bytes": 18588,
-  "pixels": "256x252",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/varesa.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Varesa.png",
-  "original_name": "Varesa",
-  "bytes": 23540,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/yaemiko.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yae.png",
-  "original_name": "Yae Miko",
-  "bytes": 19680,
-  "pixels": "233x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/alhaitham.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Alhatham.png",
-  "original_name": "Alhaitham",
-  "bytes": 16574,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/baizhu.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Baizhuer.png",
-  "original_name": "Baizhu",
-  "bytes": 17396,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/collei.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Collei.png",
-  "original_name": "Collei",
-  "bytes": 17994,
-  "pixels": "242x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/emilie.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Emilie.png",
-  "original_name": "Emilie",
-  "bytes": 21964,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kaveh.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaveh.png",
-  "original_name": "Kaveh",
-  "bytes": 18552,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kinich.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kinich.png",
-  "original_name": "Kinich",
-  "bytes": 15566,
-  "pixels": "222x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kirara.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Momoka.png",
-  "original_name": "Kirara",
-  "bytes": 18208,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/lauma.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lauma.png",
-  "original_name": "Lauma",
-  "bytes": 19236,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/nahida.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nahida.png",
-  "original_name": "Nahida",
-  "bytes": 22834,
-  "pixels": "250x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/nefer.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nefer.png",
-  "original_name": "Nefer",
-  "bytes": 18120,
-  "pixels": "223x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/tighnari.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tighnari.png",
-  "original_name": "Tighnari",
-  "bytes": 19090,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/yaoyao.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yaoyao.png",
-  "original_name": "Yaoyao",
-  "bytes": 17368,
-  "pixels": "244x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/aino.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aino.png",
-  "original_name": "Aino",
-  "bytes": 21148,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/barbara.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png",
-  "original_name": "Barbara",
-  "bytes": 22556,
-  "pixels": "237x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/candace.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Candace.png",
-  "original_name": "Candace",
-  "bytes": 17914,
-  "pixels": "226x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/columbina.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Columbina.png",
-  "original_name": "Columbina",
-  "bytes": 18826,
-  "pixels": "242x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/dahlia.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dahlia.png",
-  "original_name": "Dahlia",
-  "bytes": 16236,
-  "pixels": "254x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/furina.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Furina.png",
-  "original_name": "Furina",
-  "bytes": 21240,
-  "pixels": "219x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kamisatoayato.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayato.png",
-  "original_name": "Kamisato Ayato",
-  "bytes": 18084,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/mona.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mona.png",
-  "original_name": "Mona",
-  "bytes": 23304,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/mualani.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mualani.png",
-  "original_name": "Mualani",
-  "bytes": 17190,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/nilou.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nilou.png",
-  "original_name": "Nilou",
-  "bytes": 21942,
-  "pixels": "227x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/sangonomiyakokomi.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kokomi.png",
-  "original_name": "Sangonomiya Kokomi",
-  "bytes": 16468,
-  "pixels": "235x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/sigewinne.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png",
-  "original_name": "Sigewinne",
-  "bytes": 20756,
-  "pixels": "220x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/tartaglia.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png",
-  "original_name": "Tartaglia",
-  "bytes": 17584,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/vodyanitsa.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Vodyanitsa.png",
-  "original_name": "Vodyanitsa",
-  "bytes": 20560,
-  "pixels": "256x241",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/xingqiu.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xingqiu.png",
-  "original_name": "Xingqiu",
-  "bytes": 13606,
-  "pixels": "213x248",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/yelan.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yelan.png",
-  "original_name": "Yelan",
-  "bytes": 12782,
-  "pixels": "230x249",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/amber.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ambor.png",
-  "original_name": "Amber",
-  "bytes": 12960,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/arlecchino.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png",
-  "original_name": "Arlecchino",
-  "bytes": 16722,
-  "pixels": "233x248",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/bennett.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Bennett.png",
-  "original_name": "Bennett",
-  "bytes": 17052,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/chevreuse.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png",
-  "original_name": "Chevreuse",
-  "bytes": 18462,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/dehya.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Dehya.png",
-  "original_name": "Dehya",
-  "bytes": 17558,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/diluc.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png",
-  "original_name": "Diluc",
-  "bytes": 16094,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/durin.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Durin.png",
-  "original_name": "Durin",
-  "bytes": 19582,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/gaming.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Gaming.png",
-  "original_name": "Gaming",
-  "bytes": 14078,
-  "pixels": "248x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/hutao.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Hutao.png",
-  "original_name": "Hu Tao",
-  "bytes": 16120,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/klee.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Klee.png",
-  "original_name": "Klee",
-  "bytes": 20746,
-  "pixels": "252x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/lyney.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png",
-  "original_name": "Lyney",
-  "bytes": 13852,
-  "pixels": "239x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/mavuika.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mavuika.png",
-  "original_name": "Mavuika",
-  "bytes": 22192,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/nicole.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Nicole.png",
-  "original_name": "Nicole",
-  "bytes": 19642,
-  "pixels": "230x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/thoma.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tohma.png",
-  "original_name": "Thoma",
-  "bytes": 15164,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/xiangling.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xiangling.png",
-  "original_name": "Xiangling",
-  "bytes": 14716,
-  "pixels": "202x248",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/xinyan.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Xinyan.png",
-  "original_name": "Xinyan",
-  "bytes": 17276,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/yanfei.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Feiyan.png",
-  "original_name": "Yanfei",
-  "bytes": 23032,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/yoimiya.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Yoimiya.png",
-  "original_name": "Yoimiya",
-  "bytes": 20802,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/aloy.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Aloy.png",
-  "original_name": "Aloy",
-  "bytes": 16096,
-  "pixels": "225x252",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/anastasya.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Anastasya.png",
-  "original_name": "Anastasya",
-  "bytes": 22248,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/charlotte.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Charlotte.png",
-  "original_name": "Charlotte",
-  "bytes": 18140,
-  "pixels": "248x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/chongyun.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chongyun.png",
-  "original_name": "Chongyun",
-  "bytes": 16850,
-  "pixels": "239x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/citlali.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Citlali.png",
-  "original_name": "Citlali",
-  "bytes": 19628,
-  "pixels": "226x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/diona.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diona.png",
-  "original_name": "Diona",
-  "bytes": 17826,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/escoffier.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Escoffier.png",
-  "original_name": "Escoffier",
-  "bytes": 21758,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/eula.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png",
-  "original_name": "Eula",
-  "bytes": 21050,
-  "pixels": "254x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/freminet.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png",
-  "original_name": "Freminet",
-  "bytes": 16720,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/ganyu.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ganyu.png",
-  "original_name": "Ganyu",
-  "bytes": 17702,
-  "pixels": "232x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kaeya.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png",
-  "original_name": "Kaeya",
-  "bytes": 15184,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/kamisatoayaka.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Ayaka.png",
-  "original_name": "Kamisato Ayaka",
-  "bytes": 14934,
-  "pixels": "233x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/layla.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Layla.png",
-  "original_name": "Layla",
-  "bytes": 16896,
-  "pixels": "256x252",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/lohen.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Lohen.png",
-  "original_name": "Lohen",
-  "bytes": 20256,
-  "pixels": "256x248",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/mika.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Mika.png",
-  "original_name": "Mika",
-  "bytes": 17854,
-  "pixels": "237x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/odette.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Odette.png",
-  "original_name": "Odette",
-  "bytes": 19814,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/qiqi.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Qiqi.png",
-  "original_name": "Qiqi",
-  "bytes": 17612,
-  "pixels": "198x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/rosaria.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Rosaria.png",
-  "original_name": "Rosaria",
-  "bytes": 15800,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/sandrone.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_MarionetteNew.png",
-  "original_name": "Sandrone",
-  "bytes": 17660,
-  "pixels": "227x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/shenhe.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Shenhe.png",
-  "original_name": "Shenhe",
-  "bytes": 16584,
-  "pixels": "244x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/skirk.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_SkirkNew.png",
-  "original_name": "Skirk",
-  "bytes": 20366,
-  "pixels": "252x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/aether.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerBoy.png",
-  "original_name": "Aether",
-  "bytes": 17888,
-  "pixels": "220x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/character-portraits/lumine.webp",
-  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_PlayerGirl.png",
-  "original_name": "Lumine",
-  "bytes": 18726,
-  "pixels": "256x256",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
   "file": "assets/character-splash-art/flins.webp",
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Flins.png",
   "original_name": "Flins",
@@ -1020,6 +1132,14 @@
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Mitya.png",
   "original_name": "Mitya",
   "bytes": 114254,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/neuvillette.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Neuvillette.png",
+  "original_name": "Neuvillette",
+  "bytes": 149672,
   "pixels": "1100x550",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -1040,11 +1160,2603 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
-  "file": "assets/character-splash-art/neuvillette.webp",
-  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Neuvillette.png",
-  "original_name": "Neuvillette",
-  "bytes": 149672,
-  "pixels": "1100x550",
+  "file": "assets/element-icons/anemo.svg",
+  "source": "https://static.wikia.nocookie.net/gensin-impact/images/1/10/Element_Anemo.svg/revision/latest?cb=20240401115016",
+  "original_name": "File:Element Anemo.svg",
+  "bytes": 11328,
+  "pixels": "vector",
+  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
+ },
+ {
+  "file": "assets/element-icons/cryo.svg",
+  "source": "https://static.wikia.nocookie.net/gensin-impact/images/7/72/Element_Cryo.svg/revision/latest?cb=20240401115157",
+  "original_name": "File:Element Cryo.svg",
+  "bytes": 56554,
+  "pixels": "vector",
+  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
+ },
+ {
+  "file": "assets/element-icons/dendro.svg",
+  "source": "https://static.wikia.nocookie.net/gensin-impact/images/7/73/Element_Dendro.svg/revision/latest?cb=20240401115226",
+  "original_name": "File:Element Dendro.svg",
+  "bytes": 11605,
+  "pixels": "vector",
+  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
+ },
+ {
+  "file": "assets/element-icons/electro.svg",
+  "source": "https://static.wikia.nocookie.net/gensin-impact/images/f/ff/Element_Electro.svg/revision/latest?cb=20240401115329",
+  "original_name": "File:Element Electro.svg",
+  "bytes": 34092,
+  "pixels": "vector",
+  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
+ },
+ {
+  "file": "assets/element-icons/geo.svg",
+  "source": "https://static.wikia.nocookie.net/gensin-impact/images/9/9b/Element_Geo.svg/revision/latest?cb=20240401115352",
+  "original_name": "File:Element Geo.svg",
+  "bytes": 40157,
+  "pixels": "vector",
+  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
+ },
+ {
+  "file": "assets/element-icons/hydro.svg",
+  "source": "https://static.wikia.nocookie.net/gensin-impact/images/8/80/Element_Hydro.svg/revision/latest?cb=20240401115449",
+  "original_name": "File:Element Hydro.svg",
+  "bytes": 28073,
+  "pixels": "vector",
+  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
+ },
+ {
+  "file": "assets/element-icons/pyro.svg",
+  "source": "https://static.wikia.nocookie.net/gensin-impact/images/2/2c/Element_Pyro.svg/revision/latest?cb=20240401115510",
+  "original_name": "File:Element Pyro.svg",
+  "bytes": 21160,
+  "pixels": "vector",
+  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
+ },
+ {
+  "file": "assets/material-icons/100021.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100021.png",
+  "original_name": "Wolfhook",
+  "bytes": 1924,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100022.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100022.png",
+  "original_name": "Valberry",
+  "bytes": 1166,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100023.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100023.png",
+  "original_name": "Cecilia",
+  "bytes": 1952,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100024.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100024.png",
+  "original_name": "Windwheel Aster",
+  "bytes": 2194,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100025.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100025.png",
+  "original_name": "Philanemo Mushroom",
+  "bytes": 1566,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100027.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100027.png",
+  "original_name": "Jueyun Chili",
+  "bytes": 1104,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100028.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100028.png",
+  "original_name": "Noctilucous Jade",
+  "bytes": 1350,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100029.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100029.png",
+  "original_name": "Silk Flower",
+  "bytes": 2368,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100030.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100030.png",
+  "original_name": "Glaze Lily",
+  "bytes": 2672,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100031.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100031.png",
+  "original_name": "Qingxin",
+  "bytes": 1716,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100033.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100033.png",
+  "original_name": "Starconch",
+  "bytes": 1440,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100034.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100034.png",
+  "original_name": "Violetgrass",
+  "bytes": 2004,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100055.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100055.png",
+  "original_name": "Small Lamp Grass",
+  "bytes": 2042,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100056.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100056.png",
+  "original_name": "Calla Lily",
+  "bytes": 1808,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100057.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100057.png",
+  "original_name": "Dandelion Seed",
+  "bytes": 1356,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/100058.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_100058.png",
+  "original_name": "Cor Lapis",
+  "bytes": 1400,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101201.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101201.png",
+  "original_name": "Onikabuto",
+  "bytes": 1654,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101202.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101202.png",
+  "original_name": "Sakura Bloom",
+  "bytes": 1322,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101203.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101203.png",
+  "original_name": "Crystal Marrow",
+  "bytes": 1572,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101204.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101204.png",
+  "original_name": "Dendrobium",
+  "bytes": 2334,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101205.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101205.png",
+  "original_name": "Naku Weed",
+  "bytes": 1984,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101206.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101206.png",
+  "original_name": "Sea Ganoderma",
+  "bytes": 1934,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101207.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101207.png",
+  "original_name": "Sango Pearl",
+  "bytes": 1178,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101208.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101208.png",
+  "original_name": "Amakumo Fruit",
+  "bytes": 1120,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101209.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101209.png",
+  "original_name": "Fluorescent Fungus",
+  "bytes": 1530,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101213.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101213.png",
+  "original_name": "Rukkhashava Mushrooms",
+  "bytes": 1736,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101214.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101214.png",
+  "original_name": "Padisarah",
+  "bytes": 2054,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101215.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101215.png",
+  "original_name": "Nilotpala Lotus",
+  "bytes": 2160,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101217.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101217.png",
+  "original_name": "Kalpalata Lotus",
+  "bytes": 1758,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101220.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101220.png",
+  "original_name": "Henna Berry",
+  "bytes": 1474,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101222.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101222.png",
+  "original_name": "Sand Grease Pupa",
+  "bytes": 1164,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101223.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101223.png",
+  "original_name": "Mourning Flower",
+  "bytes": 2500,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101224.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101224.png",
+  "original_name": "Trishiraite",
+  "bytes": 1270,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101225.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101225.png",
+  "original_name": "Scarab",
+  "bytes": 1764,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101232.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101232.png",
+  "original_name": "Beryl Conch",
+  "bytes": 1552,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101233.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101233.png",
+  "original_name": "Romaritime Flower",
+  "bytes": 1366,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101235.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101235.png",
+  "original_name": "Lumidouce Bell",
+  "bytes": 1648,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101236.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101236.png",
+  "original_name": "Rainbow Rose",
+  "bytes": 2048,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101237.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101237.png",
+  "original_name": "Lumitoile",
+  "bytes": 1400,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101238.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101238.png",
+  "original_name": "Lakelight Lily",
+  "bytes": 1922,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101239.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101239.png",
+  "original_name": "Subdetection Unit",
+  "bytes": 1686,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101240.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101240.png",
+  "original_name": "Spring of the First Dewdrop",
+  "bytes": 1518,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101241.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101241.png",
+  "original_name": "Clearwater Jade",
+  "bytes": 1370,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101247.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101247.png",
+  "original_name": "Sprayfeather Gill",
+  "bytes": 1930,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101248.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101248.png",
+  "original_name": "Brilliant Chrysanthemum",
+  "bytes": 1708,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101249.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101249.png",
+  "original_name": "Quenepa Berry",
+  "bytes": 1604,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101250.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101250.png",
+  "original_name": "Saurian Claw Succulent",
+  "bytes": 1712,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101252.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101252.png",
+  "original_name": "Glowing Hornshroom",
+  "bytes": 1600,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101253.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101253.png",
+  "original_name": "Withering Purpurbloom",
+  "bytes": 2130,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101254.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101254.png",
+  "original_name": "Skysplit Gembloom",
+  "bytes": 1932,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101255.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101255.png",
+  "original_name": "Dracolite",
+  "bytes": 1454,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101257.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101257.png",
+  "original_name": "Portable Bearing",
+  "bytes": 1604,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101261.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101261.png",
+  "original_name": "Frostlamp Flower",
+  "bytes": 2074,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101263.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101263.png",
+  "original_name": "Moonfall Silver",
+  "bytes": 1816,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101268.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101268.png",
+  "original_name": "Winter Icelea",
+  "bytes": 1252,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101269.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101269.png",
+  "original_name": "Pine Amber",
+  "bytes": 1420,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101272.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101272.png",
+  "original_name": "Etherwing Moth",
+  "bytes": 2406,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101273.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101273.png",
+  "original_name": "Fairy Wormwood",
+  "bytes": 2500,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101274.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101274.png",
+  "original_name": "Kristallfold",
+  "bytes": 2082,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101275.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101275.png",
+  "original_name": "Frostfairy Flower",
+  "bytes": 2158,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101276.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101276.png",
+  "original_name": "Flockingweed",
+  "bytes": 2332,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/101277.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_101277.png",
+  "original_name": "Golden Fern",
+  "bytes": 1986,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104101.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104101.png",
+  "original_name": "Brilliant Diamond Sliver",
+  "bytes": 1668,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104102.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104102.png",
+  "original_name": "Brilliant Diamond Fragment",
+  "bytes": 1464,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104103.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104103.png",
+  "original_name": "Brilliant Diamond Chunk",
+  "bytes": 1568,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104104.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104104.png",
+  "original_name": "Brilliant Diamond Gemstone",
+  "bytes": 1746,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104111.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104111.png",
+  "original_name": "Agnidus Agate Sliver",
+  "bytes": 944,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104112.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104112.png",
+  "original_name": "Agnidus Agate Fragment",
+  "bytes": 806,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104113.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104113.png",
+  "original_name": "Agnidus Agate Chunk",
+  "bytes": 1030,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104114.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104114.png",
+  "original_name": "Agnidus Agate Gemstone",
+  "bytes": 1100,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104121.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104121.png",
+  "original_name": "Varunada Lazurite Sliver",
+  "bytes": 984,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104122.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104122.png",
+  "original_name": "Varunada Lazurite Fragment",
+  "bytes": 900,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104123.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104123.png",
+  "original_name": "Varunada Lazurite Chunk",
+  "bytes": 1098,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104124.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104124.png",
+  "original_name": "Varunada Lazurite Gemstone",
+  "bytes": 1136,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104131.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104131.png",
+  "original_name": "Nagadus Emerald Sliver",
+  "bytes": 908,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104132.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104132.png",
+  "original_name": "Nagadus Emerald Fragment",
+  "bytes": 790,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104133.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104133.png",
+  "original_name": "Nagadus Emerald Chunk",
+  "bytes": 1056,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104134.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104134.png",
+  "original_name": "Nagadus Emerald Gemstone",
+  "bytes": 1134,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104141.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104141.png",
+  "original_name": "Vajrada Amethyst Sliver",
+  "bytes": 910,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104142.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104142.png",
+  "original_name": "Vajrada Amethyst Fragment",
+  "bytes": 876,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104143.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104143.png",
+  "original_name": "Vajrada Amethyst Chunk",
+  "bytes": 1092,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104144.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104144.png",
+  "original_name": "Vajrada Amethyst Gemstone",
+  "bytes": 1140,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104151.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104151.png",
+  "original_name": "Vayuda Turquoise Sliver",
+  "bytes": 882,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104152.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104152.png",
+  "original_name": "Vayuda Turquoise Fragment",
+  "bytes": 814,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104153.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104153.png",
+  "original_name": "Vayuda Turquoise Chunk",
+  "bytes": 1024,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104154.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104154.png",
+  "original_name": "Vayuda Turquoise Gemstone",
+  "bytes": 1092,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104161.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104161.png",
+  "original_name": "Shivada Jade Sliver",
+  "bytes": 944,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104162.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104162.png",
+  "original_name": "Shivada Jade Fragment",
+  "bytes": 824,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104163.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104163.png",
+  "original_name": "Shivada Jade Chunk",
+  "bytes": 1084,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104164.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104164.png",
+  "original_name": "Shivada Jade Gemstone",
+  "bytes": 1110,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104171.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104171.png",
+  "original_name": "Prithiva Topaz Sliver",
+  "bytes": 954,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104172.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104172.png",
+  "original_name": "Prithiva Topaz Fragment",
+  "bytes": 858,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104173.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104173.png",
+  "original_name": "Prithiva Topaz Chunk",
+  "bytes": 1080,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104174.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104174.png",
+  "original_name": "Prithiva Topaz Gemstone",
+  "bytes": 1106,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104301.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104301.png",
+  "original_name": "Teachings of Freedom",
+  "bytes": 1502,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104302.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104302.png",
+  "original_name": "Guide to Freedom",
+  "bytes": 1678,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104303.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104303.png",
+  "original_name": "Philosophies of Freedom",
+  "bytes": 1818,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104304.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104304.png",
+  "original_name": "Teachings of Resistance",
+  "bytes": 1510,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104305.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104305.png",
+  "original_name": "Guide to Resistance",
+  "bytes": 1676,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104306.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104306.png",
+  "original_name": "Philosophies of Resistance",
+  "bytes": 1832,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104307.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104307.png",
+  "original_name": "Teachings of Ballad",
+  "bytes": 1518,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104308.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104308.png",
+  "original_name": "Guide to Ballad",
+  "bytes": 1668,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104309.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104309.png",
+  "original_name": "Philosophies of Ballad",
+  "bytes": 1862,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104310.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104310.png",
+  "original_name": "Teachings of Prosperity",
+  "bytes": 1604,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104311.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104311.png",
+  "original_name": "Guide to Prosperity",
+  "bytes": 1732,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104312.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104312.png",
+  "original_name": "Philosophies of Prosperity",
+  "bytes": 2118,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104313.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104313.png",
+  "original_name": "Teachings of Diligence",
+  "bytes": 1592,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104314.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104314.png",
+  "original_name": "Guide to Diligence",
+  "bytes": 1764,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104315.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104315.png",
+  "original_name": "Philosophies of Diligence",
+  "bytes": 2084,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104316.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104316.png",
+  "original_name": "Teachings of Gold",
+  "bytes": 1618,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104317.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104317.png",
+  "original_name": "Guide to Gold",
+  "bytes": 1752,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104318.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104318.png",
+  "original_name": "Philosophies of Gold",
+  "bytes": 2086,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104319.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104319.png",
+  "original_name": "Crown of Insight",
+  "bytes": 2168,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104320.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104320.png",
+  "original_name": "Teachings of Transience",
+  "bytes": 1402,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104321.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104321.png",
+  "original_name": "Guide to Transience",
+  "bytes": 1634,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104322.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104322.png",
+  "original_name": "Philosophies of Transience",
+  "bytes": 2022,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104323.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104323.png",
+  "original_name": "Teachings of Elegance",
+  "bytes": 1394,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104324.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104324.png",
+  "original_name": "Guide to Elegance",
+  "bytes": 1632,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104325.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104325.png",
+  "original_name": "Philosophies of Elegance",
+  "bytes": 2026,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104326.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104326.png",
+  "original_name": "Teachings of Light",
+  "bytes": 1370,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104327.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104327.png",
+  "original_name": "Guide to Light",
+  "bytes": 1638,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104328.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104328.png",
+  "original_name": "Philosophies of Light",
+  "bytes": 2008,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104329.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104329.png",
+  "original_name": "Teachings of Admonition",
+  "bytes": 1352,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104330.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104330.png",
+  "original_name": "Guide to Admonition",
+  "bytes": 1414,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104331.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104331.png",
+  "original_name": "Philosophies of Admonition",
+  "bytes": 1516,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104332.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104332.png",
+  "original_name": "Teachings of Ingenuity",
+  "bytes": 1274,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104333.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104333.png",
+  "original_name": "Guide to Ingenuity",
+  "bytes": 1400,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104334.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104334.png",
+  "original_name": "Philosophies of Ingenuity",
+  "bytes": 1484,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104335.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104335.png",
+  "original_name": "Teachings of Praxis",
+  "bytes": 1280,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104336.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104336.png",
+  "original_name": "Guide to Praxis",
+  "bytes": 1394,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104337.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104337.png",
+  "original_name": "Philosophies of Praxis",
+  "bytes": 1494,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104338.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104338.png",
+  "original_name": "Teachings of Equity",
+  "bytes": 1400,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104339.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104339.png",
+  "original_name": "Guide to Equity",
+  "bytes": 1508,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104340.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104340.png",
+  "original_name": "Philosophies of Equity",
+  "bytes": 1616,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104341.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104341.png",
+  "original_name": "Teachings of Justice",
+  "bytes": 1394,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104342.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104342.png",
+  "original_name": "Guide to Justice",
+  "bytes": 1498,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104343.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104343.png",
+  "original_name": "Philosophies of Justice",
+  "bytes": 1592,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104344.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104344.png",
+  "original_name": "Teachings of Order",
+  "bytes": 1370,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104345.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104345.png",
+  "original_name": "Guide to Order",
+  "bytes": 1478,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104346.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104346.png",
+  "original_name": "Philosophies of Order",
+  "bytes": 1616,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104347.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104347.png",
+  "original_name": "Teachings of Contention",
+  "bytes": 1480,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104348.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104348.png",
+  "original_name": "Guide to Contention",
+  "bytes": 1596,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104349.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104349.png",
+  "original_name": "Philosophies of Contention",
+  "bytes": 1720,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104350.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104350.png",
+  "original_name": "Teachings of Kindling",
+  "bytes": 1468,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104351.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104351.png",
+  "original_name": "Guide to Kindling",
+  "bytes": 1574,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104352.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104352.png",
+  "original_name": "Philosophies of Kindling",
+  "bytes": 1728,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104353.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104353.png",
+  "original_name": "Teachings of Conflict",
+  "bytes": 1464,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104354.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104354.png",
+  "original_name": "Guide to Conflict",
+  "bytes": 1588,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104355.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104355.png",
+  "original_name": "Philosophies of Conflict",
+  "bytes": 1718,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104356.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104356.png",
+  "original_name": "Teachings of Moonlight",
+  "bytes": 1362,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104357.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104357.png",
+  "original_name": "Guide to Moonlight",
+  "bytes": 1504,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104358.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104358.png",
+  "original_name": "Philosophies of Moonlight",
+  "bytes": 1612,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104359.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104359.png",
+  "original_name": "Teachings of Elysium",
+  "bytes": 1380,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104360.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104360.png",
+  "original_name": "Guide to Elysium",
+  "bytes": 1498,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104361.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104361.png",
+  "original_name": "Philosophies of Elysium",
+  "bytes": 1600,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104362.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104362.png",
+  "original_name": "Teachings of Vagrancy",
+  "bytes": 1348,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104363.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104363.png",
+  "original_name": "Guide to Vagrancy",
+  "bytes": 1516,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104364.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104364.png",
+  "original_name": "Philosophies of Vagrancy",
+  "bytes": 1598,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104365.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104365.png",
+  "original_name": "Teachings of Charity",
+  "bytes": 1564,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104366.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104366.png",
+  "original_name": "Guide to Charity",
+  "bytes": 1784,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104367.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104367.png",
+  "original_name": "Philosophies of Charity",
+  "bytes": 1982,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104368.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104368.png",
+  "original_name": "Teachings of Fortitude",
+  "bytes": 1580,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104369.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104369.png",
+  "original_name": "Guide to Fortitude",
+  "bytes": 1800,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104370.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104370.png",
+  "original_name": "Philosophies of Fortitude",
+  "bytes": 1956,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104371.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104371.png",
+  "original_name": "Teachings of Glory",
+  "bytes": 1566,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104372.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104372.png",
+  "original_name": "Guide to Glory",
+  "bytes": 1758,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/104373.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_104373.png",
+  "original_name": "Philosophies of Glory",
+  "bytes": 1966,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112002.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112002.png",
+  "original_name": "Slime Condensate",
+  "bytes": 750,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112003.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112003.png",
+  "original_name": "Slime Secretions",
+  "bytes": 946,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112004.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112004.png",
+  "original_name": "Slime Concentrate",
+  "bytes": 1362,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112005.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112005.png",
+  "original_name": "Damaged Mask",
+  "bytes": 1408,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112006.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112006.png",
+  "original_name": "Stained Mask",
+  "bytes": 1480,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112007.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112007.png",
+  "original_name": "Ominous Mask",
+  "bytes": 1798,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112008.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112008.png",
+  "original_name": "Divining Scroll",
+  "bytes": 1484,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112009.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112009.png",
+  "original_name": "Sealed Scroll",
+  "bytes": 1864,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112010.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112010.png",
+  "original_name": "Forbidden Curse Scroll",
+  "bytes": 1894,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112011.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112011.png",
+  "original_name": "Firm Arrowhead",
+  "bytes": 1012,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112012.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112012.png",
+  "original_name": "Sharp Arrowhead",
+  "bytes": 1148,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112013.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112013.png",
+  "original_name": "Weathered Arrowhead",
+  "bytes": 1336,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112032.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112032.png",
+  "original_name": "Recruit's Insignia",
+  "bytes": 1202,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112033.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112033.png",
+  "original_name": "Sergeant's Insignia",
+  "bytes": 1550,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112034.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112034.png",
+  "original_name": "Lieutenant's Insignia",
+  "bytes": 1508,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112035.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112035.png",
+  "original_name": "Treasure Hoarder Insignia",
+  "bytes": 918,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112036.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112036.png",
+  "original_name": "Silver Raven Insignia",
+  "bytes": 1102,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112037.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112037.png",
+  "original_name": "Golden Raven Insignia",
+  "bytes": 1218,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112038.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112038.png",
+  "original_name": "Whopperflower Nectar",
+  "bytes": 1704,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112039.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112039.png",
+  "original_name": "Shimmering Nectar",
+  "bytes": 1962,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112040.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112040.png",
+  "original_name": "Energy Nectar",
+  "bytes": 2176,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112044.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112044.png",
+  "original_name": "Old Handguard",
+  "bytes": 1606,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112045.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112045.png",
+  "original_name": "Kageuchi Handguard",
+  "bytes": 1690,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112046.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112046.png",
+  "original_name": "Famed Handguard",
+  "bytes": 2006,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112053.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112053.png",
+  "original_name": "Spectral Husk",
+  "bytes": 1578,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112054.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112054.png",
+  "original_name": "Spectral Heart",
+  "bytes": 2174,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112055.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112055.png",
+  "original_name": "Spectral Nucleus",
+  "bytes": 2698,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112059.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112059.png",
+  "original_name": "Fungal Spores",
+  "bytes": 1234,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112060.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112060.png",
+  "original_name": "Luminescent Pollen",
+  "bytes": 1466,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112061.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112061.png",
+  "original_name": "Crystalline Cyst Dust",
+  "bytes": 1550,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112065.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112065.png",
+  "original_name": "Faded Red Satin",
+  "bytes": 992,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112066.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112066.png",
+  "original_name": "Trimmed Red Silk",
+  "bytes": 1262,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112067.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112067.png",
+  "original_name": "Rich Red Brocade",
+  "bytes": 1612,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112080.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112080.png",
+  "original_name": "Transoceanic Pearl",
+  "bytes": 852,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112081.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112081.png",
+  "original_name": "Transoceanic Chunk",
+  "bytes": 1158,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112082.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112082.png",
+  "original_name": "Xenochromatic Crystal",
+  "bytes": 1408,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112083.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112083.png",
+  "original_name": "Meshing Gear",
+  "bytes": 1146,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112084.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112084.png",
+  "original_name": "Mechanical Spur Gear",
+  "bytes": 1502,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112085.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112085.png",
+  "original_name": "Artificed Dynamic Gear",
+  "bytes": 2166,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112101.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112101.png",
+  "original_name": "Juvenile Fang",
+  "bytes": 862,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112102.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112102.png",
+  "original_name": "Seasoned Fang",
+  "bytes": 990,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112103.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112103.png",
+  "original_name": "Tyrant's Fang",
+  "bytes": 1156,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112104.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112104.png",
+  "original_name": "Sentry's Wooden Whistle",
+  "bytes": 1180,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112105.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112105.png",
+  "original_name": "Warrior's Metal Whistle",
+  "bytes": 1184,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112106.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112106.png",
+  "original_name": "Saurian-Crowned Warrior's Golden Whistle",
+  "bytes": 1642,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112122.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112122.png",
+  "original_name": "Broken Drive Shaft",
+  "bytes": 800,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112123.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112123.png",
+  "original_name": "Reinforced Drive Shaft",
+  "bytes": 1006,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112124.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112124.png",
+  "original_name": "Precision Drive Shaft",
+  "bytes": 1236,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112125.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112125.png",
+  "original_name": "Tattered Warrant",
+  "bytes": 866,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112126.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112126.png",
+  "original_name": "Immaculate Warrant",
+  "bytes": 1198,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112127.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112127.png",
+  "original_name": "Frost-Etched Warrant",
+  "bytes": 2128,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112146.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112146.png",
+  "original_name": "Ethereal Glimmershard",
+  "bytes": 1548,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112147.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112147.png",
+  "original_name": "Ethereal Crystal",
+  "bytes": 1956,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112148.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112148.png",
+  "original_name": "Ethereal Crystalscale Stone",
+  "bytes": 2472,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112149.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112149.png",
+  "original_name": "Chimeric Core",
+  "bytes": 1160,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112150.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112150.png",
+  "original_name": "Symbiotic Chimeric Nucleus",
+  "bytes": 1774,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/112151.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_112151.png",
+  "original_name": "Prime Chimeric Nexus",
+  "bytes": 2376,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113001.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113001.png",
+  "original_name": "Hurricane Seed",
+  "bytes": 1922,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113002.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113002.png",
+  "original_name": "Lightning Prism",
+  "bytes": 2160,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113003.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113003.png",
+  "original_name": "Dvalin's Plume",
+  "bytes": 2062,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113004.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113004.png",
+  "original_name": "Dvalin's Claw",
+  "bytes": 1638,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113005.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113005.png",
+  "original_name": "Dvalin's Sigh",
+  "bytes": 2202,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113006.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113006.png",
+  "original_name": "Tail of Boreas",
+  "bytes": 1576,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113007.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113007.png",
+  "original_name": "Ring of Boreas",
+  "bytes": 1506,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113008.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113008.png",
+  "original_name": "Spirit Locket of Boreas",
+  "bytes": 1250,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113009.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113009.png",
+  "original_name": "Basalt Pillar",
+  "bytes": 2134,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113010.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113010.png",
+  "original_name": "Hoarfrost Core",
+  "bytes": 1744,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113011.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113011.png",
+  "original_name": "Everflame Seed",
+  "bytes": 1898,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113012.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113012.png",
+  "original_name": "Cleansing Heart",
+  "bytes": 1726,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113013.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113013.png",
+  "original_name": "Tusk of Monoceros Caeli",
+  "bytes": 2002,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113014.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113014.png",
+  "original_name": "Shard of a Foul Legacy",
+  "bytes": 1748,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113015.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113015.png",
+  "original_name": "Shadow of the Warrior",
+  "bytes": 1602,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113016.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113016.png",
+  "original_name": "Juvenile Jade",
+  "bytes": 1502,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113017.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113017.png",
+  "original_name": "Dragon Lord's Crown",
+  "bytes": 1782,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113018.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113018.png",
+  "original_name": "Bloodjade Branch",
+  "bytes": 2792,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113019.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113019.png",
+  "original_name": "Gilded Scale",
+  "bytes": 1642,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113020.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113020.png",
+  "original_name": "Crystalline Bloom",
+  "bytes": 3666,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113022.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113022.png",
+  "original_name": "Marionette Core",
+  "bytes": 1168,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113023.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113023.png",
+  "original_name": "Perpetual Heart",
+  "bytes": 1504,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113024.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113024.png",
+  "original_name": "Smoldering Pearl",
+  "bytes": 2452,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113025.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113025.png",
+  "original_name": "Molten Moment",
+  "bytes": 2328,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113026.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113026.png",
+  "original_name": "Hellfire Butterfly",
+  "bytes": 3036,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113027.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113027.png",
+  "original_name": "Ashen Heart",
+  "bytes": 2006,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113028.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113028.png",
+  "original_name": "Dew of Repudiation",
+  "bytes": 2146,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113029.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113029.png",
+  "original_name": "Storm Beads",
+  "bytes": 1716,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113030.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113030.png",
+  "original_name": "Riftborn Regalia",
+  "bytes": 1340,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113031.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113031.png",
+  "original_name": "Dragonheir's False Fin",
+  "bytes": 1574,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113032.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113032.png",
+  "original_name": "Mudra of the Malefic General",
+  "bytes": 1844,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113033.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113033.png",
+  "original_name": "Tears of the Calamitous God",
+  "bytes": 1664,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113034.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113034.png",
+  "original_name": "The Meaning of Aeons",
+  "bytes": 1884,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113035.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113035.png",
+  "original_name": "Runic Fang",
+  "bytes": 1398,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113036.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113036.png",
+  "original_name": "Majestic Hooked Beak",
+  "bytes": 1668,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113037.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113037.png",
+  "original_name": "Thunderclap Fruitcore",
+  "bytes": 1922,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113038.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113038.png",
+  "original_name": "Perpetual Caliber",
+  "bytes": 1746,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113039.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113039.png",
+  "original_name": "Light Guiding Tetrahedron",
+  "bytes": 1482,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113040.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113040.png",
+  "original_name": "Quelled Creeper",
+  "bytes": 2398,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113041.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113041.png",
+  "original_name": "Puppet Strings",
+  "bytes": 1708,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113042.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113042.png",
+  "original_name": "Mirror of Mushin",
+  "bytes": 1908,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113043.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113043.png",
+  "original_name": "Daka's Bell",
+  "bytes": 1844,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113044.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113044.png",
+  "original_name": "Pseudo-Stamens",
+  "bytes": 2000,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113045.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113045.png",
+  "original_name": "Evergloom Ring",
+  "bytes": 2552,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113046.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113046.png",
+  "original_name": "Worldspan Fern",
+  "bytes": 1952,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113047.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113047.png",
+  "original_name": "Primordial Greenbloom",
+  "bytes": 1754,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113048.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113048.png",
+  "original_name": "Everamber",
+  "bytes": 1640,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113049.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113049.png",
+  "original_name": "Artificed Spare Clockwork Component — Coppelia",
+  "bytes": 2354,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113050.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113050.png",
+  "original_name": "Artificed Spare Clockwork Component — Coppelius",
+  "bytes": 2174,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113051.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113051.png",
+  "original_name": "Emperor's Resolution",
+  "bytes": 1626,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113052.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113052.png",
+  "original_name": "\"Tourbillon Device\"",
+  "bytes": 2324,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113053.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113053.png",
+  "original_name": "Fontemer Unihorn",
+  "bytes": 1874,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113054.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113054.png",
+  "original_name": "Lightless Silk String",
+  "bytes": 2068,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113055.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113055.png",
+  "original_name": "Lightless Eye of the Maelstrom",
+  "bytes": 1960,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113056.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113056.png",
+  "original_name": "Lightless Mass",
+  "bytes": 2108,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113057.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113057.png",
+  "original_name": "Water That Failed To Transcend",
+  "bytes": 2348,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113058.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113058.png",
+  "original_name": "Cloudseam Scale",
+  "bytes": 2262,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113059.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113059.png",
+  "original_name": "Fragment of a Golden Melody",
+  "bytes": 1720,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113060.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113060.png",
+  "original_name": "Fading Candle",
+  "bytes": 2326,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113061.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113061.png",
+  "original_name": "Silken Feather",
+  "bytes": 1942,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113062.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113062.png",
+  "original_name": "Denial and Judgment",
+  "bytes": 2406,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113064.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113064.png",
+  "original_name": "Mark of the Binding Blessing",
+  "bytes": 1366,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113065.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113065.png",
+  "original_name": "Overripe Flamegranate",
+  "bytes": 1980,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113066.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113066.png",
+  "original_name": "Gold-Inscribed Secret Source Core",
+  "bytes": 1680,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113067.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113067.png",
+  "original_name": "Ensnaring Gaze",
+  "bytes": 2000,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113068.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113068.png",
+  "original_name": "Eroded Horn",
+  "bytes": 1662,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113069.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113069.png",
+  "original_name": "Eroded Sunfire",
+  "bytes": 3460,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113070.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113070.png",
+  "original_name": "Eroded Scale-Feather",
+  "bytes": 1878,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113071.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113071.png",
+  "original_name": "Talisman of the Enigmatic Land",
+  "bytes": 2334,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113072.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113072.png",
+  "original_name": "Sparkless Statue Core",
+  "bytes": 1684,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113073.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113073.png",
+  "original_name": "Ascended Sample: Knight",
+  "bytes": 1776,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113074.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113074.png",
+  "original_name": "Ascended Sample: Rook",
+  "bytes": 1534,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113075.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113075.png",
+  "original_name": "Ascended Sample: Queen",
+  "bytes": 2618,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113076.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113076.png",
+  "original_name": "Secret Source Airflow Accumulator",
+  "bytes": 1322,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113077.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113077.png",
+  "original_name": "Precision Kuuvahki Stamping Die",
+  "bytes": 1520,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113078.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113078.png",
+  "original_name": "Lightbearing Scale-Feather",
+  "bytes": 1698,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113079.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113079.png",
+  "original_name": "Radiant Antler",
+  "bytes": 2338,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113080.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113080.png",
+  "original_name": "Cyclic Military Kuuvahki Core",
+  "bytes": 1222,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113081.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113081.png",
+  "original_name": "Mask of the Virtuous Doctor",
+  "bytes": 1434,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113082.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113082.png",
+  "original_name": "Madman's Restraint",
+  "bytes": 1878,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113083.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113083.png",
+  "original_name": "Elixir of the Heretic",
+  "bytes": 1252,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113084.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113084.png",
+  "original_name": "Remnant of the Dreadwing",
+  "bytes": 1462,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113085.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113085.png",
+  "original_name": "Prismatic Severed Tail",
+  "bytes": 2422,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113086.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113086.png",
+  "original_name": "Plume of the Fallen Watcher",
+  "bytes": 1932,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113087.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113087.png",
+  "original_name": "Counterfeit Resin",
+  "bytes": 1564,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113088.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113088.png",
+  "original_name": "Twisted Withered Branch",
+  "bytes": 2858,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113089.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113089.png",
+  "original_name": "Profaned Sprout",
+  "bytes": 3600,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113090.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113090.png",
+  "original_name": "Unscorched Blossom Branch",
+  "bytes": 1800,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113091.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113091.png",
+  "original_name": "Severed Tail of the Sky-Roamer",
+  "bytes": 1552,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113092.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113092.png",
+  "original_name": "Vagabond's Cracked Armor",
+  "bytes": 1816,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113093.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113093.png",
+  "original_name": "Shattered Stability Anchor",
+  "bytes": 2084,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113095.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113095.png",
+  "original_name": "Effulgent Illusion's Crown",
+  "bytes": 3004,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/113097.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_113097.png",
+  "original_name": "Damaged Flint",
+  "bytes": 1438,
+  "pixels": "64x64",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/material-icons/202.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_ItemIcon_202.png",
+  "original_name": "Mora",
+  "bytes": 1786,
+  "pixels": "64x64",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -1438,173 +4150,5 @@
   "bytes": 7426,
   "pixels": "144x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/a-day-carved-from-rising-winds.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15044_4.png",
-  "original_name": "A Day Carved From Rising Winds",
-  "bytes": 8534,
-  "pixels": "151x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/blizzard-strayer.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_14001_4.png",
-  "original_name": "Blizzard Strayer",
-  "bytes": 10324,
-  "pixels": "160x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/desert-pavilion-chronicle.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15027_4.png",
-  "original_name": "Desert Pavilion Chronicle",
-  "bytes": 9562,
-  "pixels": "160x154",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/disenchantment-in-deep-shadow.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15046_4.png",
-  "original_name": "Disenchantment in Deep Shadow",
-  "bytes": 8806,
-  "pixels": "160x144",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/gilded-dreams.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15026_4.png",
-  "original_name": "Gilded Dreams",
-  "bytes": 7004,
-  "pixels": "143x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/gladiator-s-finale.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15001_4.png",
-  "original_name": "Gladiator's Finale",
-  "bytes": 9758,
-  "pixels": "159x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/heart-of-depth.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15016_4.png",
-  "original_name": "Heart of Depth",
-  "bytes": 7542,
-  "pixels": "160x146",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/marechaussee-hunter.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15031_4.png",
-  "original_name": "Marechaussee Hunter",
-  "bytes": 8452,
-  "pixels": "160x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/night-of-the-sky-s-unveiling.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15041_4.png",
-  "original_name": "Night of the Sky's Unveiling",
-  "bytes": 7228,
-  "pixels": "160x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/nymph-s-dream.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15029_4.png",
-  "original_name": "Nymph's Dream",
-  "bytes": 8822,
-  "pixels": "160x142",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/scarlet-proof.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15047_4.png",
-  "original_name": "Scarlet Proof",
-  "bytes": 9326,
-  "pixels": "160x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/shimenawa-s-reminiscence.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15019_4.png",
-  "original_name": "Shimenawa's Reminiscence",
-  "bytes": 7860,
-  "pixels": "155x155",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/thundering-fury.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15005_4.png",
-  "original_name": "Thundering Fury",
-  "bytes": 8406,
-  "pixels": "156x160",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/artifact-set-icons/wanderer-s-troupe.webp",
-  "source": "https://enka.network/ui/UI_RelicIcon_15003_4.png",
-  "original_name": "Wanderer's Troupe",
-  "bytes": 8222,
-  "pixels": "141x159",
-  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
- },
- {
-  "file": "assets/element-icons/anemo.svg",
-  "source": "https://static.wikia.nocookie.net/gensin-impact/images/1/10/Element_Anemo.svg/revision/latest?cb=20240401115016",
-  "original_name": "File:Element Anemo.svg",
-  "bytes": 11328,
-  "pixels": "vector",
-  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
- },
- {
-  "file": "assets/element-icons/geo.svg",
-  "source": "https://static.wikia.nocookie.net/gensin-impact/images/9/9b/Element_Geo.svg/revision/latest?cb=20240401115352",
-  "original_name": "File:Element Geo.svg",
-  "bytes": 40157,
-  "pixels": "vector",
-  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
- },
- {
-  "file": "assets/element-icons/electro.svg",
-  "source": "https://static.wikia.nocookie.net/gensin-impact/images/f/ff/Element_Electro.svg/revision/latest?cb=20240401115329",
-  "original_name": "File:Element Electro.svg",
-  "bytes": 34092,
-  "pixels": "vector",
-  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
- },
- {
-  "file": "assets/element-icons/dendro.svg",
-  "source": "https://static.wikia.nocookie.net/gensin-impact/images/7/73/Element_Dendro.svg/revision/latest?cb=20240401115226",
-  "original_name": "File:Element Dendro.svg",
-  "bytes": 11605,
-  "pixels": "vector",
-  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
- },
- {
-  "file": "assets/element-icons/hydro.svg",
-  "source": "https://static.wikia.nocookie.net/gensin-impact/images/8/80/Element_Hydro.svg/revision/latest?cb=20240401115449",
-  "original_name": "File:Element Hydro.svg",
-  "bytes": 28073,
-  "pixels": "vector",
-  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
- },
- {
-  "file": "assets/element-icons/pyro.svg",
-  "source": "https://static.wikia.nocookie.net/gensin-impact/images/2/2c/Element_Pyro.svg/revision/latest?cb=20240401115510",
-  "original_name": "File:Element Pyro.svg",
-  "bytes": 21160,
-  "pixels": "vector",
-  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
- },
- {
-  "file": "assets/element-icons/cryo.svg",
-  "source": "https://static.wikia.nocookie.net/gensin-impact/images/7/72/Element_Cryo.svg/revision/latest?cb=20240401115157",
-  "original_name": "File:Element Cryo.svg",
-  "bytes": 56554,
-  "pixels": "vector",
-  "credit": "Element glyph, Genshin Impact Wiki (genshin-impact.fandom.com), CC BY-SA"
  }
 ]

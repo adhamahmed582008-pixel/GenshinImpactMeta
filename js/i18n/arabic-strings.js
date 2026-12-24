@@ -70,6 +70,13 @@ export default {
   "dossier.slotNormal": "عادي",
   "dossier.slotSkill": "مهارة",
   "dossier.slotBurst": "انفجار",
+  "calc.title": "ما تبقّى من تكاليف",
+  "calc.level": "المستوى الحالي",
+  "calc.talentsTo": "المواهب إلى",
+  "calc.ascension": "الارتقاء",
+  "calc.talents": "المواهب",
+  "calc.nothingLeft": "لا شيء متبقٍ للشراء هنا.",
+  "calc.note": "المورا والمواد المطلوبة للارتقاء ومستويات المواهب فقط. رفع مستوى الشخصية والأسلحة يحتاج مورا ومواد خبرة أكثر، ولا تُحتسب هنا. التكاليف من بيانات اللعبة 7.3.",
 
   "fact.region": "المنطقة",
   "fact.weapon": "السلاح",
