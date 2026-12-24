@@ -4,7 +4,7 @@ A framework-free web app that reads Genshin Impact characters as meta: builds, a
 weapon picks, team compositions, rotation order, the talent-book domain calendar, and a lore
 network built from real in-game voice lines.
 
-- Five views: **Roster**, **Dossier**, **Teams**, **Domains**, **Lore network**.
+- Five views: **Characters**, **Profile**, **Teams**, **Domains**, **Lore network**.
 - **English and Arabic**, switchable in the top bar, with a full right-to-left layout.
 - Data snapshot: **7.3 "The World She Loves"**, 2026-12-24.
 - No build step, no dependencies. Plain HTML, CSS and ES modules, artwork bundled locally.
