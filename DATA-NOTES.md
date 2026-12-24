@@ -53,15 +53,13 @@ Lore graph: 48 nodes (28 characters, 15 factions, 5 regions) and 102 edges, of w
 
 ## Regenerating
 
-The generators live in `tools/` and read two inputs: the genshin-db v7.3 JSON (characters,
-talents, materials, artifacts, weapons, domains, voiceovers) and `kqm-extracted.json`, the parsed
-Keqing Mains output.
+The generators are not part of this project and are not shipped with it. They read two inputs
+outside the repo: the genshin-db v7.3 JSON (characters, talents, materials, artifacts, weapons,
+domains, voiceovers) and `kqm-extracted.json`, the parsed Keqing Mains output. Their output is
+committed here as plain ES modules, which is what the site loads.
 
-```bash
-                                                      # artifact-sets.js, weapons.js, roster-index.js
-```
-`active.json` lists which characters get full dossiers. Add an id there and rerun the three
-`gen_*` scripts to widen the app; `overrides.json` holds hand-transcribed builds for characters
+To widen the app, add the character's id to the generator's `active.json`, rerun it, and commit
+the regenerated `js/data/` files. `overrides.json` holds hand-transcribed builds for characters
 with no Keqing Mains guide, each with its own source and date.
 
 ## Artwork
@@ -70,19 +68,18 @@ Every one of the 126 playable characters has a portrait (124 characters plus the
 Travelers; the Manekin pair is a Traveler outfit and is not listed as a character).
 The roster view shows all of them; only the five on record carry build data.
 
-Portraits cover every character the app shows: the five on record, everyone named in a
-team composition, and every character node in the lore network (28 characters, all with
-a portrait). coverage
+Every character the app can show has a portrait: all 126 on the roster, everyone named in a
+team composition, and every character node in the lore network.
 
 | Kind | Files | Source | Missing |
 | --- | --- | --- | --- |
-| Character portraits | 56 (the five plus every character named in a team comp) | yatta | none |
+| Character portraits | 126 (the whole roster) | yatta | none |
 | Splash art | 5 (the five on record) | enka | none |
 | Element glyphs | 7 | Genshin wiki, SVG | none |
 | Weapon icons | 49 (every weapon named in a build row) | yatta | none |
 | Artifact set icons | 14 (every set named in a build row) | enka | none |
 
-All 131 files are WebP except the element glyphs, 2.4 MB together. `assets/asset-source-map.json`
+All 201 files are WebP except the element glyphs, 3.7 MB together. `assets/asset-source-map.json`
 holds the source URL, original name, final size and pixel size for each one.
 The whole set was rebuilt from the sources above; a rerun skips files that already
 exist, and `FORCE_REFETCH=1` re-downloads.
