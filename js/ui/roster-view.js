@@ -82,6 +82,12 @@ export function createRoster(ctx) {
     return (searchIndex.get(character.id) || "").includes(q);
   }
 
+  // A card says so when there is no build behind it, rather than just leaving
+  // the row out.
+  function hasBuild(character) {
+    return Boolean(character.build?.artifacts?.length || character.build?.weapons?.length);
+  }
+
   function dayChips(books) {
     if (!books?.days?.length) return null;
     return el("div.chips", {}, books.days.map((day) =>
@@ -121,7 +127,7 @@ export function createRoster(ctx) {
       ]),
       el("dl.card__rows", {}, rows),
       dayChips(books),
-      !books?.days?.length && !hasDossier ? el("p.card__note", { text: t("roster.noBuild") }) : null
+      hasBuild(character) ? null : el("p.card__note", { text: t("roster.noBuild") })
     ];
 
     // a card without a dossier is not a link: there is nothing behind it yet

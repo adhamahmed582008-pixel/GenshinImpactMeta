@@ -25,7 +25,7 @@ export default {
   "roster.count": "{shown} من {total} سجلًا",
   "roster.filterElement": "العنصر",
   "roster.filterWeapon": "السلاح",
-  "roster.noBuild": "لا يوجد ملف بعد",
+  "roster.noBuild": "لا يوجد بناء بعد",
   "roster.open": "افتح الملف",
   "roster.all": "الكل",
 

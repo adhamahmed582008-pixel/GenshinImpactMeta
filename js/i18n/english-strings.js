@@ -25,7 +25,7 @@ export default {
   "roster.count": "{shown} of {total} entries",
   "roster.filterElement": "Element",
   "roster.filterWeapon": "Weapon",
-  "roster.noBuild": "No dossier yet",
+  "roster.noBuild": "No build yet",
   "roster.open": "Open dossier",
   "roster.all": "All",
 
