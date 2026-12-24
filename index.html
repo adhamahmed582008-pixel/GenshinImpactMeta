@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Amiri:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./css/boot-screen.css" />
 <link rel="stylesheet" href="./css/design-tokens.css" />
 <link rel="stylesheet" href="./css/base-reset.css" />
 <link rel="stylesheet" href="./css/page-layout-and-topbar.css" />
@@ -21,6 +22,48 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2313161B'/%3E%3Cpath d='M16 4.5 27 16 16 27.5 5 16Z' fill='none' stroke='%23E6DCC3' stroke-width='1.2'/%3E%3Cpath d='M11.5 20.5V13l4.5 5 4.5-5v7.5' fill='none' stroke='%23C89A5A' stroke-width='1.2'/%3E%3C/svg%3E" />
 </head>
 <body>
+<div class="boot" id="boot" role="status" aria-live="polite">
+  <div class="boot__inner">
+    <span class="boot__mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2.6 21.4 12 12 21.4 2.6 12z"/><path d="M12 7.2 16.8 12 12 16.8 7.2 12z"/></svg>
+    </span>
+    <span class="boot__name">Genshin Impact Meta</span>
+    <span class="boot__line" aria-hidden="true"></span>
+    <span class="boot__note" id="boot-note">Loading the archive</span>
+  </div>
+</div>
+<script>
+  // The loading screen is plain markup so it shows on the first paint. This
+  // inline script is not a module: it runs even if the app's modules fail, and
+  // it always removes the screen after a short cap.
+  (function () {
+    var boot = document.getElementById('boot');
+    if (!boot) return;
+    var note = document.getElementById('boot-note');
+    try {
+      var locale = localStorage.getItem('genshin.codex.locale') || localStorage.getItem('locale');
+      if (locale === 'ar') {
+        if (note) note.textContent = 'جارٍ تحميل الأرشيف';
+        boot.setAttribute('dir', 'rtl');
+      }
+    } catch (e) { /* storage can be blocked; the English line is fine */ }
+    var done = false;
+    window.__bootDone = function () {
+      if (done) return;
+      done = true;
+      boot.classList.add('is-done');
+      window.setTimeout(function () { boot.hidden = true; }, 400);
+    };
+    // if the app has already booted before this runs, never flash the screen
+    if (document.documentElement.dataset.appReady === 'true') {
+      boot.hidden = true;
+      return;
+    }
+    // the cap: a slow image must never keep anyone here
+    window.setTimeout(window.__bootDone, 2200);
+    window.addEventListener('error', window.__bootDone, { once: true });
+  })();
+</script>
 <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
 
 <header class="topbar" role="banner">

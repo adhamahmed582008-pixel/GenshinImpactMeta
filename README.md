@@ -102,6 +102,7 @@ Every file name says what the file holds.
 index.html                            single entry point, semantic shells only
 
 css/
+  boot-screen.css                     first-paint loading screen, removed when the app is up
   design-tokens.css                   colour, type, spacing, radii, both themes
   base-reset.css                      modern reset, focus rings, base typography
   page-layout-and-topbar.css          shell, top bar, view switcher, grids, breakpoints

@@ -267,6 +267,10 @@ function boot() {
 
   paintChrome();
   setView(view, { push: false });
+
+  // the loading screen comes down as soon as there is something to look at
+  document.documentElement.dataset.appReady = "true";
+  if (typeof window.__bootDone === "function") window.__bootDone();
 }
 
 /* ---------------------------------------------------------------- controls */
