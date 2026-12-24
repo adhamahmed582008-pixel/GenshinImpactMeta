@@ -1,0 +1,104 @@
+/* ==========================================================================
+   daily-guess.css — the daily character game: input, tiles, result
+   ========================================================================== */
+
+.guess-shell {
+  display: grid;
+  gap: var(--s-4);
+  max-width: 560px;
+}
+
+.guess-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--s-3);
+  font-family: var(--font-mono);
+  font-size: var(--fs-100);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.guess-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  align-items: center;
+}
+
+.field--guess {
+  flex: 1 1 240px;
+}
+
+/* The letters are English, so the board stays left to right on an Arabic page. */
+.guess-board {
+  display: grid;
+  gap: var(--s-2);
+  direction: ltr;
+}
+
+.guess-row {
+  display: flex;
+  gap: var(--s-2);
+}
+
+.guess-tile {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 46px;
+  font-family: var(--font-mono);
+  font-size: var(--fs-400);
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 1px solid var(--art-ring);
+  border-radius: var(--r-2);
+  background: var(--bg-2);
+  color: var(--ink);
+}
+
+.guess-tile--correct {
+  border-color: transparent;
+  background: #3f8f5f;
+  color: #f4fff8;
+}
+
+.guess-tile--present {
+  border-color: transparent;
+  background: #b58a25;
+  color: #fffaf0;
+}
+
+.guess-tile--absent {
+  color: var(--ink-3);
+  background: transparent;
+}
+
+.guess-message {
+  margin: 0;
+  min-height: 1.4em;
+  color: var(--ink-2);
+}
+
+.guess-message[data-state="warn"] { color: var(--accent); }
+.guess-message[data-state="good"] { color: #6fce93; }
+
+.guess-result {
+  display: grid;
+  gap: var(--s-2);
+  justify-items: start;
+  padding: var(--s-4);
+  border: 1px solid var(--art-ring);
+  border-radius: var(--r-3);
+  background: var(--bg-2);
+}
+
+.guess-result__line {
+  margin: 0;
+  font-size: var(--fs-500);
+}
+
+@media (max-width: 640px) {
+  .guess-tile { width: 32px; height: 38px; font-size: var(--fs-300); }
+}

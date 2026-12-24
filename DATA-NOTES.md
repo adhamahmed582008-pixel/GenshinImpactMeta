@@ -91,6 +91,14 @@ The whole set was rebuilt from the sources above; a rerun skips files that alrea
 exist, and `FORCE_REFETCH=1` re-downloads.
 
 
+## Daily guess
+
+The game picks one character a day from the playable roster: the day number times 37, modulo the
+roster size. 37 shares no factor with 126, so every character comes up before any repeats. It
+reads only the names, so there is nothing here to get out of date; progress is kept in the
+browser for that date alone, which means a reload keeps the same puzzle and a new one arrives at
+local midnight.
+
 ## Voice lines
 
 Every character's voice lines come from genshin-db v7.3 (package 5.2.18): friendship lines and the

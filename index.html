@@ -20,6 +20,7 @@
 <link rel="stylesheet" href="./css/dossier-entrance-effect.css" />
 <link rel="stylesheet" href="./css/material-calculator.css" />
 <link rel="stylesheet" href="./css/voice-lines.css" />
+<link rel="stylesheet" href="./css/daily-guess.css" />
 <link rel="stylesheet" href="./css/talent-domains.css" />
 <link rel="stylesheet" href="./css/lore-graph.css" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2313161B'/%3E%3Cpath d='M16 4.5 27 16 16 27.5 5 16Z' fill='none' stroke='%23E6DCC3' stroke-width='1.2'/%3E%3Cpath d='M11.5 20.5V13l4.5 5 4.5-5v7.5' fill='none' stroke='%23C89A5A' stroke-width='1.2'/%3E%3C/svg%3E" />
@@ -105,6 +106,10 @@
         <span class="viewnav__num" aria-hidden="true">05</span>
         <span class="viewnav__label" data-i18n="nav.lore">Lore</span>
       </button>
+      <button class="viewnav__btn" type="button" data-view="guess">
+        <span class="viewnav__num" aria-hidden="true">06</span>
+        <span class="viewnav__label" data-i18n="nav.guess">Daily guess</span>
+      </button>
     </nav>
 
     <div class="topbar__tools">
@@ -187,6 +192,15 @@
     </div>
     <p class="meta-line" id="domains-meta"></p>
     <div id="domains-body"></div>
+  </section>
+
+  <section class="view" id="view-guess" aria-labelledby="guess-title" hidden>
+    <header class="view-head">
+      <p class="eyebrow"><span>06</span> <span data-i18n="guess.eyebrow">Archive / Daily guess</span></p>
+      <h1 class="view-title" id="guess-title" data-i18n="guess.title">Guess the character</h1>
+      <p class="lede" data-i18n="guess.lede">One character a day, six tries. Type a name; the tiles say which letters are in the right place.</p>
+    </header>
+    <div id="guess-body"></div>
   </section>
 
   <section class="view" id="view-lore" aria-labelledby="lore-title" hidden>

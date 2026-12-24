@@ -11,6 +11,7 @@ import { renderDossier } from "./ui/dossier-view.js";
 import { renderTeams } from "./ui/teams-view.js";
 import { createDomains } from "./ui/domains-view.js";
 import { createLoreNetwork } from "./ui/lore-graph-view.js";
+import { createDailyGuess } from "./ui/daily-guess-view.js";
 import { qs, qsa, el, append, clear } from "./utils/dom-builders.js";
 import { store } from "./utils/browser-storage-and-time.js";
 import { elementStyle } from "./ui/character-badges-and-monograms.js";
@@ -18,7 +19,7 @@ import { portraitImage } from "./ui/artwork-images.js";
 import { playDossierEntrance } from "./ui/dossier-entrance-effect.js";
 
 
-const VIEWS = ["roster", "dossier", "teams", "domains", "lore"];
+const VIEWS = ["roster", "dossier", "teams", "domains", "lore", "guess"];
 const THEMES = ["night", "parchment"];
 const DEFAULT_THEME = "night";
 // older builds stored the two themes under these ids
@@ -52,6 +53,7 @@ const dom = {
     resetEl: qs("#roster-reset")
   },
   dossierBody: qs("#dossier-body"),
+  guessBody: qs("#guess-body"),
   dossierSwitch: qs("#dossier-switch"),
   teamsBody: qs("#teams-body"),
   teamsSwitch: qs("#teams-switch"),
@@ -189,6 +191,8 @@ const domains = createDomains({
   ...dom.domains
 });
 
+const guess = createDailyGuess(dom.guessBody);
+
 const lore = createLoreNetwork({
   graph: loreGraph,
   rosterIndex,
@@ -254,6 +258,7 @@ function renderView() {
     case "teams": renderTeamsView(); break;
     case "domains": domains.render(); break;
     case "lore": renderLoreView(); break;
+    case "guess": guess.render(); break;
     default: break;
   }
 }
