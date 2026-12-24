@@ -2,6 +2,8 @@ import { t } from "../i18n/translation.js";
 import { el, append, clear, svgEl } from "../utils/dom-builders.js";
 import { elementVar, elementStyle } from "./character-badges-and-monograms.js";
 import { portraitPath } from "./artwork-images.js";
+import { voiceLinesPreview } from "./voice-lines-section.js";
+import { voiceLineCounts } from "../data/voice-lines/index.js";
 // Lore network: a small hand-rolled force layout on SVG with pan, zoom,
 // node dragging, edge filters and an inspector that shows the voice line.
 
@@ -375,6 +377,10 @@ export function createLoreNetwork(ctx) {
 
     if (!outgoing.length && !incoming.length) {
       inspector.append(el("p.lore-inspector__hint", { text: t("lore.inspector.none") }));
+    }
+
+    if (node.type === "character" && voiceLineCounts[node.id]) {
+      inspector.append(voiceLinesPreview({ id: node.id }));
     }
 
     if (node.inRoster && onOpenCharacter) {

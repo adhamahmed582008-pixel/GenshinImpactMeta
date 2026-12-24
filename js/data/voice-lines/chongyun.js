@@ -1,0 +1,296 @@
+// Voice lines for Chongyun, from genshin-db v7.3 (package 5.2.18), game data.
+// Regenerate with genshin-app-data/gen_voice_lines.js. Do not edit by hand.
+export default {
+ "lines": [
+  {
+   "title": "Hello",
+   "text": "My name is Chongyun. My family has practiced the art of exorcism in Liyue for many generations. Fate has been generous in allowing my path to cross with that of your distinguished self. ...Oh, no — my services are free of charge!"
+  },
+  {
+   "title": "Chat: The Art of Exorcism",
+   "text": "Exorcism uses thaumaturgy and martial arts to conquer evil. There are other means to the same end, but they are not the true way."
+  },
+  {
+   "title": "Chat: Diet",
+   "text": "I take my meals cold to quiet the spirit and calm my vital energies. Qingxin-infused water with ice is the most effective."
+  },
+  {
+   "title": "Chat: Mantras",
+   "text": "\"Heart be pure, evil be erased. Mind be purged, world be...\" Um... Ugh, I always forget that last part."
+  },
+  {
+   "title": "When It Rains",
+   "text": "There is no purer form of water than rain. It can aid us greatly in the purging of evil."
+  },
+  {
+   "title": "When Thunder Strikes",
+   "text": "Before the resounding thunder, evil must cower in fear."
+  },
+  {
+   "title": "When It Snows",
+   "text": "Ah, this weather is delightful."
+  },
+  {
+   "title": "Good Morning",
+   "text": "It is unwise to waste the precious morning hours. Time to train!"
+  },
+  {
+   "title": "Good Afternoon",
+   "text": "One's spiritual energies are at their peak at noon. We must take that time to practice."
+  },
+  {
+   "title": "Good Evening",
+   "text": "As the day winds down and the quiet of evening sets in, the atmosphere is ripe for focusing your mind. There is no better time than this for training."
+  },
+  {
+   "title": "Good Night",
+   "text": "Whew. What a tiring day. You should get some rest. Don't forget what we agreed — we will investigate that haunted house tomorrow."
+  },
+  {
+   "title": "About Chongyun: Exorcists",
+   "text": "We exorcists have been protectors of Liyue since ancient times, and our techniques have been passed down from generation to generation. Purging evil is second nature to us."
+  },
+  {
+   "title": "About Chongyun: Commissions",
+   "text": "*sigh* I didn't actually do anything. I just walked into that haunted house, and the problem was resolved... Do you think I should still take payment for this exorcism?"
+  },
+  {
+   "title": "About Us: Companions",
+   "text": "Your skills are impressive. When you finish with a hilichurl— I mean, an evil spirit, it is surely banished from this world for good. How about we team up?"
+  },
+  {
+   "title": "About Us: Ghost Stories",
+   "text": "By now, you must be well acquainted with Liyue's supernatural phenomena. Now, about the evil beings you speak of in lands beyond... I would very much like to see them too.",
+   "unlock": "Unlocks at Friendship Lv. 6"
+  },
+  {
+   "title": "About the Vision",
+   "text": "Visions are powerful, but one would be foolish to place blind faith in them. Personally, I trust more in thaumaturgy and martial arts. In the end, one cannot become truly proficient without vigorous training.",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "Something to Share",
+   "text": "There are rumors abound concerning evil spirits in Liyue, but not all have truth to them. In fact, some strange commissions wind up having nothing to do with them at all."
+  },
+  {
+   "title": "Interesting Things",
+   "text": "I have heard there are many strange and rare things sealed within the amber from Mt. Hulao. Could some of them be the fabled demons of which the ancient legends speak? I would love to investigate.",
+   "unlock": "Complete \"A New Star Approaches\""
+  },
+  {
+   "title": "About Zhongli",
+   "text": "That Zhongli from the Wangsheng Funeral Parlor seems to be quite an incredible man. Just think, common folk might gang up to commit a murder, we exorcists vanquish demons — but he alone buries the bodies of the adepti.",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Xingqiu",
+   "text": "I do admire Xingqiu for his devotion to chivalry and his martial arts proficiency. However — I must warn you that he definitely has a mean side, too. If you find that you fall foul of any of his antics, come to me and we'll form a \"Victims of Xingqiu\" alliance. There is strength in numbers.",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Xiao",
+   "text": "The Conqueror of Demons himself has defended Liyue side-by-side with we exorcists for generations, day after day, night after night. I have the utmost respect for Adeptus Xiao. It's just... Why must he be so disparaging toward us? He says our repertoire is lacking and our power is trivial. I'm sorry, but I just can't accept that.",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Hu Tao",
+   "text": "The Wangsheng Funeral Parlor is a reputable institution that acts with integrity. But whenever I see that cheeky smile that says, \"It's nothing you exorcists need to worry about,\" it just makes my blood boil... Whoa, deep breaths, Chongyun. Stay calm.",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Qiqi",
+   "text": "She looks like a zombie, but as an exorcist, I feel there's... something different about her. Hmm, her name is also absent from all the praised names I've seen... Where exactly does she fit in among the deities?",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Xinyan",
+   "text": "I avoid Xinyan's performances like the plague. That heated atmosphere... Even if you don't intend to get involved, it still... Let's just say that it gets me all hot and bothered.",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Xiangling",
+   "text": "Xiangling's cooking is universally praised, but I personally don't touch any of her spicy dishes. Why? Oh, you know — just, uh... personal preference, that's all. I mean, come on, Mushroom Slime Stew... Does that sound appetizing to you?",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Shenhe",
+   "text": "The elders in my clan have mentioned her before. The fate of her family... *sigh* It's something we can all sympathize with. I originally thought we would be able to bring a long-lost relative back into our clan. The elders were overjoyed, too, when they heard she was still alive — they even prepared gifts for her, and picked an auspicious day for a grand reunion. What we hadn't counted on was that most of the time, she's extremely difficult to track down. Wait a minute, based on our relative positions in the family tree, does that mean that I... There's no way I'd have to call her \"Auntie Shenhe\"... right?",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "About Yelan",
+   "text": "I met her once, back when I'd just become an exorcist. I'd taken a commission to perform an exorcism in someone's home, and was just leaving at the end when I ran into her. She wrote my name down in a booklet — I guess she just wanted to confirm I wasn't doing anything suspicious... Anyway, it was just that one time, I never saw her again after that. Now that I think about it, it's probably because the sight of me meditating motionless must be pretty boring to watch. Not exactly suspicious.",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "More About Chongyun: I",
+   "text": "Discipline is everything. Unbridled passion can have disastrous consequences. Trust me, I would know. ...Oh, no no no, not from personal experience, of course. Haha... Uh... I'm just stating my observations from what I've seen in my travels around Liyue."
+  },
+  {
+   "title": "More About Chongyun: II",
+   "text": "I was born with a pure yang spirit, meaning I have too much positive energy... Apparently it's so rare it only happens once every thousand generations or so. It means I repel all evil for miles around... *sigh* Actually, that's a bad thing. I must be the only exorcist in history who can't get within ten miles of an evil spirit.",
+   "unlock": "Unlocks at Friendship Lv. 3"
+  },
+  {
+   "title": "More About Chongyun: III",
+   "text": "One of the main consequences of having a pure yang spirit is excess passion, something which has gotten me into many embarrassing situations. In an effort to alleviate these symptoms, I have to abstain from eating chilis and all hot food. I also have to take a parasol with me everywhere, and I avoid listening to rousing music. I wonder, will I ever find a way to work around my condition?",
+   "unlock": "Unlocks at Friendship Lv. 4"
+  },
+  {
+   "title": "More About Chongyun: IV",
+   "text": "Waiting for evil to show up at the doorstep will get you nowhere — you have to go out and hunt it down. By purging Liyue of evil spirits, I bring peace of mind to people and also broaden my horizons. If an evil spirit ever bothers you, just let me know. I'll come and help you out right away.",
+   "unlock": "Unlocks at Friendship Lv. 5"
+  },
+  {
+   "title": "More About Chongyun: V",
+   "text": "To permanently banish the forces of evil from the world is my ultimate goal as an exorcist. If that grand day ever comes, I suppose I should be able to consider trying many new things, such as hot springs, Jueyun Chilis, and... partaking in other activities of a more passionate nature. Ugh, what am I doing... Ugh, I shouldn't be dwelling on these things, even thinking about them is too stimulating for me...",
+   "unlock": "Unlocks at Friendship Lv. 6"
+  },
+  {
+   "title": "Chongyun's Hobbies",
+   "text": "I like listening to Tea Master Liu's stories. His narration really brings the hair-raising tales of the supernatural to life. Why not come with me some time?"
+  },
+  {
+   "title": "Chongyun's Troubles",
+   "text": "After making numerous inquiries and putting in an enormous amount of effort, I finally tracked down the location of an old haunted temple. So I camped out there for four whole days, ready to exorcise the hell out of that place... and nothing happened. Not even the faintest glimpse of an evil spirit. *sigh* Sadly, this is a regular occurrence for me."
+  },
+  {
+   "title": "Favorite Food",
+   "text": "Nothing makes me happier than sitting down to an authentic Inazuman meal, ingredients imported of course. After training hard all day, the ice-cold freshness of Inazuman cuisine takes the exhaustion away."
+  },
+  {
+   "title": "Least Favorite Food",
+   "text": "Anything piping hot and laden with chilis is an absolute no-go for me. The mere thought of a Jueyun Chili gives me hot flashes."
+  },
+  {
+   "title": "Receiving a Gift: I",
+   "text": "Cold dishes are just to my liking! I'll save some for after my training."
+  },
+  {
+   "title": "Receiving a Gift: II",
+   "text": "I'm sorry, I know you mean well, but I really need to wait for it to cool off before I eat it."
+  },
+  {
+   "title": "Receiving a Gift: III",
+   "text": "Oh no! Did you put Jueyun Chilis in this?"
+  },
+  {
+   "title": "Birthday",
+   "text": "On the anniversary of your birth, please accept this gift of a flower, made of ice crystals. I carved it myself. If you ever encounter an evil spirit, cast this toward it — the spell I have cast upon it will immediately come into effect and hopefully get you out alive. Also... Happy birthday."
+  },
+  {
+   "title": "Feelings About Ascension: Intro",
+   "text": "We often use these materials for thaumaturgy during exorcisms — I never knew they could be used to purify one's own spirit, too.",
+   "unlock": "Unlocks at Ascension Phase 1"
+  },
+  {
+   "title": "Feelings About Ascension: Building Up",
+   "text": "Martial arts and thaumaturgy are alike in that there are always new dimensions to explore. Thanks to your guidance, I can see myself making progress.",
+   "unlock": "Unlocks at Ascension Phase 2"
+  },
+  {
+   "title": "Feelings About Ascension: Climax",
+   "text": "Never before have I fathomed such lofty heights of martial prowess! For eye and hand, man and blade to act in unity... Truly, I have been enlightened.",
+   "unlock": "Unlocks at Ascension Phase 4"
+  },
+  {
+   "title": "Feelings About Ascension: Conclusion",
+   "text": "With all the secrets arts that I have learned, my goal of banishing all evil from the world is finally in view. I will never forget how much you have done for me. Maybe now I even have what it takes to face the flames of my positive energy, and see if I can take the heat.",
+   "unlock": "Unlocks at Ascension Phase 6"
+  }
+ ],
+ "battle": [
+  {
+   "title": "Elemental Skill: I",
+   "text": "A touch of frost!"
+  },
+  {
+   "title": "Elemental Skill: II",
+   "text": "Forth, my blade!"
+  },
+  {
+   "title": "Elemental Skill: III",
+   "text": "Swift and merciful!"
+  },
+  {
+   "title": "Elemental Skill: IV",
+   "text": "One with my blade!"
+  },
+  {
+   "title": "Elemental Burst: I",
+   "text": "From whence you came!"
+  },
+  {
+   "title": "Elemental Burst: II",
+   "text": "Spirit blade, attack!"
+  },
+  {
+   "title": "Elemental Burst: III",
+   "text": "Submit for judgment!"
+  },
+  {
+   "title": "Deploying Wind Glider: I",
+   "text": "I ride on wind and cloud alike."
+  },
+  {
+   "title": "Opening Treasure Chest: I",
+   "text": "Hmm, objects like this may prove useful when purging evil spirits."
+  },
+  {
+   "title": "Opening Treasure Chest: II",
+   "text": "It was worth the trouble!"
+  },
+  {
+   "title": "Opening Treasure Chest: III",
+   "text": "Unexpected, but welcome."
+  },
+  {
+   "title": "Low HP: I",
+   "text": "Barely a scratch."
+  },
+  {
+   "title": "Low HP: II",
+   "text": "I cannot underestimate my enemy."
+  },
+  {
+   "title": "Low HP: III",
+   "text": "Curb your fury!"
+  },
+  {
+   "title": "Ally at Low HP: I",
+   "text": "I'm in position."
+  },
+  {
+   "title": "Ally at Low HP: II",
+   "text": "Hang on!"
+  },
+  {
+   "title": "Fallen: I",
+   "text": "After all that training..."
+  },
+  {
+   "title": "Fallen: II",
+   "text": "The scourge of evil remains..."
+  },
+  {
+   "title": "Fallen: III",
+   "text": "This spells the end of the exorcists..."
+  },
+  {
+   "title": "Heavy Hit Taken: I",
+   "text": "But how!?"
+  },
+  {
+   "title": "Joining Party: I",
+   "text": "Present."
+  },
+  {
+   "title": "Joining Party: II",
+   "text": "My demon-expelling mantra is ready."
+  },
+  {
+   "title": "Joining Party: III",
+   "text": "Time for some training?"
+  }
+ ]
+};

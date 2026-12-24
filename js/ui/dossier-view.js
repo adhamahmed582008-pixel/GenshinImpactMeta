@@ -7,6 +7,7 @@ import {
 import { portraitImage, splashImage, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
 import { section } from "./section-headings.js";
 import { materialsCalculator, materialIcon } from "./materials-calculator.js";
+import { voiceLinesSection } from "./voice-lines-section.js";
 // Character dossier: identity rail, talent priority, builds, materials.
 
 
@@ -252,6 +253,9 @@ export function renderDossier(character, { characters, onSelect, travelerElement
       ])
     ]));
   }
+
+  // what the character says: loaded once the page is on screen
+  body.append(voiceLinesSection(character));
 
   wrap.append(rail, body);
   return wrap;

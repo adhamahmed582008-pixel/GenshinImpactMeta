@@ -36,7 +36,8 @@ from running Jekyll over `js/` and `css/`.
 - Builds, team comps and rotations: **Keqing Mains** quick guides; characters whose guide could
   not be read take their artifact and weapon lists from **genshin.gg**; Mitya is transcribed
   from **Mobalytics**. Each dossier names the source its rows came from.
-- Lore edges: in-game "About X" voice lines, text included.
+- Lore edges and every character's voice lines: **genshin-db v7.3** voice line data, in English
+  as recorded. Characters newer than that data have none, and their page says so.
 - Artwork: gi.yatta.moe and enka.network asset mirrors, element glyphs from the Genshin Impact
   Wiki. Every file's source URL is in `assets/asset-source-map.json`.
 

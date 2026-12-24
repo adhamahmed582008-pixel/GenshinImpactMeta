@@ -1,0 +1,75 @@
+/* ==========================================================================
+   voice-lines.css — what a character says: the list on a profile and the
+   short preview in the lore panel
+   ========================================================================== */
+
+.voice-search {
+  width: 100%;
+  max-width: 360px;
+  margin-block-end: var(--s-4);
+}
+
+.voice-list {
+  display: grid;
+  gap: var(--s-3);
+}
+
+/* Each line hangs off a thin rule in the character's element colour. The lines
+   themselves are English, so they stay left to right on an Arabic page too. */
+.voice {
+  direction: ltr;
+  text-align: start;
+  padding-inline-start: var(--s-3);
+  border-inline-start: 2px solid color-mix(in srgb, var(--el, var(--accent)) 45%, transparent);
+}
+
+.voice__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  align-items: baseline;
+}
+
+.voice__title {
+  font-weight: 600;
+  font-size: var(--fs-300);
+  color: var(--ink);
+}
+
+.voice__unlock {
+  font-size: var(--fs-100);
+  color: var(--ink-3);
+  border: 1px solid var(--art-ring);
+  border-radius: var(--r-pill);
+  padding: 1px 8px;
+}
+
+.voice__text {
+  margin: 4px 0 0;
+  color: var(--ink-2);
+  line-height: var(--lh-body);
+}
+
+.voice-group {
+  margin-block-start: var(--s-5);
+}
+
+.voice-group__title {
+  margin: 0 0 var(--s-3);
+  font-size: var(--fs-200);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.voice-preview {
+  margin-block: var(--s-4);
+}
+
+.voice-preview .voice__text {
+  font-size: var(--fs-200);
+}
+
+@media (max-width: 640px) {
+  .voice-search { max-width: none; }
+}

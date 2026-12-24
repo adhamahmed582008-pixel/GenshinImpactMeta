@@ -91,6 +91,15 @@ The whole set was rebuilt from the sources above; a rerun skips files that alrea
 exist, and `FORCE_REFETCH=1` re-downloads.
 
 
+## Voice lines
+
+Every character's voice lines come from genshin-db v7.3 (package 5.2.18): friendship lines and the
+in-battle lines, with the unlock condition where the data has one, in English as recorded. They
+live one file per character in `js/data/voice-lines/`, with `index.js` holding the count for each,
+so a profile loads only the character it shows. 97 of the 126 have lines in this snapshot; the
+rest are newer than the voice line data, have no lines recorded, and their profile says so rather
+than showing an empty list. Regenerate with `genshin-app-data/gen_voice_lines.js`.
+
 ## Entrance effect
 
 The burst that plays when a dossier opens is drawn by the site itself in a canvas
