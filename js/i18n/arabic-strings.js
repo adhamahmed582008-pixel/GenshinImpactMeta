@@ -39,6 +39,8 @@ export default {
 
   "dossier.eyebrow": "الميتا / الملف",
   "dossier.switch": "الشخصية",
+  "picker.search": "ابحث في كل الشخصيات",
+  "picker.none": "مفيش شخصية بالاسم ده.",
   "dossier.element": "العنصر",
   "dossier.elementNote": "يتم عرض المسافر بعنصر {element}. المواهب والمواد تتغير مع العنصر.",
   "dossier.talents": "المواهب",
@@ -92,7 +94,7 @@ export default {
   "guess.notACharacter": "الاسم ده مش في قائمة الشخصيات. اختار واحد من القائمة.",
   "guess.already": "جربت الاسم ده قبل كده.",
   "guess.won": "عرفت في {count} محاولات.",
-  "guess.lost": "خلصت المحاولات. كانت {name}.",
+  "guess.lost": "خلصت المحاولات.",
   "guess.tomorrow": "شخصية جديدة بكرة من منتصف الليل بتوقيتك.",
   "guess.share": "انسخ النتيجة",
   "guess.copied": "اتنسخت",

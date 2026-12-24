@@ -39,6 +39,8 @@ export default {
 
   "dossier.eyebrow": "Meta / Profile",
   "dossier.switch": "Character",
+  "picker.search": "Search any character",
+  "picker.none": "No character has that name.",
   "dossier.element": "Element",
   "dossier.elementNote": "Showing the {element} Traveler. Talents and materials change with the element.",
   "dossier.talents": "Talents",
@@ -92,7 +94,7 @@ export default {
   "guess.notACharacter": "That is not a character name on the list. Pick one from the list.",
   "guess.already": "You already tried that name.",
   "guess.won": "Got it in {count} tries.",
-  "guess.lost": "Out of tries. It was {name}.",
+  "guess.lost": "Out of tries.",
   "guess.tomorrow": "A new character tomorrow, from midnight your time.",
   "guess.share": "Copy result",
   "guess.copied": "Copied",

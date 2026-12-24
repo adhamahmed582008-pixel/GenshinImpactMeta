@@ -4,6 +4,7 @@
 import { el, clear } from "../utils/dom-builders.js";
 import { t } from "../i18n/translation.js";
 import { rosterIndex } from "../data/roster-index.js";
+import { portraitImage } from "./artwork-images.js";
 
 const MAX_TRIES = 6;
 const NOT_PLAYABLE = new Set(["manekin", "manekina"]);
@@ -73,12 +74,16 @@ function saveGuesses(key, guesses) {
 }
 
 function tileRow(guess, answer) {
+  const character = byName.get(guess.toLowerCase());
   const letters = lettersOf(guess);
   const marks = scoreGuess(letters, answer);
-  return el("div.guess-row", {}, letters.map((letter, index) => el(
-    `span.guess-tile.guess-tile--${marks[index]}`,
-    { text: letter.toUpperCase() }
-  )));
+  return el("div.guess-row", {}, [
+    character ? portraitImage(character, { className: "guess-face" }) : null,
+    ...letters.map((letter, index) => el(
+      `span.guess-tile.guess-tile--${marks[index]}`,
+      { text: letter.toUpperCase() }
+    ))
+  ]);
 }
 
 const SHARE_MARK = { correct: "🟩", present: "🟨", absent: "⬛" };
@@ -172,18 +177,22 @@ export function createDailyGuess(bodyEl) {
       }
       guesses.push(character.name);
       saveGuesses(key, guesses);
-      const won = lettersOf(character.name).join("") === answer.join("");
-      render(won ? { text: t("guess.won", { count: guesses.length }), state: "good" } : null);
+      render();
     }
   }
 
   function resultBlock(guesses, answer, solved, key) {
+    const character = answerFor(new Date());
     return el("div.guess-result", {}, [
-      el("p.guess-result__line", {
-        text: solved
-          ? t("guess.won", { count: guesses.length })
-          : t("guess.lost", { name: answerFor(new Date()).name })
-      }),
+      el("div.guess-result__answer", {}, [
+        portraitImage(character, { className: "guess-result__face" }),
+        el("div", {}, [
+          el("p.guess-result__name", { text: character.name }),
+          el("p.guess-result__line", {
+            text: solved ? t("guess.won", { count: guesses.length }) : t("guess.lost")
+          })
+        ])
+      ]),
       el("p.table__note", { text: t("guess.tomorrow") }),
       el("button.ghost-btn", {
         type: "button",

@@ -1,0 +1,49 @@
+/* ==========================================================================
+   character-picker.css — the search box and the strip of every character
+   ========================================================================== */
+
+.picker {
+  display: grid;
+  gap: var(--s-2);
+  margin-block-end: var(--s-5);
+}
+
+.picker .field {
+  width: 100%;
+  max-width: 320px;
+}
+
+/* One row that scrolls sideways, with the scrollbar hidden: the strip is a
+   picker, not a scrollable page region. */
+.picker__strip {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-block: 2px;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.picker__strip::-webkit-scrollbar {
+  display: none;
+}
+
+/* 126 of them in one row: they must keep their own width, not squeeze. */
+.picker__strip .pill {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.picker__strip .pill[hidden] {
+  display: none;
+}
+
+.picker__empty {
+  margin: 0;
+  color: var(--ink-3);
+  font-size: var(--fs-200);
+}
+
+.picker__empty[hidden] {
+  display: none;
+}

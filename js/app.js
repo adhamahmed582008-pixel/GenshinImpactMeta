@@ -12,10 +12,10 @@ import { renderTeams } from "./ui/teams-view.js";
 import { createDomains } from "./ui/domains-view.js";
 import { createLoreNetwork } from "./ui/lore-graph-view.js";
 import { createDailyGuess } from "./ui/daily-guess-view.js";
+import { createCharacterPicker } from "./ui/character-picker.js";
 import { qs, qsa, el, append, clear } from "./utils/dom-builders.js";
 import { store } from "./utils/browser-storage-and-time.js";
 import { elementStyle } from "./ui/character-badges-and-monograms.js";
-import { portraitImage } from "./ui/artwork-images.js";
 import { playDossierEntrance } from "./ui/dossier-entrance-effect.js";
 
 
@@ -147,28 +147,25 @@ function currentCharacter() {
 }
 
 /* ---------------------------------------------------------------- switches */
-function characterSwitch(container, activeId, onPick) {
-  clear(container);
-  const shown = characters.filter((c) => featuredIds.includes(c.id) || c.id === activeId);
-  shown.forEach((character) => {
-    const avatar = portraitImage(character, { className: "pill__avatar" });
-    container.append(el(
-      "button.pill.pill--character" + (character.id === activeId ? ".is-active" : ""),
-      {
-        type: "button",
-        "aria-pressed": character.id === activeId ? "true" : "false",
-        style: elementStyle(character.element),
-        onclick: () => onPick(character.id)
-      },
-      [avatar, el("span", { text: character.name })]
-    ));
-  });
-}
+// A Traveler outfit, not a character: it has no portrait and no build, so it
+// is left out of the roster and out of the pickers.
+const NON_PLAYABLE = new Set(["manekin", "manekina"]);
+const playable = characters.filter((character) => !NON_PLAYABLE.has(character.id));
+
+// The profile and the teams view both let a reader pick any character: the
+// picker holds the whole playable roster, searchable and scrollable.
+const dossierPicker = createCharacterPicker(dom.dossierSwitch, {
+  characters: playable,
+  onPick: (id) => goTo("dossier", id)
+});
+const teamsPicker = createCharacterPicker(dom.teamsSwitch, {
+  characters: playable,
+  onPick: (id) => goTo("teams", id)
+});
 
 /* ------------------------------------------------------------------ views */
 // The roster view lists the whole playable roster; only the characters with a
 // recorded dossier carry build data, the rest are marked as having none.
-const NON_PLAYABLE = new Set(["manekin", "manekina"]);
 const dossierById = new Map(characters.map((c) => [c.id, c]));
 const fullRoster = rosterIndex
   .filter((c) => !NON_PLAYABLE.has(c.id))
@@ -207,7 +204,7 @@ let entranceCharacterId = null;
 function renderDossierView() {
   const character = currentCharacter();
   if (!character) return;
-  characterSwitch(dom.dossierSwitch, character.id, (id) => goTo("dossier", id));
+  dossierPicker.setActive(character.id);
   clear(dom.dossierBody);
   const sheet = renderDossier(character, {
     characters,
@@ -229,7 +226,7 @@ function renderDossierView() {
 function renderTeamsView() {
   const character = currentCharacter();
   if (!character) return;
-  characterSwitch(dom.teamsSwitch, character.id, (id) => goTo("teams", id));
+  teamsPicker.setActive(character.id);
   clear(dom.teamsBody);
   dom.teamsBody.append(renderTeams(character, {
     teamsByCharacter,

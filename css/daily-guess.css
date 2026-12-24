@@ -41,6 +41,19 @@
 .guess-row {
   display: flex;
   gap: var(--s-2);
+  align-items: center;
+}
+
+/* The face of the character a row guessed, so the name has a picture with it. */
+.guess-face {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  object-position: top center;
+  border: 1px solid var(--art-ring);
+  background: var(--paper-2);
 }
 
 .guess-tile {
@@ -94,9 +107,32 @@
   background: var(--bg-2);
 }
 
+.guess-result__answer {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.guess-result__face {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  object-position: top center;
+  border: 1px solid var(--art-ring);
+  background: var(--paper-2);
+}
+
+.guess-result__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--fs-600);
+  color: var(--ink);
+}
+
 .guess-result__line {
   margin: 0;
-  font-size: var(--fs-500);
+  color: var(--ink-2);
 }
 
 @media (max-width: 640px) {
