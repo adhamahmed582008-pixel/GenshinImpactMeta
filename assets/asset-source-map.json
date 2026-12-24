@@ -8,11 +8,59 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/artifact-set-icons/archaic-petra.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15014_4.png",
+  "original_name": "Archaic Petra",
+  "bytes": 8718,
+  "pixels": "136x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/aubade-of-morningstar-and-moon.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15043_4.png",
+  "original_name": "Aubade of Morningstar and Moon",
+  "bytes": 8632,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/artifact-set-icons/blizzard-strayer.webp",
   "source": "https://enka.network/ui/UI_RelicIcon_14001_4.png",
   "original_name": "Blizzard Strayer",
   "bytes": 10324,
   "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/bloodstained-chivalry.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15008_4.png",
+  "original_name": "Bloodstained Chivalry",
+  "bytes": 7358,
+  "pixels": "160x145",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/celestial-gift.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15045_4.png",
+  "original_name": "Celestial Gift",
+  "bytes": 9120,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/crimson-witch-of-flames.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15006_4.png",
+  "original_name": "Crimson Witch of Flames",
+  "bytes": 10542,
+  "pixels": "160x136",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/deepwood-memories.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15025_4.png",
+  "original_name": "Deepwood Memories",
+  "bytes": 9890,
+  "pixels": "160x139",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -32,6 +80,46 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/artifact-set-icons/echoes-of-an-offering.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15024_4.png",
+  "original_name": "Echoes of an Offering",
+  "bytes": 10774,
+  "pixels": "159x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/emblem-of-severed-fate.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15020_4.png",
+  "original_name": "Emblem of Severed Fate",
+  "bytes": 8550,
+  "pixels": "150x153",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/finale-of-the-deep-galleries.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15040_4.png",
+  "original_name": "Finale of the Deep Galleries",
+  "bytes": 7466,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/flower-of-paradise-lost.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15028_4.png",
+  "original_name": "Flower of Paradise Lost",
+  "bytes": 8054,
+  "pixels": "160x135",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/fragment-of-harmonic-whimsy.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15035_4.png",
+  "original_name": "Fragment of Harmonic Whimsy",
+  "bytes": 8148,
+  "pixels": "160x145",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/artifact-set-icons/gilded-dreams.webp",
   "source": "https://enka.network/ui/UI_RelicIcon_15026_4.png",
   "original_name": "Gilded Dreams",
@@ -48,11 +136,67 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/artifact-set-icons/golden-troupe.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15032_4.png",
+  "original_name": "Golden Troupe",
+  "bytes": 7916,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/artifact-set-icons/heart-of-depth.webp",
   "source": "https://enka.network/ui/UI_RelicIcon_15016_4.png",
   "original_name": "Heart of Depth",
   "bytes": 7542,
   "pixels": "160x146",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/heart-of-the-furnace.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15048_4.png",
+  "original_name": "Heart of the Furnace",
+  "bytes": 7748,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/husk-of-opulent-dreams.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15021_4.png",
+  "original_name": "Husk of Opulent Dreams",
+  "bytes": 6998,
+  "pixels": "160x138",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/instructor.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_10007_4.png",
+  "original_name": "Instructor",
+  "bytes": 6098,
+  "pixels": "158x118",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/lavawalker.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_14003_4.png",
+  "original_name": "Lavawalker",
+  "bytes": 8762,
+  "pixels": "143x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/long-night-s-oath.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15039_4.png",
+  "original_name": "Long Night's Oath",
+  "bytes": 9664,
+  "pixels": "160x149",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/maiden-beloved.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_14004_4.png",
+  "original_name": "Maiden Beloved",
+  "bytes": 8472,
+  "pixels": "160x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -72,6 +216,22 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/artifact-set-icons/nighttime-whispers-in-the-echoing-woods.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15034_4.png",
+  "original_name": "Nighttime Whispers in the Echoing Woods",
+  "bytes": 9752,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/noblesse-oblige.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15007_4.png",
+  "original_name": "Noblesse Oblige",
+  "bytes": 7502,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/artifact-set-icons/nymph-s-dream.webp",
   "source": "https://enka.network/ui/UI_RelicIcon_15029_4.png",
   "original_name": "Nymph's Dream",
@@ -80,10 +240,58 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/artifact-set-icons/obsidian-codex.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15038_4.png",
+  "original_name": "Obsidian Codex",
+  "bytes": 13762,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/ocean-hued-clam.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15022_4.png",
+  "original_name": "Ocean-Hued Clam",
+  "bytes": 6576,
+  "pixels": "141x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/pale-flame.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15018_4.png",
+  "original_name": "Pale Flame",
+  "bytes": 8332,
+  "pixels": "136x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/retracing-bolide.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15015_4.png",
+  "original_name": "Retracing Bolide",
+  "bytes": 10968,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/artifact-set-icons/scarlet-proof.webp",
   "source": "https://enka.network/ui/UI_RelicIcon_15047_4.png",
   "original_name": "Scarlet Proof",
   "bytes": 9326,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/scholar.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_10012_4.png",
+  "original_name": "Scholar",
+  "bytes": 5566,
+  "pixels": "118x129",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/scroll-of-the-hero-of-cinder-city.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15037_4.png",
+  "original_name": "Scroll of the Hero of Cinder City",
+  "bytes": 7772,
   "pixels": "160x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -96,11 +304,75 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/artifact-set-icons/silken-moon-s-serenade.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15042_4.png",
+  "original_name": "Silken Moon's Serenade",
+  "bytes": 10076,
+  "pixels": "156x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/song-of-days-past.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15033_4.png",
+  "original_name": "Song of Days Past",
+  "bytes": 8464,
+  "pixels": "140x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/tenacity-of-the-millelith.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15017_4.png",
+  "original_name": "Tenacity of the Millelith",
+  "bytes": 6850,
+  "pixels": "149x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/the-exile.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_10009_4.png",
+  "original_name": "The Exile",
+  "bytes": 7534,
+  "pixels": "128x136",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/artifact-set-icons/thundering-fury.webp",
   "source": "https://enka.network/ui/UI_RelicIcon_15005_4.png",
   "original_name": "Thundering Fury",
   "bytes": 8406,
   "pixels": "156x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/thundersoother.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_14002_4.png",
+  "original_name": "Thundersoother",
+  "bytes": 10466,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/unfinished-reverie.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15036_4.png",
+  "original_name": "Unfinished Reverie",
+  "bytes": 8460,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/vermillion-hereafter.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15023_4.png",
+  "original_name": "Vermillion Hereafter",
+  "bytes": 8312,
+  "pixels": "160x148",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/artifact-set-icons/viridescent-venerer.webp",
+  "source": "https://enka.network/ui/UI_RelicIcon_15002_4.png",
+  "original_name": "Viridescent Venerer",
+  "bytes": 7944,
+  "pixels": "137x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3784,11 +4056,107 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/absolution.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Estoc.png",
+  "original_name": "Absolution",
+  "bytes": 7554,
+  "pixels": "160x152",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/akuoumaru.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Maria.png",
+  "original_name": "Akuoumaru",
+  "bytes": 6470,
+  "pixels": "127x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/alley-hunter.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Outlaw.png",
+  "original_name": "Alley Hunter",
+  "bytes": 9170,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/amenoma-kageuchi.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Bakufu.png",
+  "original_name": "Amenoma Kageuchi",
+  "bytes": 5316,
+  "pixels": "112x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/amos-bow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Amos.png",
+  "original_name": "Amos' Bow",
+  "bytes": 11324,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/angelos-heptades.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_FairyGarden.png",
+  "original_name": "Angelos' Heptades",
+  "bytes": 12226,
+  "pixels": "160x154",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/aqua-simulacra.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Kirin.png",
+  "original_name": "Aqua Simulacra",
+  "bytes": 10692,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/aquila-favonia.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Falcon.png",
+  "original_name": "Aquila Favonia",
+  "bytes": 6326,
+  "pixels": "146x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/ash-graven-drinking-horn.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_ConchSprayer.png",
   "original_name": "Ash-Graven Drinking Horn",
   "bytes": 7306,
   "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/astral-vulture-s-crimson-plumage.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Qoyllorsnova.png",
+  "original_name": "Astral Vulture's Crimson Plumage",
+  "bytes": 10892,
+  "pixels": "152x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/athame-artis.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Motsognir.png",
+  "original_name": "Athame Artis",
+  "bytes": 7736,
+  "pixels": "128x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/azurelight.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_OuterSword.png",
+  "original_name": "Azurelight",
+  "bytes": 10286,
+  "pixels": "115x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/ballad-of-the-boundless-blue.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_DandelionPoem.png",
+  "original_name": "Ballad of the Boundless Blue",
+  "bytes": 12842,
+  "pixels": "160x138",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3808,11 +4176,59 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/beyond-the-chrysalis.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Samosvist.png",
+  "original_name": "Beyond the Chrysalis",
+  "bytes": 9966,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/black-tassel.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Noire.png",
+  "original_name": "Black Tassel",
+  "bytes": 5206,
+  "pixels": "116x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/blackcliff-agate.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Blackrock.png",
+  "original_name": "Blackcliff Agate",
+  "bytes": 8270,
+  "pixels": "143x155",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/blackcliff-pole.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Blackrock.png",
+  "original_name": "Blackcliff Pole",
+  "bytes": 5232,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/blackcliff-slasher.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Blackrock.png",
   "original_name": "Blackcliff Slasher",
   "bytes": 6288,
   "pixels": "138x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/blackcliff-warbow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Blackrock.png",
+  "original_name": "Blackcliff Warbow",
+  "bytes": 6590,
+  "pixels": "146x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/blackmarrow-lantern.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Ilmarinen.png",
+  "original_name": "Blackmarrow Lantern",
+  "bytes": 9880,
+  "pixels": "125x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3832,6 +4248,38 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/bloodtainted-greatsword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Siegfry.png",
+  "original_name": "Bloodtainted Greatsword",
+  "bytes": 6086,
+  "pixels": "124x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/breezeborne-refrain.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Windtalker.png",
+  "original_name": "Breezeborne Refrain",
+  "bytes": 10004,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/calamity-of-eshu.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_SacrificialNgombe.png",
+  "original_name": "Calamity of Eshu",
+  "bytes": 6404,
+  "pixels": "128x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/calamity-queller.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Santika.png",
+  "original_name": "Calamity Queller",
+  "bytes": 6876,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/cashflow-supervision.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Wheatley.png",
   "original_name": "Cashflow Supervision",
@@ -3840,11 +4288,59 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/chain-breaker.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Isikhulu.png",
+  "original_name": "Chain Breaker",
+  "bytes": 9300,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/cinnabar-spindle.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Opus.png",
+  "original_name": "Cinnabar Spindle",
+  "bytes": 7224,
+  "pixels": "134x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/clash-of-kings.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_SandMemoria.png",
   "original_name": "Clash of Kings",
   "bytes": 11552,
   "pixels": "160x150",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/cloudforged.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Ultimatum.png",
+  "original_name": "Cloudforged",
+  "bytes": 11006,
+  "pixels": "153x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/crane-s-echoing-call.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_MountainGale.png",
+  "original_name": "Crane's Echoing Call",
+  "bytes": 11670,
+  "pixels": "153x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/crimson-moon-s-semblance.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_BloodMoon.png",
+  "original_name": "Crimson Moon's Semblance",
+  "bytes": 7322,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/dark-iron-sword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Darker.png",
+  "original_name": "Dark Iron Sword",
+  "bytes": 4810,
+  "pixels": "124x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3864,11 +4360,75 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/dialogues-of-the-desert-sages.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Caduceus.png",
+  "original_name": "Dialogues of the Desert Sages",
+  "bytes": 9270,
+  "pixels": "146x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/disaster-and-remorse.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Carbine.png",
+  "original_name": "Disaster and Remorse",
+  "bytes": 6890,
+  "pixels": "117x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/dodoco-tales.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Ludiharpastum.png",
+  "original_name": "Dodoco Tales",
+  "bytes": 9558,
+  "pixels": "140x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/dragon-s-bane.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Stardust.png",
+  "original_name": "Dragon's Bane",
+  "bytes": 5982,
+  "pixels": "144x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/earth-shaker.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Isikhulu.png",
+  "original_name": "Earth Shaker",
+  "bytes": 5770,
+  "pixels": "136x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/echoes-of-the-heart.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_GlintstoneCatalyst.png",
   "original_name": "Echoes of the Heart",
   "bytes": 9918,
   "pixels": "114x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/elegy-for-the-end.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Widsith.png",
+  "original_name": "Elegy for the End",
+  "bytes": 12164,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/emberwell.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_GlintstoneSword.png",
+  "original_name": "Emberwell",
+  "bytes": 5282,
+  "pixels": "114x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/end-of-the-line.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Fin.png",
+  "original_name": "End of the Line",
+  "bytes": 10366,
+  "pixels": "160x159",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3896,6 +4456,30 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/exaiphanes-blade.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_WeaponQuestSnezhnaya.png",
+  "original_name": "Exaiphanes Blade",
+  "bytes": 6906,
+  "pixels": "116x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/eye-of-perception.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Truelens.png",
+  "original_name": "Eye of Perception",
+  "bytes": 8858,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/fading-twilight.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Fallensun.png",
+  "original_name": "Fading Twilight",
+  "bytes": 9134,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/fang-of-the-mountain-king.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_EmeraldSword.png",
   "original_name": "Fang of the Mountain King",
@@ -3912,11 +4496,147 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/favonius-greatsword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Zephyrus.png",
+  "original_name": "Favonius Greatsword",
+  "bytes": 7692,
+  "pixels": "148x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/favonius-lance.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Zephyrus.png",
   "original_name": "Favonius Lance",
   "bytes": 5350,
   "pixels": "116x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/favonius-sword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Zephyrus.png",
+  "original_name": "Favonius Sword",
+  "bytes": 6006,
+  "pixels": "126x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/favonius-warbow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Zephyrus.png",
+  "original_name": "Favonius Warbow",
+  "bytes": 8680,
+  "pixels": "160x145",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/festering-desire.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Magnum.png",
+  "original_name": "Festering Desire",
+  "bytes": 6010,
+  "pixels": "160x152",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/finale-of-the-deep.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Vorpal.png",
+  "original_name": "Finale of the Deep",
+  "bytes": 5842,
+  "pixels": "160x148",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/flame-forged-insight.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Polilith.png",
+  "original_name": "Flame-Forged Insight",
+  "bytes": 7496,
+  "pixels": "138x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/fleuve-cendre-ferryman.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Machination.png",
+  "original_name": "Fleuve Cendre Ferryman",
+  "bytes": 5844,
+  "pixels": "127x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/flowing-purity.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Vorpal.png",
+  "original_name": "Flowing Purity",
+  "bytes": 9934,
+  "pixels": "160x159",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/flute-of-ezpitzal.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Isikhulu.png",
+  "original_name": "Flute of Ezpitzal",
+  "bytes": 6156,
+  "pixels": "147x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/footprint-of-the-rainbow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Isikhulu.png",
+  "original_name": "Footprint of the Rainbow",
+  "bytes": 5822,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/forest-regalia.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Arakalari.png",
+  "original_name": "Forest Regalia",
+  "bytes": 6996,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/forged-by-the-golden-melody.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_EscapeWheel.png",
+  "original_name": "Forged by the Golden Melody",
+  "bytes": 7446,
+  "pixels": "128x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/fractured-halo.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Perdix.png",
+  "original_name": "Fractured Halo",
+  "bytes": 9930,
+  "pixels": "131x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/freedom-sworn.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Widsith.png",
+  "original_name": "Freedom-Sworn",
+  "bytes": 6390,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/frostbreath.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_FaesCrystalle.png",
+  "original_name": "Frostbreath",
+  "bytes": 7206,
+  "pixels": "117x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/fruit-of-fulfillment.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Arakalari.png",
+  "original_name": "Fruit of Fulfillment",
+  "bytes": 7300,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/fruitful-hook.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Umpakati.png",
+  "original_name": "Fruitful Hook",
+  "bytes": 5960,
+  "pixels": "134x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3928,10 +4648,186 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/golden-frostbound-oath.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Alkonost.png",
+  "original_name": "Golden Frostbound Oath",
+  "bytes": 11420,
+  "pixels": "149x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/hakushin-ring.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Bakufu.png",
+  "original_name": "Hakushin Ring",
+  "bytes": 12958,
+  "pixels": "160x138",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/hamayumi.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Bakufu.png",
+  "original_name": "Hamayumi",
+  "bytes": 8312,
+  "pixels": "148x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/haran-geppaku-futsu.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Amenoma.png",
+  "original_name": "Haran Geppaku Futsu",
+  "bytes": 7016,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/harbinger-of-dawn.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Dawn.png",
+  "original_name": "Harbinger of Dawn",
+  "bytes": 6700,
+  "pixels": "127x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/heretic-s-molten-blade.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_SerpentTooth.png",
+  "original_name": "Heretic's Molten Blade",
+  "bytes": 6938,
+  "pixels": "112x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/hunter-s-path.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Ayus.png",
+  "original_name": "Hunter's Path",
+  "bytes": 11442,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/hymn-of-the-maelstrom.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Bludnye.png",
+  "original_name": "Hymn of the Maelstrom",
+  "bytes": 10586,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/ibis-piercer.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Ibis.png",
+  "original_name": "Ibis Piercer",
+  "bytes": 10208,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/iron-sting.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Exotic.png",
+  "original_name": "Iron Sting",
+  "bytes": 5930,
+  "pixels": "119x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/jadefall-s-splendor.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Morax.png",
+  "original_name": "Jadefall's Splendor",
+  "bytes": 13726,
+  "pixels": "158x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/kagotsurube-isshin.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Youtou.png",
+  "original_name": "Kagotsurube Isshin",
+  "bytes": 5592,
+  "pixels": "160x157",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/kagura-s-verity.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Narukami.png",
   "original_name": "Kagura's Verity",
   "bytes": 8644,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/katsuragikiri-nagamasa.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Bakufu.png",
+  "original_name": "Katsuragikiri Nagamasa",
+  "bytes": 7280,
+  "pixels": "143x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/key-of-khaj-nisut.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Deshret.png",
+  "original_name": "Key of Khaj-Nisut",
+  "bytes": 6564,
+  "pixels": "160x156",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/king-s-squire.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Arakalari.png",
+  "original_name": "King's Squire",
+  "bytes": 9382,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/kitain-cross-spear.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Bakufu.png",
+  "original_name": "Kitain Cross Spear",
+  "bytes": 6408,
+  "pixels": "119x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/light-of-foliar-incision.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Ayus.png",
+  "original_name": "Light of Foliar Incision",
+  "bytes": 7404,
+  "pixels": "160x148",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/lightbearing-moonshard.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_SilverwareSaw.png",
+  "original_name": "Lightbearing Moonshard",
+  "bytes": 9488,
+  "pixels": "136x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/lion-s-roar.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Rockkiller.png",
+  "original_name": "Lion's Roar",
+  "bytes": 5686,
+  "pixels": "123x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/lithic-blade.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Lapis.png",
+  "original_name": "Lithic Blade",
+  "bytes": 6634,
+  "pixels": "145x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/lithic-spear.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Lapis.png",
+  "original_name": "Lithic Spear",
+  "bytes": 5048,
+  "pixels": "160x157",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/lost-prayer-to-the-sacred-winds.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Fourwinds.png",
+  "original_name": "Lost Prayer to the Sacred Winds",
+  "bytes": 7640,
   "pixels": "160x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -3941,6 +4837,54 @@
   "original_name": "Lumidouce Elegy",
   "bytes": 10128,
   "pixels": "117x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/luxurious-sea-lord.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_MillenniaTuna.png",
+  "original_name": "Luxurious Sea-Lord",
+  "bytes": 6004,
+  "pixels": "147x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/magic-guide.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Intro.png",
+  "original_name": "Magic Guide",
+  "bytes": 5490,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/mailed-flower.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Fleurfair.png",
+  "original_name": "Mailed Flower",
+  "bytes": 7086,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/makhaira-aquamarine.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Pleroma.png",
+  "original_name": "Makhaira Aquamarine",
+  "bytes": 6834,
+  "pixels": "136x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/mappa-mare.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Exotic.png",
+  "original_name": "Mappa Mare",
+  "bytes": 7644,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/master-key.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Ilmarinen.png",
+  "original_name": "Master Key",
+  "bytes": 9148,
+  "pixels": "144x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3960,11 +4904,131 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/mistsplitter-reforged.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Narukami.png",
+  "original_name": "Mistsplitter Reforged",
+  "bytes": 7548,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/mitternachts-waltz.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Nachtblind.png",
+  "original_name": "Mitternachts Waltz",
+  "bytes": 10284,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/moonpiercer.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Arakalari.png",
+  "original_name": "Moonpiercer",
+  "bytes": 5210,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/moonweaver-s-dawn.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Miekka.png",
+  "original_name": "Moonweaver's Dawn",
+  "bytes": 6636,
+  "pixels": "126x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/mountain-bracing-bolt.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Umpakati.png",
+  "original_name": "Mountain-Bracing Bolt",
+  "bytes": 6020,
+  "pixels": "119x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/mouun-s-moon.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Maria.png",
+  "original_name": "Mouun's Moon",
+  "bytes": 8988,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/new-bough.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_SpikedStake.png",
+  "original_name": "New Bough",
+  "bytes": 6358,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/nightweaver-s-looking-glass.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_MenulisRing.png",
+  "original_name": "Nightweaver's Looking Glass",
+  "bytes": 15202,
+  "pixels": "132x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/nocturne-s-curtain-call.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Brisingamen.png",
+  "original_name": "Nocturne's Curtain Call",
+  "bytes": 12308,
+  "pixels": "160x146",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/oathsworn-eye.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Jyanome.png",
+  "original_name": "Oathsworn Eye",
+  "bytes": 9372,
+  "pixels": "150x159",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/peak-patrol-song.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_XochitlsTube.png",
+  "original_name": "Peak Patrol Song",
+  "bytes": 8202,
+  "pixels": "128x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/polar-star.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Worldbane.png",
+  "original_name": "Polar Star",
+  "bytes": 11108,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/portable-power-saw.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Mechanic.png",
+  "original_name": "Portable Power Saw",
+  "bytes": 7288,
+  "pixels": "138x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/primordial-jade-cutter.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Morax.png",
+  "original_name": "Primordial Jade Cutter",
+  "bytes": 5860,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/primordial-jade-winged-spear.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Morax.png",
   "original_name": "Primordial Jade Winged-Spear",
   "bytes": 7250,
   "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/prospector-s-drill.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Mechanic.png",
+  "original_name": "Prospector's Drill",
+  "bytes": 5480,
+  "pixels": "118x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -3984,6 +5048,78 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/prototype-archaic.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Proto.png",
+  "original_name": "Prototype Archaic",
+  "bytes": 6634,
+  "pixels": "154x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/prototype-crescent.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Proto.png",
+  "original_name": "Prototype Crescent",
+  "bytes": 7362,
+  "pixels": "146x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/prototype-rancour.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Proto.png",
+  "original_name": "Prototype Rancour",
+  "bytes": 5646,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/prototype-starglitter.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Proto.png",
+  "original_name": "Prototype Starglitter",
+  "bytes": 5298,
+  "pixels": "118x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/rainbow-serpent-s-rain-bow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_ElegguaBow.png",
+  "original_name": "Rainbow Serpent's Rain Bow",
+  "bytes": 10326,
+  "pixels": "152x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/rainslasher.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Perdue.png",
+  "original_name": "Rainslasher",
+  "bytes": 7960,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/range-gauge.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Mechanic.png",
+  "original_name": "Range Gauge",
+  "bytes": 10526,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/raven-bow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Crowfeather.png",
+  "original_name": "Raven Bow",
+  "bytes": 8512,
+  "pixels": "148x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/recurve-bow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Curve.png",
+  "original_name": "Recurve Bow",
+  "bytes": 8482,
+  "pixels": "152x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/redhorn-stonethresher.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Itadorimaru.png",
   "original_name": "Redhorn Stonethresher",
@@ -4000,11 +5136,67 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/rightful-reward.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Vorpal.png",
+  "original_name": "Rightful Reward",
+  "bytes": 5892,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/ring-of-yaxche.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Isikhulu.png",
+  "original_name": "Ring of Yaxche",
+  "bytes": 8898,
+  "pixels": "132x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/royal-grimoire.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Theocrat.png",
+  "original_name": "Royal Grimoire",
+  "bytes": 8912,
+  "pixels": "141x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/rust.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Recluse.png",
+  "original_name": "Rust",
+  "bytes": 9486,
+  "pixels": "160x159",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/sacrificer-s-staff.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Krivule.png",
   "original_name": "Sacrificer's Staff",
   "bytes": 5716,
   "pixels": "115x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/sacrificial-bow.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Fossil.png",
+  "original_name": "Sacrificial Bow",
+  "bytes": 7202,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/sacrificial-fragments.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Fossil.png",
+  "original_name": "Sacrificial Fragments",
+  "bytes": 7586,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/sacrificial-greatsword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Fossil.png",
+  "original_name": "Sacrificial Greatsword",
+  "bytes": 8776,
+  "pixels": "160x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -4016,6 +5208,38 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/sacrificial-sword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Fossil.png",
+  "original_name": "Sacrificial Sword",
+  "bytes": 6360,
+  "pixels": "118x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/sapwood-blade.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Arakalari.png",
+  "original_name": "Sapwood Blade",
+  "bytes": 5650,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/scion-of-the-blazing-sun.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Gurabad.png",
+  "original_name": "Scion of the Blazing Sun",
+  "bytes": 12058,
+  "pixels": "157x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/serenity-s-call.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Ilmarinen.png",
+  "original_name": "Serenity's Call",
+  "bytes": 6488,
+  "pixels": "125x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/serpent-spine.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Kione.png",
   "original_name": "Serpent Spine",
@@ -4024,10 +5248,122 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/sharpshooter-s-oath.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Arjuna.png",
+  "original_name": "Sharpshooter's Oath",
+  "bytes": 8740,
+  "pixels": "148x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/silvershower-heartstrings.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Arcdange.png",
+  "original_name": "Silvershower Heartstrings",
+  "bytes": 10928,
+  "pixels": "151x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/skyrider-sword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Mitsurugi.png",
+  "original_name": "Skyrider Sword",
+  "bytes": 5234,
+  "pixels": "119x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/skyward-atlas.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Dvalin.png",
+  "original_name": "Skyward Atlas",
+  "bytes": 10156,
+  "pixels": "160x126",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/skyward-blade.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Dvalin.png",
+  "original_name": "Skyward Blade",
+  "bytes": 7914,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/skyward-harp.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Dvalin.png",
+  "original_name": "Skyward Harp",
+  "bytes": 11536,
+  "pixels": "128x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/skyward-pride.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Dvalin.png",
+  "original_name": "Skyward Pride",
+  "bytes": 7298,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/skyward-spine.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Dvalin.png",
   "original_name": "Skyward Spine",
   "bytes": 6242,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/slingshot.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Sling.png",
+  "original_name": "Slingshot",
+  "bytes": 7386,
+  "pixels": "155x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/snare-hook.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Ilmarinen.png",
+  "original_name": "Snare Hook",
+  "bytes": 9132,
+  "pixels": "143x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/solar-pearl.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Resurrection.png",
+  "original_name": "Solar Pearl",
+  "bytes": 7710,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/song-of-broken-pines.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Widsith.png",
+  "original_name": "Song of Broken Pines",
+  "bytes": 8438,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/song-of-stillness.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Vorpal.png",
+  "original_name": "Song of Stillness",
+  "bytes": 9898,
+  "pixels": "132x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/song-of-the-vigil.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_GlintstonePolearm.png",
+  "original_name": "Song of the Vigil",
+  "bytes": 5996,
+  "pixels": "116x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/splendor-of-tranquil-waters.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Regalis.png",
+  "original_name": "Splendor of Tranquil Waters",
+  "bytes": 10308,
   "pixels": "160x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -4048,11 +5384,59 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/starcaller-s-watch.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Figurines.png",
+  "original_name": "Starcaller's Watch",
+  "bytes": 14656,
+  "pixels": "160x157",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/starsealed-edict.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Chernaya.png",
   "original_name": "Starsealed Edict",
   "bytes": 12142,
   "pixels": "149x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/sturdy-bone.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Umpakati.png",
+  "original_name": "Sturdy Bone",
+  "bytes": 5326,
+  "pixels": "147x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/summit-shaper.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Kunwu.png",
+  "original_name": "Summit Shaper",
+  "bytes": 5932,
+  "pixels": "120x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/sunny-morning-sleep-in.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_SakuraFan.png",
+  "original_name": "Sunny Morning Sleep-In",
+  "bytes": 8370,
+  "pixels": "132x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/surf-s-up.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_MechaPufferfish.png",
+  "original_name": "Surf's Up",
+  "bytes": 8970,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/sword-of-narzissenkreuz.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Purewill.png",
+  "original_name": "Sword of Narzissenkreuz",
+  "bytes": 6394,
+  "pixels": "143x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -4080,6 +5464,62 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/the-alley-flash.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Outlaw.png",
+  "original_name": "The Alley Flash",
+  "bytes": 5904,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/the-bell.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Troupe.png",
+  "original_name": "The Bell",
+  "bytes": 6908,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/the-black-sword.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Bloodstained.png",
+  "original_name": "The Black Sword",
+  "bytes": 6876,
+  "pixels": "160x151",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/the-daybreak-chronicles.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Arianna.png",
+  "original_name": "The Daybreak Chronicles",
+  "bytes": 13826,
+  "pixels": "158x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/the-dockhand-s-assistant.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Mechanic.png",
+  "original_name": "The Dockhand's Assistant",
+  "bytes": 6174,
+  "pixels": "122x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/the-first-great-magic.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Pledge.png",
+  "original_name": "The First Great Magic",
+  "bytes": 10814,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/the-stringless.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Troupe.png",
+  "original_name": "The Stringless",
+  "bytes": 12010,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/the-unforged.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Kunwu.png",
   "original_name": "The Unforged",
@@ -4088,11 +5528,35 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/the-viridescent-hunt.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Viridescent.png",
+  "original_name": "The Viridescent Hunt",
+  "bytes": 10962,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/the-widsith.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Troupe.png",
+  "original_name": "The Widsith",
+  "bytes": 9488,
+  "pixels": "149x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/thrilling-tales-of-dragon-slayers.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Pulpfic.png",
   "original_name": "Thrilling Tales of Dragon Slayers",
   "bytes": 7782,
   "pixels": "160x147",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/thundering-pulse.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Narukami.png",
+  "original_name": "Thundering Pulse",
+  "bytes": 11804,
+  "pixels": "160x156",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -4112,11 +5576,43 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/toukabou-shigure.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Kasabouzu.png",
+  "original_name": "Toukabou Shigure",
+  "bytes": 5308,
+  "pixels": "129x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/tulaytullah-s-remembrance.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Alaya.png",
+  "original_name": "Tulaytullah's Remembrance",
+  "bytes": 7576,
+  "pixels": "104x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/uraku-misugiri.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Needle.png",
+  "original_name": "Uraku Misugiri",
+  "bytes": 5620,
+  "pixels": "133x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/verdict.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_GoldenVerdict.png",
   "original_name": "Verdict",
   "bytes": 10504,
   "pixels": "137x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/vivid-notions.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_VaresaTransformer.png",
+  "original_name": "Vivid Notions",
+  "bytes": 11204,
+  "pixels": "118x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
@@ -4136,6 +5632,62 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/wavebreaker-s-fin.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Maria.png",
+  "original_name": "Wavebreaker's Fin",
+  "bytes": 5256,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/waveriding-whirl.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Umpakati.png",
+  "original_name": "Waveriding Whirl",
+  "bytes": 9860,
+  "pixels": "132x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/white-tassel.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Pole_Ruby.png",
+  "original_name": "White Tassel",
+  "bytes": 6210,
+  "pixels": "118x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/whiteblind.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Exotic.png",
+  "original_name": "Whiteblind",
+  "bytes": 7064,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/whitelake-frostfeather.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Swanlake.png",
+  "original_name": "Whitelake Frostfeather",
+  "bytes": 7440,
+  "pixels": "123x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/windblume-ode.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Bow_Fleurfair.png",
+  "original_name": "Windblume Ode",
+  "bytes": 9606,
+  "pixels": "160x157",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/wine-and-song.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_Outlaw.png",
+  "original_name": "Wine and Song",
+  "bytes": 7590,
+  "pixels": "160x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/winter-s-heavy-heart.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Catalyst_FrostScepter.png",
   "original_name": "Winter's Heavy Heart",
@@ -4144,11 +5696,27 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/weapon-icons/wolf-fang.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Boreas.png",
+  "original_name": "Wolf-Fang",
+  "bytes": 6356,
+  "pixels": "120x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/weapon-icons/wolf-s-gravestone.webp",
   "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Claymore_Wolfmound.png",
   "original_name": "Wolf's Gravestone",
   "bytes": 7426,
   "pixels": "144x160",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/weapon-icons/xiphos-moonlight.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_EquipIcon_Sword_Pleroma.png",
+  "original_name": "Xiphos' Moonlight",
+  "bytes": 5728,
+  "pixels": "160x160",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  }
 ]
