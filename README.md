@@ -157,7 +157,13 @@ light — the shipped default) and `parchment` (warm paper and ink). Switch by c
 `data-theme` attribute on `<html>`, or use the theme button. Every colour, including the seven
 element colours and the artwork frames, is a token there. Nothing else needs to change.
 
-### Artwork
+### Build rows
+
+Artifact and weapon rows are ranked in the order the guide lists them and labelled in plain
+words ("Best pick", "Second pick", "Also works"). The guide prose is not shipped or quoted;
+the note column is the app's own one-line summary, and the dossier says so under the list.
+
+## Artwork
 
 Every image in `assets/` is fetched, trimmed and downscaled by one script:
 

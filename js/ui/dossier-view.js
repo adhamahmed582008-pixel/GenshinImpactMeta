@@ -69,20 +69,28 @@ function buildItem(raw, kind) {
   ]);
 }
 
+// The rows are ranked by the source's own order and labelled in plain words.
+// No source prose is reproduced: the note column is a short summary, not a quote.
+function rankLabel(index) {
+  if (index === 0) return t("dossier.rankBest");
+  if (index === 1) return t("dossier.rankSecond");
+  return t("dossier.rankAlso");
+}
+
 function buildRows(items, kind) {
   if (!items?.length) return null;
   return el("div.build-list", {}, items.map((item, index) => {
     const names = kind === "artifact" ? (item.sets || []) : (item.weapons || []);
-    const raw = item.label || "";
-    const label = raw && raw.length <= 42
-      ? raw
-      : (index === 0 ? t("dossier.best") : t("dossier.alternative"));
     return el("div.build-row", {}, [
       el("div.build-row__pick", {}, [
-        el("span.build-row__label", { text: label }),
+        el("span.build-row__label", { text: rankLabel(index) }),
         el("span.build-row__names", {}, names.map((name) => buildItem(name, kind)))
       ]),
-      el("p.build-row__note", { text: item.note || "" })
+      el("p.build-row__note", {
+        text: index === 0
+          ? t(kind === "artifact" ? "dossier.summaryBestSet" : "dossier.summaryBestWeapon")
+          : t("dossier.summaryAlt")
+      })
     ]);
   }));
 }
@@ -159,9 +167,7 @@ export function renderDossier(character, { characters, onSelect }) {
   const weapons = buildRows(character.build?.weapons, "weapon");
 
   if (artifacts || weapons) {
-    const sourceNote = getLocale() === "ar"
-      ? [el("p.table__note", { text: t("dossier.sourceNote"), style: { marginBlockStart: "var(--s-3)" } })]
-      : [];
+    const sourceNote = [el("p.table__note", { text: t("dossier.sourceNote"), style: { marginBlockStart: "var(--s-3)" } })];
     if (artifacts) body.append(section("dossier.artifacts", [artifacts, ...sourceNote]));
     if (weapons) body.append(section("dossier.weapons", [weapons]));
   } else {
@@ -207,8 +213,8 @@ export function renderDossier(character, { characters, onSelect }) {
     body.append(el("div.callout", {}, [
       el("span.callout__tag", { text: t("dossier.source") }),
       el("span", {}, [
-        el("strong", { text: source.name }),
-        ` · ${source.updatedFor || "—"}`,
+        el("strong", { text: t("dossier.summaryOf") }),
+        ` ${source.name} · ${source.updatedFor || "—"}`,
         source.url ? el("a", { href: source.url, target: "_blank", rel: "noopener", text: " ↗" }) : null
       ])
     ]));
