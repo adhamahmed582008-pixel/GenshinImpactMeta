@@ -100,3 +100,11 @@ same group) and `talentUnranked` (talents the source does not rank). It is parse
 Keqing Mains talent priority line with character level and "level 90" removed, because the
 comparison assumes level 90 and only the three talents are ranked. Characters whose source
 gives no talent line are marked unranked rather than given an invented order.
+
+
+## Build source fallback
+
+17 Keqing Mains pages could not be fetched (the site returns 403 to a plain request and
+nothing to the page fetcher). 15 of those characters now take their artifact and weapon
+lists from genshin.gg; the two Travelers have no build page on that source either and are
+marked as gaps on the page. Every dossier names the source its rows came from.

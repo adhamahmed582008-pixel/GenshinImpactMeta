@@ -724,8 +724,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.0"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/jean/",
+    "updatedFor": null
    }
   }
  },
@@ -1757,8 +1758,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "3.8"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/heizou/",
+    "updatedFor": null
    }
   }
  },
@@ -5865,7 +5867,7 @@ export const characters = [
    "source": "Lv. 70+ Azhdaha"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "talentPriority": "C6 Driver: Burst > Normal Attack > Skill",
    "talentOrder": [
     [
@@ -5880,7 +5882,43 @@ export const characters = [
    ],
    "talentUnranked": [],
    "talentNote": "C6 Driver",
-   "artifacts": [],
+   "artifacts": [
+    {
+     "label": "4pc Noblesse Oblige",
+     "sets": [
+      "Noblesse Oblige"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Deepwood Memories",
+     "sets": [
+      "Deepwood Memories"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Instructor",
+     "sets": [
+      "Instructor"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc The Exile",
+     "sets": [
+      "The Exile"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Emblem of Severed Fate",
+     "sets": [
+      "Emblem of Severed Fate"
+     ],
+     "note": ""
+    }
+   ],
    "weapons": [
     {
      "label": "Favonius Greatsword",
@@ -5961,8 +5999,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.0"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/dori/",
+    "updatedFor": null
    }
   }
  },
@@ -6756,7 +6795,7 @@ export const characters = [
    "source": "Lv. 70+ Wolf of the North"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "talentPriority": null,
    "talentOrder": [],
    "talentUnranked": [
@@ -6765,11 +6804,77 @@ export const characters = [
     "burst"
    ],
    "talentNote": null,
-   "artifacts": [],
-   "weapons": [],
+   "artifacts": [
+    {
+     "label": "4pc Thundering Fury",
+     "sets": [
+      "Thundering Fury"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Thundersoother",
+     "sets": [
+      "Thundersoother"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Gilded Dreams",
+     "sets": [
+      "Gilded Dreams"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Shimenawa's Reminiscence",
+     "sets": [
+      "Shimenawa's Reminiscence"
+     ],
+     "note": ""
+    }
+   ],
+   "weapons": [
+    {
+     "label": "1",
+     "weapons": [
+      "Mistsplitter Reforged"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2",
+     "weapons": [
+      "Primordial Jade Cutter"
+     ],
+     "note": ""
+    },
+    {
+     "label": "3",
+     "weapons": [
+      "Haran Geppaku Futsu"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4",
+     "weapons": [
+      "Freedom-Sworn"
+     ],
+     "note": ""
+    },
+    {
+     "label": "5",
+     "weapons": [
+      "Harbinger of Dawn R5"
+     ],
+     "note": ""
+    }
+   ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.1"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/keqing/",
+    "updatedFor": null
    }
   }
  },
@@ -6819,7 +6924,7 @@ export const characters = [
    "source": "Lv. 70+ Signora"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "talentPriority": "Skill ≥ Burst > Normal Attack",
    "talentOrder": [
     [
@@ -6832,7 +6937,29 @@ export const characters = [
    ],
    "talentUnranked": [],
    "talentNote": null,
-   "artifacts": [],
+   "artifacts": [
+    {
+     "label": "4pc Emblem of Severed Fate",
+     "sets": [
+      "Emblem of Severed Fate"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Noblesse Oblige",
+     "sets": [
+      "Noblesse Oblige"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Shimenawa's Reminiscence",
+     "sets": [
+      "Shimenawa's Reminiscence"
+     ],
+     "note": ""
+    }
+   ],
    "weapons": [
     {
      "label": "Elegy for the End",
@@ -6864,8 +6991,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "3.2"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/sara/",
+    "updatedFor": null
    }
   }
  },
@@ -7206,8 +7334,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "7.2"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/lisa/",
+    "updatedFor": null
    }
   }
  },
@@ -7563,7 +7692,7 @@ export const characters = [
    "source": "Lv. 70+ Signora"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "talentPriority": "Burst > Skill",
    "talentOrder": [
     [
@@ -7614,10 +7743,47 @@ export const characters = [
      "note": "Raiden has great uptime on these artifacts' four-piece set bonuses."
     }
    ],
-   "weapons": [],
+   "weapons": [
+    {
+     "label": "1",
+     "weapons": [
+      "Engulfing Lightning"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2",
+     "weapons": [
+      "Staff of Homa"
+     ],
+     "note": ""
+    },
+    {
+     "label": "3",
+     "weapons": [
+      "Primordial Jade Winged-Spear"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4",
+     "weapons": [
+      "Staff of the Scarlet Sands"
+     ],
+     "note": ""
+    },
+    {
+     "label": "5",
+     "weapons": [
+      "The Catch R5"
+     ],
+     "note": ""
+    }
+   ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "5.7"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/raiden/",
+    "updatedFor": null
    }
   }
  },
@@ -7897,8 +8063,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.1"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/razor/",
+    "updatedFor": null
    }
   }
  },
@@ -10175,8 +10342,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.0"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/tighnari/",
+    "updatedFor": null
    }
   }
  },
@@ -10711,8 +10879,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "3.2"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/barbara/",
+    "updatedFor": null
    }
   }
  },
@@ -11706,7 +11875,7 @@ export const characters = [
    "source": "Lv. 70+ Wolf of the North"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "talentPriority": "Burst >> (Normal Attack if C6) > Skill",
    "talentOrder": [
     [
@@ -11721,11 +11890,77 @@ export const characters = [
    ],
    "talentUnranked": [],
    "talentNote": null,
-   "artifacts": [],
-   "weapons": [],
+   "artifacts": [
+    {
+     "label": "4pc Noblesse Oblige",
+     "sets": [
+      "Noblesse Oblige"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Tenacity of the Millelith",
+     "sets": [
+      "Tenacity of the Millelith"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Emblem of Severed Fate",
+     "sets": [
+      "Emblem of Severed Fate"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Scholar",
+     "sets": [
+      "Scholar"
+     ],
+     "note": ""
+    }
+   ],
+   "weapons": [
+    {
+     "label": "1",
+     "weapons": [
+      "Thrilling Tales of Dragon Slayers"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2",
+     "weapons": [
+      "Favonius Codex"
+     ],
+     "note": ""
+    },
+    {
+     "label": "3",
+     "weapons": [
+      "Prototype Amber"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4",
+     "weapons": [
+      "Wine and Song"
+     ],
+     "note": ""
+    },
+    {
+     "label": "5",
+     "weapons": [
+      "The Widsith"
+     ],
+     "note": ""
+    }
+   ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "7.1"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/mona/",
+    "updatedFor": null
    }
   }
  },
@@ -12615,8 +12850,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.0"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/childe/",
+    "updatedFor": null
    }
   }
  },
@@ -15916,9 +16152,81 @@ export const characters = [
    "source": "Lv. 70+ Childe"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "note": "No curated build source found for this character yet.",
-   "source": null,
+   "source": {
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/xinyan/",
+    "updatedFor": null
+   },
+   "artifacts": [
+    {
+     "label": "2pc Bloodstained Chivalry",
+     "sets": [
+      "Bloodstained Chivalry"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Pale Flame",
+     "sets": [
+      "Pale Flame"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Emblem of Severed Fate",
+     "sets": [
+      "Emblem of Severed Fate"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Noblesse Oblige",
+     "sets": [
+      "Noblesse Oblige"
+     ],
+     "note": ""
+    }
+   ],
+   "weapons": [
+    {
+     "label": "1",
+     "weapons": [
+      "Redhorn Stonethresher"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2",
+     "weapons": [
+      "Skyward Pride"
+     ],
+     "note": ""
+    },
+    {
+     "label": "3",
+     "weapons": [
+      "Serpent Spine"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4",
+     "weapons": [
+      "The Unforged"
+     ],
+     "note": ""
+    },
+    {
+     "label": "5",
+     "weapons": [
+      "Song of Broken Pines"
+     ],
+     "note": ""
+    }
+   ],
+   "talentPriority": null,
    "talentOrder": [],
    "talentUnranked": [
     "normal",
@@ -15974,7 +16282,7 @@ export const characters = [
    "source": "Lv. 70+ Azhdaha"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "talentPriority": "Normal Attack > Elemental Burst > Elemental Skill",
    "talentOrder": [
     [
@@ -15989,11 +16297,70 @@ export const characters = [
    ],
    "talentUnranked": [],
    "talentNote": null,
-   "artifacts": [],
-   "weapons": [],
+   "artifacts": [
+    {
+     "label": "4pc Crimson Witch of Flames",
+     "sets": [
+      "Crimson Witch of Flames"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Gilded Dreams",
+     "sets": [
+      "Gilded Dreams"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Wanderer's Troupe",
+     "sets": [
+      "Wanderer's Troupe"
+     ],
+     "note": ""
+    }
+   ],
+   "weapons": [
+    {
+     "label": "1",
+     "weapons": [
+      "Skyward Atlas"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2",
+     "weapons": [
+      "Memory of Dust"
+     ],
+     "note": ""
+    },
+    {
+     "label": "3",
+     "weapons": [
+      "Lost Prayer to the Sacred Winds"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4",
+     "weapons": [
+      "Kagura's Verity"
+     ],
+     "note": ""
+    },
+    {
+     "label": "5",
+     "weapons": [
+      "The Widsith"
+     ],
+     "note": ""
+    }
+   ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.5"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/yanfei/",
+    "updatedFor": null
    }
   }
  },
@@ -16172,7 +16539,7 @@ export const characters = [
    "source": "Lv. 70+ Signora"
   },
   "build": {
-   "dataStatus": "needs_update",
+   "dataStatus": "verified",
    "talentPriority": "Burst > Skill > Normal Attack",
    "talentOrder": [
     [
@@ -16187,11 +16554,77 @@ export const characters = [
    ],
    "talentUnranked": [],
    "talentNote": null,
-   "artifacts": [],
-   "weapons": [],
+   "artifacts": [
+    {
+     "label": "4pc Noblesse Oblige",
+     "sets": [
+      "Noblesse Oblige"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Blizzard Strayer",
+     "sets": [
+      "Blizzard Strayer"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4pc Emblem of Severed Fate",
+     "sets": [
+      "Emblem of Severed Fate"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2pc Gilded Dreams",
+     "sets": [
+      "Gilded Dreams"
+     ],
+     "note": ""
+    }
+   ],
+   "weapons": [
+    {
+     "label": "1",
+     "weapons": [
+      "Thundering Pulse"
+     ],
+     "note": ""
+    },
+    {
+     "label": "2",
+     "weapons": [
+      "Polar Star"
+     ],
+     "note": ""
+    },
+    {
+     "label": "3",
+     "weapons": [
+      "Skyward Harp"
+     ],
+     "note": ""
+    },
+    {
+     "label": "4",
+     "weapons": [
+      "The Stringless"
+     ],
+     "note": ""
+    },
+    {
+     "label": "5",
+     "weapons": [
+      "The Viridescent Hunt"
+     ],
+     "note": ""
+    }
+   ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "4.5"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/aloy/",
+    "updatedFor": null
    }
   }
  },
@@ -16599,8 +17032,9 @@ export const characters = [
     }
    ],
    "source": {
-    "name": "Keqing Mains quick guide",
-    "updatedFor": "3.5"
+    "name": "genshin.gg",
+    "url": "https://genshin.gg/characters/chongyun/",
+    "updatedFor": null
    }
   }
  },

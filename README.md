@@ -167,6 +167,14 @@ Artifact and weapon rows are ranked in the order the guide lists them and labell
 words ("Best pick", "Second pick", "Also works"). The guide prose is not shipped or quoted;
 the note column is the app's own one-line summary, and the dossier says so under the list.
 
+## Build sources
+
+Keqing Mains quick guides are the source for build data. Their pages sit behind a bot wall,
+so the characters whose guide could not be read take their artifact and weapon lists from
+genshin.gg instead (`tools/fetch-builds-from-genshin-gg.py`), and the dossier credits whichever
+source that character's rows came from. Mitya is the one hand-transcribed character, credited
+to Mobalytics.
+
 ## Artwork
 
 Every image in `assets/` is fetched, trimmed and downscaled by one script:
