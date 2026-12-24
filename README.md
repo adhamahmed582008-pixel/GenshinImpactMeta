@@ -159,6 +159,10 @@ element colours and the artwork frames, is a token there. Nothing else needs to 
 
 ### Build rows
 
+Each artifact and weapon row carries a one-line plain summary written from that row's guide
+note: shorthand expanded, parentheses dropped, cut at a clause boundary. Where the note does not
+survive that cut as a sentence, the row ships with no summary rather than a broken one.
+
 Artifact and weapon rows are ranked in the order the guide lists them and labelled in plain
 words ("Best pick", "Second pick", "Also works"). The guide prose is not shipped or quoted;
 the note column is the app's own one-line summary, and the dossier says so under the list.

@@ -78,28 +78,28 @@ export const characters = [
      "sets": [
       "Obsidian Codex"
      ],
-     "note": ""
+     "note": "Chasca's best set, providing 15% Universal damage Bonus and 40% crit rate during her Skill."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Slightly worse than four-piece Codex in teams with Furina."
     },
     {
      "label": "4pc Shimenawa's Reminiscence",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "Gives up using Chasca's Burst for a 50% damage Bonus buff after using her Skill."
     },
     {
      "label": "4pc Viridescent Venerer",
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Chasca's Anemo damage can Swirl and cause RES Shred with this set, buffing both her and her team's damage."
     },
     {
      "label": "4pc Wanderer's Troupe, 4pc Desert Pavilion Chronicle, 2pc Mixed Sets (ATK% / ATK% / MH / Codex)",
@@ -107,7 +107,7 @@ export const characters = [
       "Wanderer's Troupe",
       "Desert Pavilion Chronicle"
      ],
-     "note": ""
+     "note": "Viable alternatives before obtaining a stronger four-piece set, although usually worse than any of the above options."
     }
    ],
    "weapons": [
@@ -118,7 +118,7 @@ export const characters = [
       "Hamayumi",
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "These craftable weapons are strong options for Chasca when their passives are fulfilled."
     },
     {
      "label": "Chain Breaker",
@@ -132,7 +132,7 @@ export const characters = [
      "weapons": [
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "'s passive can trigger on overheals."
     }
    ],
    "source": {
@@ -206,35 +206,35 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "At constellation 6, 4TotM is Faruzan's best support set."
     },
     {
      "label": "4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "At constellation 6, 4GT is a viable option for personal damage if another teammate already holds 4NO or 4TotM."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Bestows the whole team with a 20% ATK buff for 12s every Burst cast."
     },
     {
      "label": "4pc Viridescent Venerer",
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "A staple choice for an Anemo character."
     },
     {
      "label": "4pc The Exile",
      "sets": [
       "The Exile"
      ],
-     "note": ""
+     "note": "As four-piece The Exile is hampered with 4-star stat volumes."
     },
     {
      "label": "2pc Emblem of Severed Fate",
@@ -250,14 +250,14 @@ export const characters = [
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Undoubtedly Faruzan's best pick 4* choice."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Strong 5-star choice for Faruzan."
     },
     {
      "label": "End of the Line",
@@ -271,7 +271,7 @@ export const characters = [
      "weapons": [
       "Sacrificial Bow"
      ],
-     "note": ""
+     "note": "Good for the same reasons as the above options."
     }
    ],
    "source": {
@@ -347,21 +347,21 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "The go-to option for his Swirl damage playstyle, providing RES Shred to increase both his Swirl damage and teammates' output."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Ifa can use four-piece Scroll to further buff teammates with its damage Bonus in cases where there is already a."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "With a different VV user in the team."
     }
    ],
    "weapons": [
@@ -370,56 +370,56 @@ export const characters = [
      "weapons": [
       "Sunny Morning Sleep-In"
      ],
-     "note": ""
+     "note": "Easily Ifa's best weapon for Swirl damage."
     },
     {
      "label": "5★ Starcaller's Watch",
      "weapons": [
       "Starcaller's Watch"
      ],
-     "note": ""
+     "note": "This weapon is just a stat stick at 365 elemental mastery and nothing else."
     },
     {
      "label": "5★ A Thousand Floating Dreams",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Thousand Floating Dreams offers less elemental mastery for Ifa in exchange for a small 40 elemental mastery buff for his."
     },
     {
      "label": "4★ Wandering Evenstar",
      "weapons": [
       "Wandering Evenstar"
      ],
-     "note": ""
+     "note": "A good gacha-exclusive 4-star Catalyst that gives a Flat ATK buff to the entire team based on Ifa's elemental mastery."
     },
     {
      "label": "4★ Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "Has the highest elemental mastery stat among 4-star options."
     },
     {
      "label": "4★ Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "4★ Hakushin Ring is a good support weapon for Ifa in teams with Electro characters, such as Aggravate or Electro-Charged."
     },
     {
      "label": "4★ Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Mitigates any need to build energy recharge on Ifa and alleviates his teammates' energy recharge requirements by a decent amount."
     },
     {
      "label": "3★ Magic Guide",
      "weapons": [
       "Magic Guide"
      ],
-     "note": ""
+     "note": "An accessible weapon with decent elemental mastery stat."
     }
    ],
    "source": {
@@ -494,35 +494,35 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "As an Anemo support, jahoda's most natural artifact option is four-piece VV."
     },
     {
      "label": "4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Jahoda can activate the four-piece effect of SMS to give a teamwide 60/120 elemental mastery buff depending on the team's."
     },
     {
      "label": "4pc Tenacity of the Millelith (TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Jahoda's Skill hits once every 2s in Ascendant Gleam teams."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor gives the entire team a big 120 elemental mastery buff."
     },
     {
      "label": "4pc Deepwood Memories (Deepwood)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Jahoda can use four-piece Deepwood in Nefer teams, as four-piece VV and four-piece TotM are useless."
     }
    ],
    "weapons": [
@@ -531,14 +531,14 @@ export const characters = [
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Premium option to give Jahoda's team an elemental mastery and attack buff."
     },
     {
      "label": "Favonius Warbow",
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Default option due to its advantageous Energy generation passive, which helps many teammates."
     },
     {
      "label": "Snare Hook, Rainbow Serpent's Rain Bow, End of the Line",
@@ -547,7 +547,7 @@ export const characters = [
       "Rainbow Serpent's Rain Bow",
       "End of the Line"
      ],
-     "note": ""
+     "note": "Weapons with energy recharge secondary stats."
     }
    ],
    "source": {
@@ -620,21 +620,21 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Indisputable best pick for Sunfire Jean and a universally solid option for support Jean."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "If no one else in the team has 4NO and 4VV is redundant or unnecessary."
     },
     {
      "label": "4pc Ocean-Hued Clam",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "If a 4NO holder is already in the team and 4VV is redundant or unnecessary, jean can hold 4OHC."
     }
    ],
    "weapons": [
@@ -643,35 +643,35 @@ export const characters = [
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "Provides plentiful crit rate, and the conversion of HP to ATK is nic."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "A strong choice for its team buffs."
     },
     {
      "label": "Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Favonius practically meets all of Jean's energy recharge requirements while lowering the."
     },
     {
      "label": "Amenoma Kageuchi",
      "weapons": [
       "Amenoma Kageuchi"
      ],
-     "note": ""
+     "note": "Jean's primary craftable option for its attack secondary stat and Flat Energ."
     },
     {
      "label": "Skyward Blade",
      "weapons": [
       "Skyward Blade"
      ],
-     "note": ""
+     "note": "A fine 5-star option that provides energy recharge% and a little bit of crit rate."
     },
     {
      "label": "Mistsplitter Reforged",
@@ -692,21 +692,21 @@ export const characters = [
      "weapons": [
       "Sapwood Blade"
      ],
-     "note": ""
+     "note": "A craftable option for its high base attack and energy recharge% secondary stat."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Sunfire Jean's best option."
     },
     {
      "label": "Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "One of Sunfire Jean's best 4-star options, providing the two stats she ne."
     },
     {
      "label": "Iron Sting",
@@ -720,7 +720,7 @@ export const characters = [
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Lower personal damage compared to the other options but helps the team's energy recharge."
     }
    ],
    "source": {
@@ -794,7 +794,7 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Four-piece Viridescent Venerer is the artifact set that Kazuha uses in almost all of his teams."
     }
    ],
    "weapons": [
@@ -803,21 +803,21 @@ export const characters = [
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Almost always outperforms other options, although Xiphos' Moonlight can perform better when Kazuha's teammates don't benefit from Freedom-Sworn's buffs."
     },
     {
      "label": "4★ Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "This weapon performs well even at refinement 1."
     },
     {
      "label": "4★ Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Favonius Sword benefits the entire team while still allowing you to build a lot of elemental mastery."
     },
     {
      "label": "4★ Emberwell, Iron Sting, Toukabou Shigure",
@@ -826,42 +826,42 @@ export const characters = [
       "Iron Sting",
       "Toukabou Shigure"
      ],
-     "note": ""
+     "note": "Kazuha's most recommended free-to-play weapons at low energy recharge requirements."
     },
     {
      "label": "4★ Fleuve Cendre Ferryman",
      "weapons": [
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "If you already possess a high refinement Favonius Sword."
     },
     {
      "label": "4★ Serenity's Call",
      "weapons": [
       "Serenity's Call"
      ],
-     "note": ""
+     "note": "If you'd rather forge instead of fish, then this is a fine option."
     },
     {
      "label": "4★ Sacrificial Sword",
      "weapons": [
       "Sacrificial Sword"
      ],
-     "note": ""
+     "note": "Allows Kazuha to cast another Skill, which increases his personal damage, lowers his energy recharge requirements."
     },
     {
      "label": "3★ Dark Iron Sword",
      "weapons": [
       "Dark Iron Sword"
      ],
-     "note": ""
+     "note": "3★ Dark Iron Sword is a solid free-to-play option if you cannot craft either Emberwell or Iron Sting or if."
     },
     {
      "label": "Dark Iron Sword",
      "weapons": [
       "Dark Iron Sword"
      ],
-     "note": ""
+     "note": "Dark Iron Sword is available from Chen the Sharp in Liyue Harbor near the Waypoint in the."
     }
    ],
    "source": {
@@ -936,21 +936,21 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Lan Yan's best set for almost all teams."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "A strong option for Wanderer / Xiao teams for its 12% Anemo damage Bonus buff."
     },
     {
      "label": "4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Lan Yan's best set for damage due to her high proportion of Skill damage."
     }
    ],
    "weapons": [
@@ -959,49 +959,49 @@ export const characters = [
      "weapons": [
       "Starcaller's Watch"
      ],
-     "note": ""
+     "note": "Lan Yan's best weapon."
     },
     {
      "label": "Thrilling Tales of Dragon Slayers",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "Her best general option, providing a strong 48%."
     },
     {
      "label": "Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "Provides a strong team-wide buff when with Electro teammates."
     },
     {
      "label": "Wandering Evenstar",
      "weapons": [
       "Wandering Evenstar"
      ],
-     "note": ""
+     "note": "Provides a team-wide Flat ATK buff if Lan Yan is on an elemental mastery build."
     },
     {
      "label": "Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Helps Lan Yan meet her energy recharge requirements and lowers team energy recharge requirements."
     },
     {
      "label": "Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "A comfy option, providing healing and Energy."
     },
     {
      "label": "Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "Provides elemental mastery and refreshes Lan Yan's Skill."
     },
     {
      "label": "A Thousand Floating Dreams",
@@ -1015,14 +1015,14 @@ export const characters = [
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "Lan Yan is able to make full use of Sacrificial Fragments' Skill reset without an on-fielder preventing her from getting."
     },
     {
      "label": "A Thousand Floating Dreams/Starcaller's Watch",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "These 5-star weapons shine when on the field as their higher base stats matter more."
     },
     {
      "label": "Favonius Codex",
@@ -1103,49 +1103,49 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Recommended option for general usage."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Lynette's Best-in-Slot for personal damage, especially at lower Constellations."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Lynette can hold four-piece Noblesse Oblige to buff both herself and her teammates."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Lynette's HP drain mechanic and corresponding healing lets her activate the four-piece set effect."
     },
     {
      "label": "4pc Viridescent Venerer",
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "VV remains a recommended set."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "As the go-to set for maximizing Bloom-related reaction damage, gilded Dreams is a solid option for Lynette in Hyperbloom teams."
     },
     {
      "label": "4pc Flower of Paradise Lost",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "The best option for Hyperbloom damage, at the cost of less Swirl damage and a somewhat farming-inefficient Domain."
     }
    ],
    "weapons": [
@@ -1154,35 +1154,35 @@ export const characters = [
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Lynette's general Best-in-Slot, covering her energy recharge requirements while also providing valuable Energy to the team."
     },
     {
      "label": "Sacrificial Sword",
      "weapons": [
       "Sacrificial Sword"
      ],
-     "note": ""
+     "note": "An alternative to Favonius Sword that emulates the effect of her constellation 4."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Can be a good option for teams that appreciate its teamwide attack and buffs to Normal/Charged/Plunging Attacks."
     },
     {
      "label": "Fleuve Cendre Ferryman",
      "weapons": [
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "Free option that provides a large amount of energy recharge% and a modest Skill crit rate buff."
     },
     {
      "label": "Amenoma Kageuchi",
      "weapons": [
       "Amenoma Kageuchi"
      ],
-     "note": ""
+     "note": "Craftable option that lowers her energy recharge requirements and provides some attack."
     },
     {
      "label": "Skyward Blade, Skyrider Sword",
@@ -1190,7 +1190,7 @@ export const characters = [
       "Skyward Blade",
       "Skyrider Sword"
      ],
-     "note": ""
+     "note": "Energy Recharge stat sticks with negligible passives."
     },
     {
      "label": "5-Star CRIT Swords",
@@ -1201,35 +1201,35 @@ export const characters = [
       "Uraku Misugiri",
       "Absolution"
      ],
-     "note": ""
+     "note": "Primordial Jade Cutter, mistsplitter Reforged, Haran Geppaku Futsu, Light of Foliar Incision, Uraku Misugiri, Absolution."
     },
     {
      "label": "Wolf-Fang",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "A decent choice for Battle Pass buyers, having performance that trails just behind 5-star CRIT weapons."
     },
     {
      "label": "Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "A free-to-play damage-focused option for when Lynette has low energy recharge requirements."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "The best choice for raw Swirl and Hyperbloom damage."
     },
     {
      "label": "Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "A potent option that gives both elemental mastery and energy recharge%."
     },
     {
      "label": "Iron Sting, Toukabou Shigure",
@@ -1237,28 +1237,28 @@ export const characters = [
       "Iron Sting",
       "Toukabou Shigure"
      ],
-     "note": ""
+     "note": "Elemental mastery stat sticks that can be used for this reason, assuming Lynette's energy recharge requirements have already been met."
     },
     {
      "label": "Sapwood Blade",
      "weapons": [
       "Sapwood Blade"
      ],
-     "note": ""
+     "note": "Gives a mix of both energy recharge% and elemental mastery."
     },
     {
      "label": "Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Covers her energy recharge requirements while also providing valuable Energy to the team with its passive."
     },
     {
      "label": "Fleuve Cendre Ferryman",
      "weapons": [
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "Free option that provides a large amount of energy recharge% and a modest Skill crit rate Buff."
     }
    ],
    "source": {
@@ -1354,7 +1354,7 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "In Anemo teams, if another character already holds four-piece Celestial, prune can consider these sets instead to provide further buffs."
     }
    ],
    "weapons": [
@@ -1367,7 +1367,7 @@ export const characters = [
       "Vivid Notions",
       "Cashflow Supervision"
      ],
-     "note": ""
+     "note": "Angelos' Heptades, crane's Echoing Call, Skyward Atlas, Memory of Dust, Vivid Notions, Cashflow Supervision."
     },
     {
      "label": "4★ Oathsworn Eye",
@@ -1381,35 +1381,35 @@ export const characters = [
      "weapons": [
       "Oathsworn Eye"
      ],
-     "note": ""
+     "note": "It has a high base attack for a 4-star w."
     },
     {
      "label": "4★ Flowing Purity",
      "weapons": [
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "As a craftable Catalyst, flowing Purity is a more accessible version of Oathsworn Eye without the energy recharge passive."
     },
     {
      "label": "4★ Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "Performs a bit better than Flowing Purity in high energy recharge requirement scenarios."
     },
     {
      "label": "4★ Wine and Song",
      "weapons": [
       "Wine and Song"
      ],
-     "note": ""
+     "note": "Refinement 5 Wine and Song fares a bit lower than Hakushin Ring and a bit higher than Flowing Purity when."
     },
     {
      "label": "4★ Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Can be considered if it is hard to meet Prune's energy recharge requirements from artifacts alone."
     },
     {
      "label": "3★ Thrilling Tales of Dragon Slayers",
@@ -1491,28 +1491,28 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "For both on the field and off the field builds, 4VV is indisputably Sayu's best set."
     },
     {
      "label": "4pc Deepwood Memories (4DM)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Viable if Sayu is used in a Bloom team or for an on the field Dendro damage."
     },
     {
      "label": "4pc Noblesse Oblige (4NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Not a bad set for the teamwide attack buff."
     },
     {
      "label": "4pc Ocean-Hued Clam (4OHC)",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "An odd choice, but can allow off the field Burst support Sayu to deal a surprisingly large amount of damage."
     }
    ],
    "weapons": [
@@ -1528,56 +1528,56 @@ export const characters = [
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "Note that the passive will not trigger off the field."
     },
     {
      "label": "Katsuragikiri Nagamasa",
      "weapons": [
       "Katsuragikiri Nagamasa"
      ],
-     "note": ""
+     "note": "An overall solid choice due to its F2P accessibility as a craftable, its energy recharge% secondary stat."
     },
     {
      "label": "Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "For players looking to maximize on the field Sayu's personal damage."
     },
     {
      "label": "Luxurious Sea-Lord / Akuoumaru",
      "weapons": [
       "Luxurious Sea-Lord"
      ],
-     "note": ""
+     "note": "Akuoumaru's damage Bonus is based on the team's total Energy Cost, which complements Sayu's already high Energy Cost."
     },
     {
      "label": "Sacrificial Greatsword",
      "weapons": [
       "Sacrificial Greatsword"
      ],
-     "note": ""
+     "note": "Being able to use Sayu's Skill a second time will help with Sayu's energy recharge needs."
     },
     {
      "label": "Makhaira Aquamarine",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "If Energy is not an issue."
     },
     {
      "label": "Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "F2P but event-limited, mailed Flower provides both elemental mastery and ATK for Sayu."
     },
     {
      "label": "Rainslasher / Bloodtainted Greatsword",
      "weapons": [
       "Rainslasher"
      ],
-     "note": ""
+     "note": "Simple, straightforward, and usable elemental mastery stat sticks."
     }
    ],
    "source": {
@@ -1653,14 +1653,14 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Four-piece Viridescent Venerer is by far Heizou's most recommended set since it boosts his teammates' damage."
     },
     {
      "label": "Thundersoother",
      "sets": [
       "Thundersoother"
      ],
-     "note": ""
+     "note": "These are Heizou's best sets for personal damage as long as a Pyro or Elect."
     }
    ],
    "weapons": [
@@ -1669,91 +1669,91 @@ export const characters = [
      "weapons": [
       "Skyward Atlas"
      ],
-     "note": ""
+     "note": "Skyward Atlas is Heizou's best pick weapon for an ADC build."
     },
     {
      "label": "Kagura's Verity",
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "Kagura's Verity is a good option."
     },
     {
      "label": "The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "Its randomized passive with poor uptime can result in quite a lot of variance."
     },
     {
      "label": "Lost Prayer to the Sacred Winds",
      "weapons": [
       "Lost Prayer to the Sacred Winds"
      ],
-     "note": ""
+     "note": "A good 5-star stat stick."
     },
     {
      "label": "Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "At refinement 3+, sacrificial Fragments lets Heizou use his Skill an additional time per rotation."
     },
     {
      "label": "Solar Pearl",
      "weapons": [
       "Solar Pearl"
      ],
-     "note": ""
+     "note": "Heizou can proc both of Solar Pearl's passive effects."
     },
     {
      "label": "Mappa Mare",
      "weapons": [
       "Mappa Mare"
      ],
-     "note": ""
+     "note": "It is also a noteworthy weapon for an elemental mastery build in a driver playstyle."
     },
     {
      "label": "Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "At refinement 3+, its passive lets Heizou use his Skill an additional time per rotation."
     },
     {
      "label": "Magic Guide",
      "weapons": [
       "Magic Guide"
      ],
-     "note": ""
+     "note": "It is a 3-star weapon that is easily obtained through wishes."
     },
     {
      "label": "Mappa Mare",
      "weapons": [
       "Mappa Mare"
      ],
-     "note": ""
+     "note": "Provides less elemental mastery than Magic Guide."
     },
     {
      "label": "Thrilling Tales of Dragon Slayers",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "TTDS is a great option for buffing ATK-scaling damage units in teams with fixed rotations."
     },
     {
      "label": "Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "Hakushin Ring is a fantastic craftable weapon for Electro-Charged teams since it buffs both Electro and Hydro party members."
     },
     {
      "label": "Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Can be an option in teams without a healing, while also lowering Heizou's energy recharge requirements."
     }
    ],
    "source": {
@@ -1829,21 +1829,21 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Sucrose should generally hold four-piece VV to bolster her own damage and shred enemy Elemental RES."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Sucrose can provide a 12% Anemo damage Bonus if you use her to energy Anemo carries."
     },
     {
      "label": "4pc Deepwood Memories / 4pc Instructor / 4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Sucrose can hold any of these sets in Dendro teams, depending on what sets other teammates already hold."
     }
    ],
    "weapons": [
@@ -1852,84 +1852,84 @@ export const characters = [
      "weapons": [
       "Sunny Morning Sleep-In"
      ],
-     "note": ""
+     "note": "Best for on the field driver Sucrose."
     },
     {
      "label": "Sunny Morning Sleep-In",
      "weapons": [
       "Sunny Morning Sleep-In"
      ],
-     "note": ""
+     "note": "Provides Sucrose with a large amount of personal elemental mastery with its passiv."
     },
     {
      "label": "4★ Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "Provides high elemental mastery and another Skill charge."
     },
     {
      "label": "5★ A Thousand Floating Dreams / Starcaller's Watch / Nightweaver's Looking Glass",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "These 5-star elemental mastery catalysts perform similarly to each other and Sacrificial Fragments."
     },
     {
      "label": "4★ Wandering Evenstar",
      "weapons": [
       "Wandering Evenstar"
      ],
-     "note": ""
+     "note": "Provides an attack buff to the entire team and doesn't require strict rotations."
     },
     {
      "label": "4★ Etherlight Spindlelute / Blackmarrow Lantern",
      "weapons": [
       "Etherlight Spindlelute"
      ],
-     "note": ""
+     "note": "These F2P 4-star weapons both provide Sucrose with a large amount of elemental mastery."
     },
     {
      "label": "Blackmarrow Lantern",
      "weapons": [
       "Blackmarrow Lantern"
      ],
-     "note": ""
+     "note": "'s Bloom damage Bonus does not apply to any of Sucrose's Hyperbloom damage."
     },
     {
      "label": "3★ Magic Guide",
      "weapons": [
       "Magic Guide"
      ],
-     "note": ""
+     "note": "Possesses an elemental mastery secondary stat."
     },
     {
      "label": "3★ Thrilling Tales of Dragon Slayers (TTDS)",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "Refinement 5 TTDS is one of Sucrose's best options for buffing an ATK-scaling damage."
     },
     {
      "label": "4★ Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "Refinement 5 Hakushin Ring is a competitive option in teams with Electro characters, especially Aggravate."
     },
     {
      "label": "4★ Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "In any case, it can help alleviate energy recharge requirements for Sucrose's teammates."
     },
     {
      "label": "4★ Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Refinement 5 Prototype Amber can be used if you struggle to survive in a team without a healing."
     }
    ],
    "source": {
@@ -2002,49 +2002,49 @@ export const characters = [
      "sets": [
       "A Day Carved From Rising Winds"
      ],
-     "note": ""
+     "note": "It provides a massive unconditional attack buff and an additional 20% crit rate when he completes his Witch's Homework."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Varka's second-best option when paired with Furina."
     },
     {
      "label": "4pc Scarlet Proof (SP)",
      "sets": [
       "Scarlet Proof"
      ],
-     "note": ""
+     "note": "Varka's second-best set in SSW teams."
     },
     {
      "label": "4pc Shimenawa's Reminiscence",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "Varka's general second-best option."
     },
     {
      "label": "4pc Desert Pavilion Chronicle (DPC)",
      "sets": [
       "Desert Pavilion Chronicle"
      ],
-     "note": ""
+     "note": "A good transitional set which buffs Varka's Normal Attack and Charged Attack damage."
     },
     {
      "label": "4pc Blizzard Strayer / Heart of Depth / Nymph's Dream / Lavawalker / Thundersoother",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Niche sets for his double Element teams."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "An easy option to obtain that buffs Varka's Normal Attacks."
     }
    ],
    "weapons": [
@@ -2053,7 +2053,7 @@ export const characters = [
      "weapons": [
       "Gest of the Mighty Wolf"
      ],
-     "note": ""
+     "note": "Varka's signature weapon, and his best-in-slot."
     },
     {
      "label": "5★ A Thousand Blazing Suns, Beacon of the Reed Sea, Redhorn Stonethresher",
@@ -2064,14 +2064,14 @@ export const characters = [
       "A Teaspoon of Transcendence",
       "Verdict"
      ],
-     "note": ""
+     "note": "These weapons serve as Varka's second best options."
     },
     {
      "label": "4★ Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "Varka's best 4-star option."
     },
     {
      "label": "5★ The Unforged, Wolf's Gravestone, Fang of the Mountain King",
@@ -2080,35 +2080,35 @@ export const characters = [
       "Wolf's Gravestone",
       "Fang of the Mountain King"
      ],
-     "note": ""
+     "note": "These are other good 5-star Claymores that offer a lot of attack but little to no CRIT."
     },
     {
      "label": "4★ Talking Stick",
      "weapons": [
       "Talking Stick"
      ],
-     "note": ""
+     "note": "It offers crit rate and can provide either an attack or an Elemental damage buff when Varka is affected by."
     },
     {
      "label": "4★ Blackcliff Slasher",
      "weapons": [
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "A reliable CRIT stat stick that Varka can use if you don't have any of the BP weapons."
     },
     {
      "label": "4★ Tidal Shadow",
      "weapons": [
       "Tidal Shadow"
      ],
-     "note": ""
+     "note": "Has decent performance and can compete with a low refinement Serpent Spine in teams with healing and few ATK buffs."
     },
     {
      "label": "4★ Blade of Atonement",
      "weapons": [
       "Blade of Atonement"
      ],
-     "note": ""
+     "note": "In SSW teams, this craftable weapon performs better than Tidal Shadow without a healing."
     }
    ],
    "source": {
@@ -2183,21 +2183,21 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Uncontested best pick in the vast majority of scenarios."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "In Anemo Hypercarry teams where Venti runs alongside an on the field Anemo damage like Wanderer."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "A niche option for teams with a second Anemo who is a better holder of four-piece VV than Venti."
     }
    ],
    "weapons": [
@@ -2232,7 +2232,7 @@ export const characters = [
       "The First Great Magic",
       "Skyward Harp"
      ],
-     "note": ""
+     "note": "CRIT and Lunar-Charged builds."
     },
     {
      "label": "4★ The Stringless",
@@ -2254,7 +2254,7 @@ export const characters = [
      "weapons": [
       "Mouun's Moon"
      ],
-     "note": ""
+     "note": "Mouun's Moon is a powerful gacha weapon that scales very well with refinements, and can ov."
     },
     {
      "label": "4★ Favonius Warbow",
@@ -2269,7 +2269,7 @@ export const characters = [
       "Cloudforged",
       "Windblume Ode"
      ],
-     "note": ""
+     "note": "Elemental mastery and Lunar-Charged builds."
     },
     {
      "label": "4★ Song of Stillness, Chain Breaker",
@@ -2416,35 +2416,35 @@ export const characters = [
      "sets": [
       "Desert Pavilion Chronicle"
      ],
-     "note": ""
+     "note": "Four-piece Desert Pavilion Chronicle is Wanderer's general Best-in-Slot artifact."
     },
     {
      "label": "4pc Shimenawa's Reminiscence",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "Four-piece Shimenawa's Reminiscence is Wanderer's most cheap to farm option if you're willing to play around its Energy consumption effect."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is the recommended set to farm for Wanderer in teams with Furina."
     },
     {
      "label": "4pc Echoes of an Offering",
      "sets": [
       "Echoes of an Offering"
      ],
-     "note": ""
+     "note": "Four-piece Echoes of an Offering is not recommended at high ping."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: attack, anemo damage, Marechaussee Hunter."
     }
    ],
    "weapons": [
@@ -2453,98 +2453,98 @@ export const characters = [
      "weapons": [
       "Tulaytullah's Remembrance"
      ],
-     "note": ""
+     "note": "You should use N3 combos with this weapon."
     },
     {
      "label": "Cashflow Supervision",
      "weapons": [
       "Cashflow Supervision"
      ],
-     "note": ""
+     "note": "Provides the same base attack and CRIT value as Tulaytullah's."
     },
     {
      "label": "The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "If you love resetting Abyss, you can shoot for the other two buffs for higher performance."
     },
     {
      "label": "Flowing Purity",
      "weapons": [
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "It provides a great Elemental damage buff after using his Skill, so do not use Wanderer's Burst before Skill."
     },
     {
      "label": "Tome of the Eternal Flow",
      "weapons": [
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "When Wanderer can activate its passive , he should spam Charged Attacks to make the most of the passive's buff."
     },
     {
      "label": "Kagura's Verity",
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "Kagura's Verity is a solid stat stick."
     },
     {
      "label": "Skyward Atlas",
      "weapons": [
       "Skyward Atlas"
      ],
-     "note": ""
+     "note": "It provides a lot of attack stats, which benefit Wanderer even in teams with Bennett."
     },
     {
      "label": "Solar Pearl",
      "weapons": [
       "Solar Pearl"
      ],
-     "note": ""
+     "note": "Obtainable through the Battle Pass."
     },
     {
      "label": "Solar Pearl",
      "weapons": [
       "Solar Pearl"
      ],
-     "note": ""
+     "note": "Solar Pearl is often compared to Widsith in terms of damage, as they perform similarly on."
     },
     {
      "label": "Memory of Dust",
      "weapons": [
       "Memory of Dust"
      ],
-     "note": ""
+     "note": "Provides a huge amount of attack, which makes it great in teams without many ATK buffs."
     },
     {
      "label": "Dodoco Tales",
      "weapons": [
       "Dodoco Tales"
      ],
-     "note": ""
+     "note": "The event-exclusive Dodoco Tales is surprisingly strong on Wanderer."
     },
     {
      "label": "Blackcliff Agate",
      "weapons": [
       "Blackcliff Agate"
      ],
-     "note": ""
+     "note": "Obtainable in Paimon's Bargains."
     },
     {
      "label": "Blackcliff Agate",
      "weapons": [
       "Blackcliff Agate"
      ],
-     "note": ""
+     "note": "Blackcliff Agate is a good weapon for Wanderer that performs best in multi-target scenario."
     },
     {
      "label": "Ballad of the Boundless Blue",
      "weapons": [
       "Ballad of the Boundless Blue"
      ],
-     "note": ""
+     "note": "Ballad of the Boundless Blue is an event-exclusive weapon obtained from Version 4.1."
     }
    ],
    "source": {
@@ -2619,42 +2619,42 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Four-piece Viridescent Venerer is one of Xianyun's best artifact sets."
     },
     {
      "label": "4pc Ocean-Hued Clam",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Four-piece Ocean-Hued Clam is one of Xianyun's best options since she deals good damage with the bubble."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece Noblesse Oblige is a great option if no one else on the team can hold it."
     },
     {
      "label": "4pc Song of Days Past",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "Four-piece Song of Days Past is a good option should you have it."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece Emblem of Severed Fate helps reach Xianyun's energy recharge requirements while buffing her Burst damage."
     },
     {
      "label": "4pc Maiden Beloved",
      "sets": [
       "Maiden Beloved"
      ],
-     "note": ""
+     "note": "Four-piece Maiden Beloved maximizes Xianyun's healing, but it is not worth using since Xianyun already heals enough."
     }
    ],
    "weapons": [
@@ -2663,21 +2663,21 @@ export const characters = [
      "weapons": [
       "Crane's Echoing Call"
      ],
-     "note": ""
+     "note": "It possesses the highest base attack of any Catalyst , buffs the team's Plunging Attacks for 20s."
     },
     {
      "label": "Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Favonius Codex is a fantastic option for Xianyun as it lowers her energy recharge requirements as well as her team's."
     },
     {
      "label": "Oathsworn Eye",
      "weapons": [
       "Oathsworn Eye"
      ],
-     "note": ""
+     "note": "Oathsworn Eye is a 4-star event-exclusive Catalyst released in Version 2.5."
     },
     {
      "label": "5-Star ATK Catalysts",
@@ -2685,21 +2685,21 @@ export const characters = [
       "Skyward Atlas",
       "Cashflow Supervision"
      ],
-     "note": ""
+     "note": "Memory of Dust, skyward Atlas, Cashflow Supervision."
     },
     {
      "label": "Flowing Purity",
      "weapons": [
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "A good free option if you weren't able to obtain Oathsworn Eye."
     },
     {
      "label": "Thrilling Tales of Dragon Slayers",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "Performs on par with Oathsworn Eye or Flowing Purity."
     },
     {
      "label": "Other 5-Star Catalysts",
@@ -2707,21 +2707,21 @@ export const characters = [
       "Flowing Purity",
       "Oathsworn Eye"
      ],
-     "note": ""
+     "note": "Other 5-star Catalysts possess a high enough base attack stat that they perform on par with Oathsworn Eye, flowing Purity."
     },
     {
      "label": "Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "At refinement 5 helps reduce Xianyun's energy recharge requirements thanks to its passive."
     },
     {
      "label": "Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "It possesses a decent base attack stat and a much-appreciated energy recharge% secondary stat."
     },
     {
      "label": "Ballad of the Boundless Blue, Wine and Song",
@@ -2729,7 +2729,7 @@ export const characters = [
       "Ballad of the Boundless Blue",
       "Wine and Song"
      ],
-     "note": ""
+     "note": "These Catalysts have the same base attack and energy recharge% secondary stat as Hakushin Ring."
     }
    ],
    "source": {
@@ -2805,14 +2805,14 @@ export const characters = [
      "sets": [
       "Vermillion Hereafter"
      ],
-     "note": ""
+     "note": "One of Xiao's best artifact sets."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee generally performs on par with four-piece Vermillion."
     }
    ],
    "weapons": [
@@ -2821,14 +2821,14 @@ export const characters = [
      "weapons": [
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "Performs comparably to Jade Spear."
     },
     {
      "label": "ATK% 5-Star Polearms",
      "weapons": [
       "Vortex Vanquisher"
      ],
-     "note": ""
+     "note": "Calamity Queller, vortex Vanquisher."
     },
     {
      "label": "Other 5-Star Polearms",
@@ -2836,7 +2836,7 @@ export const characters = [
       "Skyward Spine",
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "Staff of Scarlet Sands, skyward Spine, Engulfing Lightning."
     },
     {
      "label": "Skyward Spine",
@@ -2850,42 +2850,42 @@ export const characters = [
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "A Battle Pass weapon and Xiao's best 4-star option."
     },
     {
      "label": "Lithic Spear",
      "weapons": [
       "Lithic Spear"
      ],
-     "note": ""
+     "note": "A limited 4-star weapon whose passive grants attack and crit rate according to the number of Liyue characters in the."
     },
     {
      "label": "Prospector's Drill",
      "weapons": [
       "Prospector's Drill"
      ],
-     "note": ""
+     "note": "A limited 4-star weapon whose passive gives an attack buff and a damage Bonus when Xiao uses his Skill or."
     },
     {
      "label": "Blackcliff Pole",
      "weapons": [
       "Blackcliff Pole"
      ],
-     "note": ""
+     "note": "Obtainable from Paimon's Bargains, it is Xiao's best \"free\" option, mainly for its CRIT damage secondary stat."
     },
     {
      "label": "Missive Windspear",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "An Event weapon obtainable during Version 3.1."
     },
     {
      "label": "Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Favonius is a very comfortable choice."
     }
    ],
    "source": {
@@ -2960,21 +2960,21 @@ export const characters = [
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Mizuki's best pick artifact set for personal damage in SSW teams."
     },
     {
      "label": "4pc Scarlet Proof (SP)",
      "sets": [
       "Scarlet Proof"
      ],
-     "note": ""
+     "note": "Despite being an Anemo character who can directly deal SSW damage from her kit."
     },
     {
      "label": "4pc Viridescent Venerer",
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "In SSW teams, four-piece VV is bad for Mizuki's personal damage as the majority of her damage is Anemo."
     }
    ],
    "weapons": [
@@ -2983,7 +2983,7 @@ export const characters = [
      "weapons": [
       "Reliquary of Truth"
      ],
-     "note": ""
+     "note": "Providing CRIT damage, crit rate and elemental mastery, reliquary performs excellently as the second-best Catalyst for Mizuki."
     },
     {
      "label": "5★ Starcaller's Watch, A Thousand Floating Dreams",
@@ -2991,21 +2991,21 @@ export const characters = [
       "Starcaller's Watch",
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "These two are good 5-star elemental mastery weapons that Mizuki can use."
     },
     {
      "label": "4★ Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "In Faruzan teams where there is downtime before her Burst resets."
     },
     {
      "label": "Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "Combo: E > Wait around 1-2s > E > E (rea."
     },
     {
      "label": "Widsith Sidegrades",
@@ -3014,7 +3014,7 @@ export const characters = [
       "Dawning Frost",
       "Sacrificial Jade"
      ],
-     "note": ""
+     "note": "Nightweaver's Looking Glass, 5-star 88.2% CRIT damage Catalysts, clash of Kings, Dawning Frost, Sacrificial Jade."
     },
     {
      "label": "Widsith Downgrades",
@@ -3023,7 +3023,7 @@ export const characters = [
       "Wandering Evenstar",
       "Echoes of the Heart"
      ],
-     "note": ""
+     "note": "Blackmarrow Lantern, etherlight, Magic Guide, Wandering Evenstar, Echoes of the Heart."
     }
    ],
    "source": {
@@ -3099,14 +3099,14 @@ export const characters = [
      "sets": [
       "Husk of Opulent Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Husk gives Albedo a lot of stats, which he can snapshot when he casts his Skill."
     },
     {
      "label": "4pc Golden Troupe (GT)",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Four-piece GT can be better than four-piece Husk with Flute of Ezpitzal or DEF buffs, but the difference is small."
     }
    ],
    "weapons": [
@@ -3115,56 +3115,56 @@ export const characters = [
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "Albedo's Best-in-Slot when prioritizing his personal damage."
     },
     {
      "label": "Uraku Misugiri",
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "Uraku Misugiri is very strong thanks to its high CRIT damage secondary stat, elemental Skill."
     },
     {
      "label": "Peak Patrol Song",
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "Albedo's Best-in Slot when prioritizing his team's damage."
     },
     {
      "label": "Cinnabar Spindle",
      "weapons": [
       "Cinnabar Spindle"
      ],
-     "note": ""
+     "note": "Albedo's best 4-star option."
     },
     {
      "label": "Cinnabar Spindle",
      "weapons": [
       "Cinnabar Spindle"
      ],
-     "note": ""
+     "note": "Cinnabar Spindle was only obtainable as part of an Event during Version 2.3."
     },
     {
      "label": "Flute of Ezpitzal",
      "weapons": [
       "Flute of Ezpitzal"
      ],
-     "note": ""
+     "note": "If Albedo is not constellation 1+ or does not receive any DEF buffs."
     },
     {
      "label": "Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "Recommended if you do not have Cinnabar Spindle."
     },
     {
      "label": "Wolf-Fang",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "Can perform marginally better than Harbinger of Dawn at refinement 5."
     },
     {
      "label": "5★ CRIT Swords",
@@ -3173,7 +3173,7 @@ export const characters = [
       "Haran Geppaku Futsu",
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "Primordial Jade Cutter, light of Foliar Incision, Haran Geppaku Futsu, Mistsplitter Reforged."
     }
    ],
    "source": {
@@ -3249,14 +3249,14 @@ export const characters = [
      "sets": [
       "Husk of Opulent Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Husk of Opulent Dreams is Itto's Best-in-Slot artifact set."
     },
     {
      "label": "4pc Long Night's Oath",
      "sets": [
       "Long Night's Oath"
      ],
-     "note": ""
+     "note": "A niche option for Plunge compositions with Xianyun."
     }
    ],
    "weapons": [
@@ -3265,28 +3265,28 @@ export const characters = [
      "weapons": [
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "Itto's signature weapon and Best-in-Slot option."
     },
     {
      "label": "4★ Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "Refinement 5 Serpent Spine performs close to refinement 1 Redhorn Stonethresher."
     },
     {
      "label": "4★ Whiteblind",
      "weapons": [
       "Whiteblind"
      ],
-     "note": ""
+     "note": "4★ Whiteblind is Itto's recommended free option."
     },
     {
      "label": "5★ Skyward Pride",
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "Its value increases if Itto has high energy recharge requirements."
     },
     {
      "label": "4★ Blackcliff Slasher",
@@ -3300,21 +3300,21 @@ export const characters = [
      "weapons": [
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "Blackcliff Slasher is a good stat stick, comparable in strength to Whiteblind at base, and."
     },
     {
      "label": "5★ Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "Not recommended and outperformed by the free Whiteblind."
     },
     {
      "label": "4★ Fruitful Hook",
      "weapons": [
       "Fruitful Hook"
      ],
-     "note": ""
+     "note": "A strong option for Itto."
     }
    ],
    "source": {
@@ -3389,21 +3389,21 @@ export const characters = [
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Four-piece GT is Chiori's default set for off the field playstyle."
     },
     {
      "label": "4pc Husk of Opulent Dreams (Husk)",
      "sets": [
       "Husk of Opulent Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Husk is only slightly worse than four-piece GT for off the field Chiori."
     },
     {
      "label": "4pc Night of the Sky's Unveiling (NotSU)",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Four-piece NotSU is roughly on par with four-piece Husk for on the field Chiori in Lunar Crystallize."
     }
    ],
    "weapons": [
@@ -3412,42 +3412,42 @@ export const characters = [
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "Its damage passive is trivial to activate and has full uptime."
     },
     {
      "label": "5★ Peak Patrol Song",
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "If Chiori does not on the field in Lunar-Crystallize teams."
     },
     {
      "label": "5★ Primordial Jade Cutter",
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "If she's on-fielding in Lunar-Crystallize teams while holding four-piece NotSU."
     },
     {
      "label": "5★ Lightbearing Moonshard",
      "weapons": [
       "Lightbearing Moonshard"
      ],
-     "note": ""
+     "note": "It's a solid pick for both on the field and off the field Chiori."
     },
     {
      "label": "5★ Light of Foliar Incision",
      "weapons": [
       "Light of Foliar Incision"
      ],
-     "note": ""
+     "note": "5★ Light of Foliar Incision is a 5-star CRIT stat stick that only performs slightly better than 4-star options or."
     },
     {
      "label": "3★ Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "Its passive is easy to maintain, since she spends the majority of her time off the field."
     },
     {
      "label": "4★ Cinnabar Spindle, Flute of Ezpitzal",
@@ -3455,28 +3455,28 @@ export const characters = [
       "Cinnabar Spindle",
       "Flute of Ezpitzal"
      ],
-     "note": ""
+     "note": "Their off the field performance is often comparable, with the differences coming down to artifact quality or teamwide buffs."
     },
     {
      "label": "Cinnabar Spindle",
      "weapons": [
       "Cinnabar Spindle"
      ],
-     "note": ""
+     "note": "Performance is only a tiny bit worse at constellation 1 Chiori or in teams with Geo Co."
     },
     {
      "label": "4★ Wolf-Fang",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "At refinement 1, wolf-Fang is either close to or slightly worse than other 4-star options for off the field Chiori."
     },
     {
      "label": "5★ Exaiphanes Blade",
      "weapons": [
       "Exaiphanes Blade"
      ],
-     "note": ""
+     "note": "Worse than the aforementioned options."
     }
    ],
    "source": {
@@ -3551,35 +3551,35 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is a versatile set that can buff Geo damage dealers as well as PHEC units."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Can be used with Itto and Noelle as they still scale with ATK buffs."
     },
     {
      "label": "4pc The Exile",
      "sets": [
       "The Exile"
      ],
-     "note": ""
+     "note": "With its Energy restoration passive."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "This is a niche set for Gorou to increase Lunar-Crystallize damage in Zibai or Columbina teams."
     },
     {
      "label": "4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Four-piece SMS is also another niche artifact option for Gorou in Lunar-Crystallize teams."
     }
    ],
    "weapons": [
@@ -3588,21 +3588,21 @@ export const characters = [
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Players obtain a free Favonius Warbow upon completing the first Archon Quest, and it serves as his best weapon option."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Elegy's buff is inconsistent to proc with Gorou."
     },
     {
      "label": "Sacrificial Bow",
      "weapons": [
       "Sacrificial Bow"
      ],
-     "note": ""
+     "note": "'s Skill reset allows for additional Geo particle generation, which benefits Geo teammates more than Favonius's Clear particles."
     },
     {
      "label": "Snare Hook, Rainbow Serpent's Rain Bow, End of the Line",
@@ -3611,7 +3611,7 @@ export const characters = [
       "Rainbow Serpent's Rain Bow",
       "End of the Line"
      ],
-     "note": ""
+     "note": "Weapons with energy recharge secondary stats that Gorou can use as stat stick when the above options are not available."
     }
    ],
    "source": {
@@ -3684,42 +3684,42 @@ export const characters = [
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Four-piece SMS is one of Illuga's most notable sets with Zibai."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor is an alternative to four-piece SMS."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll can be used if the team already has good four-piece SMS or four-piece Instructor holders."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece NO buffs ATK-scaling Geo damage units."
     },
     {
      "label": "4pc The Exile",
      "sets": [
       "The Exile"
      ],
-     "note": ""
+     "note": "Four-piece Exile helps the team meet their energy recharge requirements."
     },
     {
      "label": "4pc Tenacity of the Millelith (TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Four-piece TotM is an extremely niche option since Illuga's Skill only deals 1 instance of damage."
     }
    ],
    "weapons": [
@@ -3728,35 +3728,35 @@ export const characters = [
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "Provides the most elemental mastery of any Polearm, so it helps maximize Illuga's elemental mastery-scaling buffs."
     },
     {
      "label": "4★ Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "4★ Favonius Lance is a great option thanks to its particle generation and energy recharge secondary stat."
     },
     {
      "label": "4★ Frostbreath",
      "weapons": [
       "Frostbreath"
      ],
-     "note": ""
+     "note": "It provides a nice energy recharge secondary stat and regenerates Energy for Illuga's teammates when he triggers Lunar-Crystallize or Hydro."
     },
     {
      "label": "Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Performs better for Illuga's personal energy recharge requirements and other options are."
     },
     {
      "label": "4★ Song of the Vigil",
      "weapons": [
       "Song of the Vigil"
      ],
-     "note": ""
+     "note": "It requires constellation 2 and good Hydro aura uptime."
     }
    ],
    "source": {
@@ -3831,28 +3831,28 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "This set offers an unmatched 40% teamwide damage Bonus when triggering a reaction for all Elements involved if the holder."
     },
     {
      "label": "4pc Archaic Petra",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "This set provides a worse buff than four-piece Scroll with a harder trigger condition."
     },
     {
      "label": "4pc Noblesse Oblige/4pc Tenacity of the Millelith",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Both sets provide 20% ATK, a much lower buff than four-piece Archaic Petra or four-piece Scroll."
     },
     {
      "label": "4pc Obsidian Codex",
      "sets": [
       "Obsidian Codex"
      ],
-     "note": ""
+     "note": "This set is best for Kachina's personal damage."
     }
    ],
    "weapons": [
@@ -3861,28 +3861,28 @@ export const characters = [
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Due to Kachina's low personal damage, the particles provided by Favonius Lance yield the most utility for her team."
     },
     {
      "label": "Footprint of the Rainbow",
      "weapons": [
       "Footprint of the Rainbow"
      ],
-     "note": ""
+     "note": "This craftable weapon provides a large amount of DEF% from its secondary stat and passive."
     },
     {
      "label": "Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Both the crit rate secondary stat and DEF% from the passive are useful for Kachina."
     },
     {
      "label": "Staff of the Scarlet Sands",
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "This weapon provides a lot of crit rate, but its passive is useless."
     }
    ],
    "source": {
@@ -3957,35 +3957,35 @@ export const characters = [
      "sets": [
       "Husk of Opulent Dreams"
      ],
-     "note": ""
+     "note": "Husk is Linnea's general best-in-slot option, providing her with copious amounts of DEF%, boosting her A4 elemental mastery buff."
     },
     {
      "label": "4pc Aubade of Morningstar and Moon (Aubade)",
      "sets": [
       "Aubade of Morningstar and Moon"
      ],
-     "note": ""
+     "note": "Aubade is a good option to buff Linnea's Lunar-Crystallize damage."
     },
     {
      "label": "4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Linnea's premier team-buffing set."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "A 4-star option that provides a valuable 120 elemental mastery team buff upon reaction, enhancing Lunar-Crystallize damage."
     },
     {
      "label": "4pc Tenacity of the Millelith (TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "A very situational support option."
     }
    ],
    "weapons": [
@@ -3994,49 +3994,49 @@ export const characters = [
      "weapons": [
       "Golden Frostbound Oath"
      ],
-     "note": ""
+     "note": "Linnea's signature weapon is her undisputed best-in-slot, providing a massive CRIT damage and valuable DEF increase."
     },
     {
      "label": "Aqua Simulacra",
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "An exceptional stat stick."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "This premium support choice addresses her energy recharge requirements, permitting a greater focus on DEF and CRIT secondary stats."
     },
     {
      "label": "Other 5★ CRIT Bows",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "Weapons like Hunter's Path, polar Star, and Skyward Harp are decent stat sticks due to their CRIT values."
     },
     {
      "label": "Slingshot",
      "weapons": [
       "Slingshot"
      ],
-     "note": ""
+     "note": "Best F2P option for personal damage."
     },
     {
      "label": "Snare Hook",
      "weapons": [
       "Snare Hook"
      ],
-     "note": ""
+     "note": "This Nod-Krai craftable weapon provides Energy Recharge and a passive that increases elemental mastery after triggering an Elemental Reaction."
     },
     {
      "label": "Favonius Warbow",
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Favonius Warbow is a good choice if other teammates need Energy."
     }
    ],
    "source": {
@@ -4110,21 +4110,21 @@ export const characters = [
      "sets": [
       "Nighttime Whispers in the Echoing Woods"
      ],
-     "note": ""
+     "note": "Navia's best-in-slot artifact set provides attack and good Geo damage Bonus."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "A strong option if Navia can reliably take advantage of the 4-piece effect, which is currently only possible with Furina."
     },
     {
      "label": "4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Provides a strong buff to Navia's Elemental Skill."
     }
    ],
    "weapons": [
@@ -4133,42 +4133,42 @@ export const characters = [
      "weapons": [
       "A Thousand Blazing Suns"
      ],
-     "note": ""
+     "note": "A very strong option that performs on par with Navia's signature if she can keep full uptime on its passive."
     },
     {
      "label": "5★ Redhorn Stonethresher",
      "weapons": [
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "Redhorn provides 88% CRIT damage, which makes it a solid choice for Navia."
     },
     {
      "label": "5★",
      "weapons": [
       "Fang of the Mountain King"
      ],
-     "note": ""
+     "note": "This weapon provides a very high base attack at the expense of lower crit rate."
     },
     {
      "label": "Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "Provides a consistent attack buff for Navia, with an additional teamwide b."
     },
     {
      "label": "4★ Talking Stick",
      "weapons": [
       "Talking Stick"
      ],
-     "note": ""
+     "note": "A decent weapon for Navia when paired with Bennett."
     },
     {
      "label": "4★ Earth Shaker",
      "weapons": [
       "Earth Shaker"
      ],
-     "note": ""
+     "note": "A solid craftable option if a Pyro character is in the team."
     }
    ],
    "source": {
@@ -4242,14 +4242,14 @@ export const characters = [
      "sets": [
       "Nighttime Whispers in the Echoing Woods"
      ],
-     "note": ""
+     "note": "Four-piece Nighttime Whispers in the Echoing Woods is Ningguang's strongest option while shielded."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is a strong option when paired with Furina."
     },
     {
      "label": "4pc Unfinished Reverie",
@@ -4263,21 +4263,21 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece Emblem of Severed Fate is good in swap teams if Ningguang needs the Energy to meet her energy recharge."
     },
     {
      "label": "Other 2pc Mixed Sets",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: Geo damage Bonus, attack, burst damage Bonus, Energy Recharge, Scroll of the Hero of Cinder City."
     },
     {
      "label": "4pc Archaic Petra",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Four-piece Archaic Petra can be Ningguang's best artifact set in some teams."
     }
    ],
    "weapons": [
@@ -4288,14 +4288,14 @@ export const characters = [
       "Lost Prayer to the Sacred Winds",
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "Ningguang's most consistent 5-star options."
     },
     {
      "label": "5★ Tome of the Eternal Flow",
      "weapons": [
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "A good 5-star option when Ningguang is paired with Furina but outclassed by Cashflow Supervision."
     },
     {
      "label": "5★ Memory of Dust, Skyward Atlas",
@@ -4303,7 +4303,7 @@ export const characters = [
       "Memory of Dust",
       "Skyward Atlas"
      ],
-     "note": ""
+     "note": "Solid 5-star options that can outperform other weapons in teams that lack ATK buffs."
     },
     {
      "label": "5★ Surf's Up, Tulaytullah's Remembrance",
@@ -4311,49 +4311,49 @@ export const characters = [
       "Surf's Up",
       "Tulaytullah's Remembrance"
      ],
-     "note": ""
+     "note": "Decent 5-star options purely because of their stats."
     },
     {
      "label": "4★ Solar Pearl",
      "weapons": [
       "Solar Pearl"
      ],
-     "note": ""
+     "note": "The most consistent 4-star option."
     },
     {
      "label": "4★ The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "A strong 4-star option, but its randomized buffs can lead to inconsistent damage."
     },
     {
      "label": "4★ Flowing Purity",
      "weapons": [
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "A good 4-star option if the Bond of Life can be cleared."
     },
     {
      "label": "4★ Eye of Perception",
      "weapons": [
       "Eye of Perception"
      ],
-     "note": ""
+     "note": "A good 4-star option in multi-target scenarios."
     },
     {
      "label": "4★ Oathsworn Eye",
      "weapons": [
       "Oathsworn Eye"
      ],
-     "note": ""
+     "note": "A good free-to-play option."
     },
     {
      "label": "4★ Dodoco Tales",
      "weapons": [
       "Dodoco Tales"
      ],
-     "note": ""
+     "note": "A fine 4-star option in teams where Ningguang receives more field time."
     }
    ],
    "source": {
@@ -4429,35 +4429,35 @@ export const characters = [
      "sets": [
       "Husk of Opulent Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Husk of Opulent Dreams is the recommended set to farm for dedicated Noelle players."
     },
     {
      "label": "4pc Night of the Sky's Unveiling",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Four-piece Night of the Sky's Unveiling is the best set in teams consisting of 2 Nod-Krai characters."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is only viable in Furina teams."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "Four-piece Gladiator's Finale is a significantly worse option than the sets above."
     },
     {
      "label": "4pc Retracing Bolide",
      "sets": [
       "Retracing Bolide"
      ],
-     "note": ""
+     "note": "Four-piece Retracing Bolide performs just slightly worse than four-piece Gladiator's Finale."
     },
     {
      "label": "2pc Mixed Sets",
@@ -4465,14 +4465,14 @@ export const characters = [
       "Archaic Petra",
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: Husk of Opulent Dreams , archaic Petra, Marechaussee Hunter, attack."
     },
     {
      "label": "4pc Archaic Petra",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Four-piece Archaic Petra is only used when Noelle is an on the field driver and healing, not a damage dealer."
     }
    ],
    "weapons": [
@@ -4481,63 +4481,63 @@ export const characters = [
      "weapons": [
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "Due to the high CRIT value and additional DEF scaling provided by this weapon."
     },
     {
      "label": "Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "It performs well at refinement 1 and benefits from refinements."
     },
     {
      "label": "Gest of the Mighty Wolf",
      "weapons": [
       "Gest of the Mighty Wolf"
      ],
-     "note": ""
+     "note": "In Hexerei teams, this weapons performance is greatly enhanced."
     },
     {
      "label": "Verdict",
      "weapons": [
       "Verdict"
      ],
-     "note": ""
+     "note": "Verdict is not worth pulling just for Noelle."
     },
     {
      "label": "Beacon of the Reed Sea",
      "weapons": [
       "Beacon of the Reed Sea"
      ],
-     "note": ""
+     "note": "Performs on par with Verdict."
     },
     {
      "label": "Whiteblind",
      "weapons": [
       "Whiteblind"
      ],
-     "note": ""
+     "note": "It's not optimal to perform a Normal Attack before casting Burst for the passive stack."
     },
     {
      "label": "Skyward Pride",
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "If Noelle's team has high energy recharge requirements instead, favonius Greatsword is recommended."
     },
     {
      "label": "Flame-Forged Insight",
      "weapons": [
       "Flame-Forged Insight"
      ],
-     "note": ""
+     "note": "A potent option in Lunar-Crystallize teams if Noelle has high energy recharge requirements."
     },
     {
      "label": "Favonius Greatsword",
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "May be necessary in teams without good particle generation, solo Geo teams or in Stygian Onslaught."
     },
     {
      "label": "Wolf's Gravestone, The Unforged, A Thousand Blazing Suns, A Teaspoon of Transcendance",
@@ -4546,7 +4546,7 @@ export const characters = [
       "The Unforged",
       "A Thousand Blazing Suns"
      ],
-     "note": ""
+     "note": "These 5-star Claymores all perform worse than refinement 5 Whiteblind."
     }
    ],
    "source": {
@@ -4621,28 +4621,28 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Xilonen's best artifact set by far."
     },
     {
      "label": "4pc Archaic Petra",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Offers a similar amount of damage Bonus to four-piece Scroll."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "'s 120 elemental mastery buff is valuable for damage units that use Amplifying or Additive Reactions."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Noblesse is an alternative for teams with ATK-scaling damage units."
     }
    ],
    "weapons": [
@@ -4651,21 +4651,21 @@ export const characters = [
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "Xilonen's signature weapon and general Best-in-Slot."
     },
     {
      "label": "Favonius Sword (4★)",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Xilonen's second-best option overall."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Freedom-Sworn is an option for teams that benefit from the Normal, charged, and Plunging Attack buff."
     },
     {
      "label": "Xiphos' Moonlight (4★)",
@@ -4683,28 +4683,28 @@ export const characters = [
       "Festering Desire",
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "Skyward Blade , sacrificial Sword , Sapwood Blade , Cinnabar Spindle , Festering Desire , Fleuve Cendre Ferryman."
     },
     {
      "label": "Skyrider Sword",
      "weapons": [
       "Skyrider Sword"
      ],
-     "note": ""
+     "note": "A cheap alternative, accessible to both older and newer players."
     },
     {
      "label": "Skyrider Sword",
      "weapons": [
       "Skyrider Sword"
      ],
-     "note": ""
+     "note": "Takes less resources to level than a 4-star or 5-star Sword, but it still h."
     },
     {
      "label": "Flute of Ezpitzal",
      "weapons": [
       "Flute of Ezpitzal"
      ],
-     "note": ""
+     "note": "Another cheap alternative, and a good option if Xilonen's energy recharge requir."
     }
    ],
    "source": {
@@ -4777,35 +4777,35 @@ export const characters = [
      "sets": [
       "Husk of Opulent Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Husk of Opulent Dreams provides a solid DEF% buff."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: DEF%, energy Recharge, Scroll of the Hero of Cinder City."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece Noblesse Oblige is an alternative option to four-piece Husk that generally has similar or better performance in ATK-scaling teams."
     },
     {
      "label": "4pc Archaic Petra",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Four-piece Archaic Petra provides a big damage buff to the Pyro / Hydro / Electro / Cryo Element that Yun."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll of the Hero of Cinder City is an alternative to four-piece Husk and four-piece NO."
     }
    ],
    "weapons": [
@@ -4814,35 +4814,35 @@ export const characters = [
      "weapons": [
       "Footprint of the Rainbow"
      ],
-     "note": ""
+     "note": "It provides a very large amount of stats."
     },
     {
      "label": "5★ Engulfing Lightning",
      "weapons": [
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "It is a comfortable option to meet her high energy recharge requirements."
     },
     {
      "label": "4★ Favonius Lance (R5)",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "4★ Favonius Lance (R5) is generally only recommended at refinement 5 for teams that benefit from its extra Energy generation."
     },
     {
      "label": "4★ Rightful Reward",
      "weapons": [
       "Rightful Reward"
      ],
-     "note": ""
+     "note": "This effect can trigger even if she is healed off the field."
     },
     {
      "label": "4★ The Catch, Prototype Starglitter",
      "weapons": [
       "Prototype Starglitter"
      ],
-     "note": ""
+     "note": "These energy recharge stat sticks are some of Yun Jin's better 4-star options for general use as they aren't limited."
     }
    ],
    "source": {
@@ -4919,35 +4919,35 @@ export const characters = [
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Zhongli has to personally pick up the desired Elemental Shard to trigger four-piece Archaic Petra's set bonus for that Element."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Zhongli can use this set in Dendro teams since his Hold Skill and Stele can trigger the four-piece set effect."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "This is a niche set that only benefits specific teams."
     },
     {
      "label": "4pc Silken Moon's Serenade",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "This is a niche four-piece set that is a minor upgrade over four-piece Instructor in teams with at least 2."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll can be a solid support set if no one else on the team can hold it."
     }
    ],
    "weapons": [
@@ -4956,21 +4956,21 @@ export const characters = [
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Increases Zhongli's utility by providing the team with particles which lower energy recharge requirements."
     },
     {
      "label": "3★ Black Tassel",
      "weapons": [
       "Black Tassel"
      ],
-     "note": ""
+     "note": "This 3-star Polearm provides the highest HP% secondary stat among Polearms and is easy to obtain."
     },
     {
      "label": "4★ Frostbreath",
      "weapons": [
       "Frostbreath"
      ],
-     "note": ""
+     "note": "You should not pull this weapon exclusively for Zhongli as Favonius Lance is still a strong baseline option for reducing."
     }
    ],
    "source": {
@@ -5045,14 +5045,14 @@ export const characters = [
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "By far Zibai's best artifact set, providing her with 80 elemental mastery and 30% crit rate."
     },
     {
      "label": "4pc Husk of Opulent Dreams (\"Husk\") / 2pc Husk + 2 EM",
      "sets": [
       "Husk of Opulent Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Husk, or any combination of two-piece Husk and two-piece elemental mastery, is significantly worse than four-piece NSU."
     }
    ],
    "weapons": [
@@ -5061,56 +5061,56 @@ export const characters = [
      "weapons": [
       "Lightbearing Moonshard"
      ],
-     "note": ""
+     "note": "Zibai's signature weapon, and a significant damage increase compared to her 4-star weapon options."
     },
     {
      "label": "Uraku Misugiri",
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "Her second-best weapon, providing CRIT damage and DEF%."
     },
     {
      "label": "Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "Her best non-5-star weapon, provided its passive crit rate buff remains active."
     },
     {
      "label": "Peak Patrol Song",
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "A strong stat stick due to the large amount of DEF% it offers."
     },
     {
      "label": "Light of Foliar Incision",
      "weapons": [
       "Light of Foliar Incision"
      ],
-     "note": ""
+     "note": "A strong stat stick due to the CRIT damage and crit rate it offers."
     },
     {
      "label": "Splendor of Tranquil Waters",
      "weapons": [
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "A decent stat stick due to the CRIT damage it offers, but it provides nothing else beneficial for Zibai."
     },
     {
      "label": "Flute of Ezpitzal",
      "weapons": [
       "Flute of Ezpitzal"
      ],
-     "note": ""
+     "note": "Zibai's best 4-star weapon, and easily accessible as a craftable weapon."
     },
     {
      "label": "Cinnabar Spindle",
      "weapons": [
       "Cinnabar Spindle"
      ],
-     "note": ""
+     "note": "As only a small portion of Zibai's Skill damage is affected by the Elemental Skill Additive Base damage Bonus."
     }
    ],
    "source": {
@@ -5185,14 +5185,14 @@ export const characters = [
      "sets": [
       "Heart of the Furnace"
      ],
-     "note": ""
+     "note": "Four-piece Heart of the Furnace is the default set for Alyosha in Stellar-Conduct teams if no one else can hold."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Alyosha uses four-piece NO when another teammate holds four-piece Heart of the Furnace."
     }
    ],
    "weapons": [
@@ -5201,21 +5201,21 @@ export const characters = [
      "weapons": [
       "Symphonist of Scents"
      ],
-     "note": ""
+     "note": "Alyosha can activate Symphonist of Scents' passive with his healing."
     },
     {
      "label": "Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "It provides high base attack relative to other 4-star options and helps lower the entire team's energy recharge requirements."
     },
     {
      "label": "Frostbreath",
      "weapons": [
       "Frostbreath"
      ],
-     "note": ""
+     "note": "Provides similar benefits to Favonius Lance, but grants Alyosha's teammates with Flat Energy instead of particles."
     },
     {
      "label": "ER Polearms",
@@ -5226,7 +5226,7 @@ export const characters = [
       "Prototype Starglitter",
       "Tamayuratei no Ohanashi"
      ],
-     "note": ""
+     "note": "Engulfing Lightning, skyward Spine, \"The Catch\", Mountain-Bracing Bolt, Prototype Starglitter, Tamayuratei no Ohanashi."
     }
    ],
    "source": {
@@ -5301,14 +5301,14 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "As Beidou has relatively high energy recharge requirements and deals most of her damage through her Burst."
     },
     {
      "label": "4pc Thundersoother",
      "sets": [
       "Thundersoother"
      ],
-     "note": ""
+     "note": "Nonetheless, it can be a good alternative to four-piece Emblem or two-piece combinations in those scenarios."
     }
    ],
    "weapons": [
@@ -5317,7 +5317,7 @@ export const characters = [
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "A fully stacked Serpent Spine can be Beidou's best weapon, especially at high refinements, with Bennett, or in Aggravate."
     },
     {
      "label": "A Thousand Blazing Suns, Beacon of the Reed Sea, Verdict, Redhorn Stonethresher",
@@ -5327,35 +5327,35 @@ export const characters = [
       "Verdict",
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "Solid options for Beidou due to the CRIT and base attack they provide."
     },
     {
      "label": "Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "A consistently good option that is best when paired with damage buffs."
     },
     {
      "label": "Akuoumaru",
      "weapons": [
       "Akuoumaru"
      ],
-     "note": ""
+     "note": "The Burst damage this weapon provides makes it a solid choice."
     },
     {
      "label": "\"Ultimate Overlord's Mega Magic Sword\"",
      "weapons": [
       "\"Ultimate Overlord's Mega Magic Sword\""
      ],
-     "note": ""
+     "note": "Options with high base attack and energy recharge% secondary stats."
     },
     {
      "label": "Luxurious Sea-Lord",
      "weapons": [
       "Luxurious Sea-Lord"
      ],
-     "note": ""
+     "note": "This weapon was obtainable from the Version 2.1 Event."
     },
     {
      "label": "Tidal Shadow, The Unforged, Lithic Blade",
@@ -5364,14 +5364,14 @@ export const characters = [
       "The Unforged",
       "Lithic Blade"
      ],
-     "note": ""
+     "note": "Options that provide a lot of attack."
     },
     {
      "label": "Tidal Shadow",
      "weapons": [
       "Tidal Shadow"
      ],
-     "note": ""
+     "note": "Requires a healing to trigger its passive."
     },
     {
      "label": "Rainslasher, Mailed Flower",
@@ -5379,14 +5379,14 @@ export const characters = [
       "Rainslasher",
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "These weapons' elemental mastery stats limit their use to Quicken teams."
     },
     {
      "label": "Rainslasher",
      "weapons": [
       "Rainslasher"
      ],
-     "note": ""
+     "note": "'s extra damage against enemies affected by Electro pairs well with Beidou being."
     },
     {
      "label": "Other ER% Claymores",
@@ -5470,28 +5470,28 @@ export const characters = [
      "sets": [
       "Fragment of Harmonic Whimsy"
      ],
-     "note": ""
+     "note": "The most versatile and consistent set for Clorinde."
     },
     {
      "label": "4pc Thundering Fury",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "This set allows Clorinde to be used in ~25s rotations in Quicken-based teams."
     },
     {
      "label": "4pc Echoes of an Offering",
      "sets": [
       "Echoes of an Offering"
      ],
-     "note": ""
+     "note": "This set is a surprisingly strong option."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "As the majority of Clorinde's damage is coded as Normal Attack damage."
     }
    ],
    "weapons": [
@@ -5500,49 +5500,49 @@ export const characters = [
      "weapons": [
       "Absolution"
      ],
-     "note": ""
+     "note": "Clorinde's signature weapon and Best-in-Slot, buffing all of her damage."
     },
     {
      "label": "5★ Haran Geppaku Futsu",
      "weapons": [
       "Haran Geppaku Futsu"
      ],
-     "note": ""
+     "note": "Most of Clorinde's damage share is Normal Attack damage, making this a great option."
     },
     {
      "label": "5-Star CRIT DMG Swords",
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "Uraku Misugiri, mistsplitter Reforged."
     },
     {
      "label": "4★ The Black Sword",
      "weapons": [
       "The Black Sword"
      ],
-     "note": ""
+     "note": "A strong 4-star option, especially in teams where ATK buffs are plentiful, such as when Clorinde is paired with Sara."
     },
     {
      "label": "4★ Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "As a craftable weapon, finale of the Deep is generally Clorinde's strongest free-to-play weapon."
     },
     {
      "label": "4★ Calamity of Eshu (Shielded)",
      "weapons": [
       "Calamity of Eshu"
      ],
-     "note": ""
+     "note": "This weapon has a very strong passive effect, but only when Clorinde is protected by a shield."
     },
     {
      "label": "3★ Harbinger of Dawn (Passive Active)",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "A strong 3-star option if you are able to maintain its passive in teams where ATK buffs are plentiful."
     }
    ],
    "source": {
@@ -5617,28 +5617,28 @@ export const characters = [
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "Four-piece Thundering Fury is Cyno's Best-in-Slot artifact set."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Gilded Dreams is an alternative to four-piece Thundering Fury."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "Four-piece Gladiator's Finale is an alternative to four-piece Thundering Fury in Aggravate teams."
     },
     {
      "label": "4pc Flower of Paradise Lost",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Four-piece Flower of Paradise Lost is competitive with four-piece Gilded Dreams only in a Quickbloom team with Xingqiu and 2."
     }
    ],
    "weapons": [
@@ -5647,112 +5647,112 @@ export const characters = [
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "Staff of the Scarlet Sands is Cyno's Best-in-Slot in Quickbloom."
     },
     {
      "label": "Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "At refinement 5, it performs just slightly worse than Staff of the Scarlet Sands."
     },
     {
      "label": "Primordial Jade Winged-Spear",
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "Primordial Jade Winged-Spear is a viable option in Quickbloom."
     },
     {
      "label": "Kitain Cross Spear R5",
      "weapons": [
       "Kitain Cross Spear"
      ],
-     "note": ""
+     "note": "Kitain Cross Spear R5 is extremely valuable in Quickbloom teams where Cyno is the sole Electro character."
     },
     {
      "label": "White Tassel R5",
      "weapons": [
       "White Tassel"
      ],
-     "note": ""
+     "note": "It performs on par with Deathmatch."
     },
     {
      "label": "White Tassel",
      "weapons": [
       "White Tassel"
      ],
-     "note": ""
+     "note": "White Tassel is freely obtained from chests in Liyue."
     },
     {
      "label": "Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Nonetheless, ballad of the Fjords is a stronger option at all refinements."
     },
     {
      "label": "Missive Windspear R5",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "It performs on par with White Tassel."
     },
     {
      "label": "Staff of the Scarlet Sands",
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "Staff of the Scarlet Sands is Cyno's Best-in-Slot in Aggravate."
     },
     {
      "label": "Primordial Jade Winged-Spear",
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "Cyno's high field time lets him make full use of its passive."
     },
     {
      "label": "Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "Ballad of the Fjords is Cyno's best 4-star option in Aggravate, performing just slightly better than Deathmatch."
     },
     {
      "label": "Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Performs on par with Ballad of the Fjords in Aggravate teams."
     },
     {
      "label": "Staff of Homa",
      "weapons": [
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "Staff of Homa is a viable option in Aggravate teams, performing just slightl."
     },
     {
      "label": "White Tassel R5",
      "weapons": [
       "White Tassel"
      ],
-     "note": ""
+     "note": "It performs better than refinement 1 Ballad of the Fjords and Deathmatch."
     },
     {
      "label": "White Tassel",
      "weapons": [
       "White Tassel"
      ],
-     "note": ""
+     "note": "White Tassel is freely obtained from chests in Liyue."
     },
     {
      "label": "Missive Windspear R5",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "It performs on par with White Tassel."
     }
    ],
    "source": {
@@ -5957,7 +5957,7 @@ export const characters = [
      "weapons": [
       "The Bell"
      ],
-     "note": ""
+     "note": "The Bell is an option to enhance Dori's defensive utilities through its high HP% and the s."
     }
    ],
    "source": {
@@ -6032,35 +6032,35 @@ export const characters = [
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Uncontested best artifact set for off the field damage Fischl due to the massive amount of Skill damage it provides."
     },
     {
      "label": "4pc Thundersoother (4TS)",
      "sets": [
       "Thundersoother"
      ],
-     "note": ""
+     "note": "Theoretically high damage ceiling for Electro-Charged and Aggravate teams, but not recommended because of its heavily conditional and niche passive."
     },
     {
      "label": "4pc Gilded Dreams (4GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Comparable to Thundersoother in Electro-Charged and Aggravate teams, but drastically drops in value otherwise."
     },
     {
      "label": "4pc Tenacity of the Millelith (4ToM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Generally not recommended to farm for, but Fischl can provide high uptime on the four-piece passive."
     },
     {
      "label": "4pc Pale Flame (4PF)",
      "sets": [
       "Pale Flame"
      ],
-     "note": ""
+     "note": "Solid set for on the field damage builds only."
     }
    ],
    "weapons": [
@@ -6069,21 +6069,21 @@ export const characters = [
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "Fischl's best pick for all builds."
     },
     {
      "label": "Alley Hunter",
      "weapons": [
       "Alley Hunter"
      ],
-     "note": ""
+     "note": "A strong 4-star option for off the field damage builds due to its easily obtainable stacks."
     },
     {
      "label": "The Stringless",
      "weapons": [
       "The Stringless"
      ],
-     "note": ""
+     "note": "Very good off the field damage option for Quicken teams."
     },
     {
      "label": "Prototype Crescent, Song of Stillness",
@@ -6091,28 +6091,28 @@ export const characters = [
       "Prototype Crescent",
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "F2P options for all builds."
     },
     {
      "label": "Fading Twilight",
      "weapons": [
       "Fading Twilight"
      ],
-     "note": ""
+     "note": "Another strong F2P but event-exclusive option."
     },
     {
      "label": "Rust",
      "weapons": [
       "Rust"
      ],
-     "note": ""
+     "note": "Since Aimed Shots are not an integral part of Fischl's kit."
     },
     {
      "label": "Mitternachts Waltz",
      "weapons": [
       "Mitternachts Waltz"
      ],
-     "note": ""
+     "note": "Aesthetically pleasing, but relevant only for on the field damage playstyles that also maximize Oz uptime."
     }
    ],
    "source": {
@@ -6187,28 +6187,28 @@ export const characters = [
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Flins's best artifact set."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "A considerable temporary option in teams with Furina."
     },
     {
      "label": "4pc Thundering Fury (TF)",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "A very niche set to consider for Flins in teams with Fischl."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "A transitory set to use while farming for four-piece NotSU if you already have pieces at hand."
     }
    ],
    "weapons": [
@@ -6217,14 +6217,14 @@ export const characters = [
      "weapons": [
       "Bloodsoaked Ruins"
      ],
-     "note": ""
+     "note": "Flins's signature and best weapon option."
     },
     {
      "label": "5★ Staff of the Scarlet Sands",
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "5★ Staff of the Scarlet Sands is Flins's second best weapon option."
     },
     {
      "label": "5★ CRIT Polearms",
@@ -6234,7 +6234,7 @@ export const characters = [
       "Lumidouce Elegy",
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "Fractured Halo, staff of Homa, Symphonist of Scents, Lumidouce Elegy, Primordial Jade Winged-Spear."
     },
     {
      "label": "5★ Vortex Vanquisher",
@@ -6249,56 +6249,56 @@ export const characters = [
       "Skyward Spine",
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "Allows Flins to use his normal Burst more frequently, but it is nothing to write home about."
     },
     {
      "label": "4★ Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Flins's general best 4-star option, especially at high refinement where it can even compete with his other 5-star choices."
     },
     {
      "label": "4★ Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "Performs slightly worse than Deathmatch at equal refinements."
     },
     {
      "label": "4★ Sacrificer's Staff",
      "weapons": [
       "Sacrificer's Staff"
      ],
-     "note": ""
+     "note": "At constellation 0, an refinement 1 Sacrificer's Staff only slightly outperforms an refinement 5 Tamayuratei in single-target fights."
     },
     {
      "label": "4★ Tamayuratei no Ohanashi",
      "weapons": [
       "Tamayuratei no Ohanashi"
      ],
-     "note": ""
+     "note": "This event-limited weapon performs similarly to refinement 1 Ballad of the Fjords."
     },
     {
      "label": "4★ Prospector's Shovel",
      "weapons": [
       "Prospector's Shovel"
      ],
-     "note": ""
+     "note": "This Nod-Krai craftable Polearm is the best free and fully obtainable option for Flins."
     },
     {
      "label": "4★ Missive Windspear",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "'s performance is not too far off from Prospector's Shovel."
     },
     {
      "label": "4★ Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Gets an honorable mention for its particle generation and ability to enable Flins's normal Burst once every 2 or 3."
     }
    ],
    "source": {
@@ -6378,7 +6378,7 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: attack, energy Recharge, Scroll of the Hero of Cinder City."
     }
    ],
    "weapons": [
@@ -6394,28 +6394,28 @@ export const characters = [
      "weapons": [
       "Symphonist of Scents"
      ],
-     "note": ""
+     "note": "' unique healing requirement and 3s buff duration make it an excellent."
     },
     {
      "label": "5★ Calamity Queller",
      "weapons": [
       "Calamity Queller"
      ],
-     "note": ""
+     "note": "'s high base attack and the copious amount of attack from its passive make it Iansan's second-best weapon when her."
     },
     {
      "label": "4★",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Iansan's best 4-star option, favonius Lance combines a high base attack with an energy recharge secondary stat."
     },
     {
      "label": "5★ Skyward Spine",
      "weapons": [
       "Skyward Spine"
      ],
-     "note": ""
+     "note": "As a standard banner 5-star weapon."
     },
     {
      "label": "5★ Lumidouce Elegy, Staff of Homa",
@@ -6423,14 +6423,14 @@ export const characters = [
       "Lumidouce Elegy",
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "Other 5-star weapons that help Iansan meet her ATK buff cap with their high base ATK and ATK-boosting passives."
     },
     {
      "label": "4★ Missive Windspear",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "An event weapon from Version 3.1, missive Windspear offers plenty of attack through its secondary stat and passive."
     },
     {
      "label": "4★ Prospector's Drill, Wavebreaker's Fin, Lithic Spear",
@@ -6439,14 +6439,14 @@ export const characters = [
       "Wavebreaker's Fin",
       "Lithic Spear"
      ],
-     "note": ""
+     "note": "Sacrificer's StaffOther 4-star options that help Iansan meet her ATK buff cap."
     },
     {
      "label": "4★ The Catch, Prototype Starglitter",
      "weapons": [
       "Prototype Starglitter"
      ],
-     "note": ""
+     "note": "Options if none of the above weapons are available."
     }
    ],
    "source": {
@@ -6522,28 +6522,28 @@ export const characters = [
      "sets": [
       "Aubade of Morningstar and Moon"
      ],
-     "note": ""
+     "note": "Ineffa's best set for personal damage output in teams with other Moonsign characters thanks to its large Lunar Reaction damage."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece GD can be used as the placeholder while farming for four-piece Aubade."
     },
     {
      "label": "4pc Night of the Sky's Unveiling (NotSU)",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Four-piece NotSU is more suited to an on the field damage playstyle since its four-piece effect lasts for only 4s."
     },
     {
      "label": "4pc Thundering Fury (TF)",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "Four-piece Thundering Fury is similar to mixed sets in damage performance since it gives Lunar-Charged damage Bonus in its four-piece."
     },
     {
      "label": "Support Sets",
@@ -6552,21 +6552,21 @@ export const characters = [
       "Deepwood Memories",
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Tenacity of the Millelith , noblesse Oblige , Deepwood Memories , Scroll of the Hero of Cinder City."
     },
     {
      "label": "4pc Golden Troupe (GT)",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "As Ineffa's Lunar-Charged damage does not benefit from damage Bonus buffs, golden Troupe is a bad artifact choice."
     },
     {
      "label": "4pc Flower of Paradise Lost (FoPL)",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Good option for a Hyperbloom team."
     }
    ],
    "weapons": [
@@ -6575,21 +6575,21 @@ export const characters = [
      "weapons": [
       "Fractured Halo"
      ],
-     "note": ""
+     "note": "Ineffa's signature and best pick weapon for both team and personal damage thanks to the 40% Lunar-Charged damage Bonus and."
     },
     {
      "label": "Fractured Halo",
      "weapons": [
       "Fractured Halo"
      ],
-     "note": ""
+     "note": "Deals ~30-35% more damage than Missive Windspear."
     },
     {
      "label": "5★ Bloodsoaked Ruins",
      "weapons": [
       "Bloodsoaked Ruins"
      ],
-     "note": ""
+     "note": "It restores 12 Energy to Ineffa every rotation, thus greatly decreasing her energy recharge requirements."
     },
     {
      "label": "Lumidouce Elegy",
@@ -6610,7 +6610,7 @@ export const characters = [
      "weapons": [
       "Calamity Queller"
      ],
-     "note": ""
+     "note": "Competitive 5-star options for Ineffa with a good balance between Base AT."
     },
     {
      "label": "5★ Crimson Moon's Semblance",
@@ -6624,70 +6624,70 @@ export const characters = [
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "Decent 5-star Polearms, albeit weaker than the above options."
     },
     {
      "label": "5★ Skyward Spine",
      "weapons": [
       "Skyward Spine"
      ],
-     "note": ""
+     "note": "Surprisingly decent 5-star Standard weapon with an energy recharge secondary stat that can be useful for Ineffa in higher-energy recharge."
     },
     {
      "label": "5★ Vortex Vanquisher",
      "weapons": [
       "Vortex Vanquisher"
      ],
-     "note": ""
+     "note": "Good option for on the field playstyles, where Ineffa can quickly stack and maintain the weapon passive."
     },
     {
      "label": "4★ Prospector's Shovel",
      "weapons": [
       "Prospector's Shovel"
      ],
-     "note": ""
+     "note": "In a team of Moonsign: Ascendant Gleam."
     },
     {
      "label": "4★ Sacrificer's Staff",
      "weapons": [
       "Sacrificer's Staff"
      ],
-     "note": ""
+     "note": "As Ineffa can easily maintain this Polearm's passive, it is a strong 4-star weapon for her."
     },
     {
      "label": "4★ Lithic Spear",
      "weapons": [
       "Lithic Spear"
      ],
-     "note": ""
+     "note": "Good pick at high refinement and in teams with 2-3 Liyue characters."
     },
     {
      "label": "4★ Missive Windspear",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "A limited-event 4-star Polearm that provides attack and elemental mastery, which Ineffa appreciates."
     },
     {
      "label": "4★ Tamayuratei no Ohanashi",
      "weapons": [
       "Tamayuratei no Ohanashi"
      ],
-     "note": ""
+     "note": "Tamayuratei's attack passive, also similar to Missive Windspear, cannot be maintained at full uptime on Ineffa."
     },
     {
      "label": "4★ Kitain Cross Spear",
      "weapons": [
       "Kitain Cross Spear"
      ],
-     "note": ""
+     "note": "A F2P option if Ineffa has high energy recharge requirement."
     },
     {
      "label": "4★ Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "4★ Dragon's Bane is a rather weak option for Lunar-Charged Ineffa since the damage Bonus passive does not benefit Lunar-Charged."
     },
     {
      "label": "4★ Favonius Lance",
@@ -6701,7 +6701,7 @@ export const characters = [
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Can also be Ineffa's most notable option for her general support role, as h."
     }
    ],
    "source": {
@@ -6839,28 +6839,28 @@ export const characters = [
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Elegy for the End is Sara's best buffing weapon if she is able to trigg."
     },
     {
      "label": "Skyward Harp",
      "weapons": [
       "Skyward Harp"
      ],
-     "note": ""
+     "note": "Skyward Harp is Sara's best generalist option, with a passive that increases."
     },
     {
      "label": "Favonius Warbow",
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Can be an exception as it provides a lot of energy recharge% and has t."
     },
     {
      "label": "Fading Twilight",
      "weapons": [
       "Fading Twilight"
      ],
-     "note": ""
+     "note": "Fading Twilight is highly recommended as it is F2P and has everything Sar."
     }
    ],
    "source": {
@@ -6935,28 +6935,28 @@ export const characters = [
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Shinobu's best set for Hyperbloom damage."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "The 2-piece effect increases elemental mastery by 80 and the 4-piece increases it by 100-150 depending on the flex slot."
     },
     {
      "label": "4pc Thundering Fury",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "'s 2-piece effect does not help Shinobu, and the cooldown reduction effect cannot be triggered from off the field."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "This set is often used by another team member instead of Shinobu to buff her Hyperbloom damage."
     }
    ],
    "weapons": [
@@ -6965,35 +6965,35 @@ export const characters = [
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Highest elemental mastery secondary stat on a Sword with a passive that will benefit t."
     },
     {
      "label": "Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "Identical elemental mastery to Iron Sting but with an energy recharge passive that benefits the."
     },
     {
      "label": "Iron Sting",
      "weapons": [
       "Iron Sting"
      ],
-     "note": ""
+     "note": "Craftable Sword with an elemental mastery secondary stat."
     },
     {
      "label": "Toukabou Shigure",
      "weapons": [
       "Toukabou Shigure"
      ],
-     "note": ""
+     "note": "Functionally the same as Iron Sting, it grants the same amount of elemental mastery."
     },
     {
      "label": "Key of Khaj-Nisut",
      "weapons": [
       "Key of Khaj-Nisut"
      ],
-     "note": ""
+     "note": "HP% Passive increases Shinobu's healing."
     }
    ],
    "source": {
@@ -7067,28 +7067,28 @@ export const characters = [
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "4TF is unequivocally her ideal set as an on the field damage in her common Dendro-inclusive teams."
     },
     {
      "label": "4pc Gilded Dreams (4GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "4GD is a selective set but can do well for Lisa in her Dendro-inclusive teams."
     },
     {
      "label": "4pc Marechaussee Hunter (4MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "4MH is a highly restrictive set."
     },
     {
      "label": "4pc Thundersoother (4TS)",
      "sets": [
       "Thundersoother"
      ],
-     "note": ""
+     "note": "Since Lisa does have the potential to manage her Electro aura with proper rotations/ability usage."
     }
    ],
    "weapons": [
@@ -7097,42 +7097,42 @@ export const characters = [
      "weapons": [
       "Starsealed Edict"
      ],
-     "note": ""
+     "note": "Best-in-slot option for nearly all variants of on the field Electro Lisa."
     },
     {
      "label": "Reliquary of Truth",
      "weapons": [
       "Reliquary of Truth"
      ],
-     "note": ""
+     "note": "A near best-in-slot option for nearly all variants of on the field Electro Lisa, barely behind Starsealed Edict."
     },
     {
      "label": "Kagura's Verity",
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "A strong competitive option."
     },
     {
      "label": "Vivid Notions",
      "weapons": [
       "Vivid Notions"
      ],
-     "note": ""
+     "note": "In any of Lisa's Plunging teams, vivid Notions instantly becomes her best weapon."
     },
     {
      "label": "Clash of Kings",
      "weapons": [
       "Clash of Kings"
      ],
-     "note": ""
+     "note": "Without 4TF, its passive loses about half of its uptime."
     },
     {
      "label": "A Thousand Floating Dreams",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Within Lisa's Dendro-related teams, A Thousand Floating Dreams does genuinely see notable worth as a weapon."
     },
     {
      "label": "Tome of the Eternal Flow / Surf's Up",
@@ -7146,63 +7146,63 @@ export const characters = [
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "Widsith is a formidable 4-star Catalyst for Lisa, though Clash of Kings generally offers better and more consistent performance."
     },
     {
      "label": "Skyward Atlas",
      "weapons": [
       "Skyward Atlas"
      ],
-     "note": ""
+     "note": "A solid weapon for Lisa's non-Quicken archetypes."
     },
     {
      "label": "Flowing Purity",
      "weapons": [
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "A solid weapon that provides valuable damage buffs."
     },
     {
      "label": "Mappa Mare",
      "weapons": [
       "Mappa Mare"
      ],
-     "note": ""
+     "note": "A decent weapon considering it can compete against Flowing Purity if there is no healing to properly activate Flowing Purity's."
     },
     {
      "label": "Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "A great weapon considering it is Lisa's best craftable 4-star weapon as an off the field damage with energy recharge%."
     },
     {
      "label": "Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "A great choice for this archetype."
     },
     {
      "label": "Thrilling Tales of Dragon Slayers (TTDS)",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "At refinement 5, TTDS provides a hefty attack boost to whomever Lisa is buffing by swapping onto them."
     },
     {
      "label": "Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "In the cases that Lisa is necessary for her Burst uptime for her DEF Shred or for supplying the team."
     },
     {
      "label": "Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "'s Energy regeneration functions exclusively for its wielder."
     }
    ],
    "source": {
@@ -7417,21 +7417,21 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "As a Natlan character, four-piece Scroll is a naturally great option for Ororon."
     },
     {
      "label": "Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "An alternative option for when there is already another four-piece Scroll user in the team."
     },
     {
      "label": "Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Similar to four-piece Noblesse Oblige."
     }
    ],
    "weapons": [
@@ -7440,7 +7440,7 @@ export const characters = [
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Generally Best-in-Slot for overall team damage and can be best pick for Ororon's personal damage if its energy recharge secondary."
     },
     {
      "label": "5★ Stat Sticks",
@@ -7452,63 +7452,63 @@ export const characters = [
       "Hunter's Path",
       "Astral Vulture's Crimson Plumage"
      ],
-     "note": ""
+     "note": "Polar Star, the First Great Magic, Thundering Pulse, Aqua Simulacra, Skyward Harp, Hunter's Path, Astral Vulture's Crimson Plumage."
     },
     {
      "label": "4★ Favonius Warbow",
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Reduces Ororon's and his teammates' energy recharge requirements."
     },
     {
      "label": "4★ Chain Breaker",
      "weapons": [
       "Chain Breaker"
      ],
-     "note": ""
+     "note": "Natlan's craftable Bow is a great option for Ororon even in Double Electro teams."
     },
     {
      "label": "5★ Amos' Bow",
      "weapons": [
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "A 5-star ATK stat stick that performs similarly to Chain Breaker."
     },
     {
      "label": "4★ Song of Stillness",
      "weapons": [
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "4★ Song of Stillness is another good craftable option."
     },
     {
      "label": "4★ Fading Twilight",
      "weapons": [
       "Fading Twilight"
      ],
-     "note": ""
+     "note": "'s stat combination of energy recharge and damage Bonus makes it a balanced choice for Ororon's damage and Energy needs."
     },
     {
      "label": "4★ Alley Hunter",
      "weapons": [
       "Alley Hunter"
      ],
-     "note": ""
+     "note": "Provides a good amount of attack and damage Bonus."
     },
     {
      "label": "4★ The Stringless",
      "weapons": [
       "The Stringless"
      ],
-     "note": ""
+     "note": "Stringless increases the damage of Ororon's Burst and Skill but not his A1 Passive."
     },
     {
      "label": "4★ Windblume Ode",
      "weapons": [
       "Windblume Ode"
      ],
-     "note": ""
+     "note": "An event weapon from Version 1.4."
     }
    ],
    "source": {
@@ -7583,21 +7583,21 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Gives everything Raiden wants."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "A situational set that can be used when Raiden is paired with Furina and a healing."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "A worthwhile option in Aggravate teams when her energy recharge requirement is low."
     },
     {
      "label": "4pc Tenacity of the Millelith",
@@ -7611,7 +7611,7 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Raiden has great uptime on these artifacts' four-piece set bonuses."
     }
    ],
    "weapons": [],
@@ -7688,63 +7688,63 @@ export const characters = [
      "sets": [
       "Pale Flame"
      ],
-     "note": ""
+     "note": "The best choice for maximizing Razor's Physical damage, as he can easily maintain the passive effect with his Tap Skill."
     },
     {
      "label": "4pc Thundering Fury (TF)",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "Razor's preferred artifact set in Aggravate or Quickbloom teams due to its mix of relevant buffs and unique passive."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Provides a mix of attack and elemental mastery, two stats that are greatly appreciated in Aggravate builds."
     },
     {
      "label": "4pc Thundersoother",
      "sets": [
       "Thundersoother"
      ],
-     "note": ""
+     "note": "Can be a potent set for Razor in Physical or Aggravate teams."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "A safe choice that provides an unconditional increase to Razor's Normal Attacks."
     },
     {
      "label": "Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Mixed artifact sets can still be viable options while farming for four-piece."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "This set provides a very large amount of elemental mastery with both its two-piece and four-piece set effect."
     },
     {
      "label": "4pc Thundering Fury",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "Provides a decent damage bonus for Transformative Reactions, but its passive is not as impactful in Hyperbloom or Burgeon teams."
     },
     {
      "label": "4pc Flower of Paradise Lost",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Grants the largest damage increase for Hyperbloom and Burgeon, beating out four-piece Gilded Dreams by a small margin."
     }
    ],
    "weapons": [
@@ -7753,14 +7753,14 @@ export const characters = [
      "weapons": [
       "Beacon of the Reed Sea"
      ],
-     "note": ""
+     "note": "Boasting a high base attack, crit rate stat, and attack passive, this weapon ranks highly among all of Razor's weapons."
     },
     {
      "label": "Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "This thematic weapon works incredibly well with Razor's Physical or Aggravate builds due to its massive ATK stat."
     },
     {
      "label": "Redhorn Stonethresher",
@@ -7774,126 +7774,126 @@ export const characters = [
      "weapons": [
       "Song of Broken Pines"
      ],
-     "note": ""
+     "note": "When used as a Physical damage, razor makes great use of Eula's signature weapon."
     },
     {
      "label": "The Unforged",
      "weapons": [
       "The Unforged"
      ],
-     "note": ""
+     "note": "An excellent choice when running shield supports, potentially outscaling Wolf's Gravestone at full stacks."
     },
     {
      "label": "Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "Razor's best 4-star option, especially with high refinements."
     },
     {
      "label": "Skyward Pride",
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "Its Energy Recharge stat often covers Razor's Energy needs, allowing for greater investment into offensive secondary stats."
     },
     {
      "label": "Tidal Shadow",
      "weapons": [
       "Tidal Shadow"
      ],
-     "note": ""
+     "note": "This weapon provides even more ATK if Razor is healed, benefitting all of his damage sources."
     },
     {
      "label": "Prototype Archaic",
      "weapons": [
       "Prototype Archaic"
      ],
-     "note": ""
+     "note": "A good free-to-play weapon option, whose passive also scales with Physical damage Bonus."
     },
     {
      "label": "Lithic Blade",
      "weapons": [
       "Lithic Blade"
      ],
-     "note": ""
+     "note": "It can reach similar performance to Serpent Spine, but is highly reliant on refinements and stacking Liyue teammates."
     },
     {
      "label": "Rainslasher",
      "weapons": [
       "Rainslasher"
      ],
-     "note": ""
+     "note": "A decent option in Aggravate or even Quickbloom teams, as long as either Electro or Hydro aura can be maintained."
     },
     {
      "label": "Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "A free-to-play option for players who acquired it during its event."
     },
     {
      "label": "Makhaira Aquamarine",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "Trades Rainslasher's personal damage buff for a teamwide Flat ATK buff."
     },
     {
      "label": "Talking Stick",
      "weapons": [
       "Talking Stick"
      ],
-     "note": ""
+     "note": "Razor can easily activate the second part of its passive with his Burst."
     },
     {
      "label": "Akuoumaru",
      "weapons": [
       "Akuoumaru"
      ],
-     "note": ""
+     "note": "A surprisingly decent option in Aggravate teams."
     },
     {
      "label": "Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "A free-to-play option for players who acquired it during its event."
     },
     {
      "label": "Bloodtainted Greatsword",
      "weapons": [
       "Bloodtainted Greatsword"
      ],
-     "note": ""
+     "note": "A cheap 3-star option that actually has more elemental mastery than Rainslasher."
     },
     {
      "label": "Makhaira Aquamarine",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "Provides the same elemental mastery as Rainslasher while also providing a permanent ATK buff for the whole team."
     },
     {
      "label": "Rainslasher",
      "weapons": [
       "Rainslasher"
      ],
-     "note": ""
+     "note": "Has slightly less elemental mastery than Bloodtainted Greatsword, but can be used if it has already been leveled."
     },
     {
      "label": "Forest Regalia",
      "weapons": [
       "Forest Regalia"
      ],
-     "note": ""
+     "note": "Craftable option that provides a mix of energy recharge and elemental mastery."
     },
     {
      "label": "Favonius Greatsword",
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "Its high Energy Recharge stat and passive allow Razor to commit heavily towards elemental mastery stats on his artifacts."
     }
    ],
    "source": {
@@ -7969,21 +7969,21 @@ export const characters = [
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Sethos's best artifact set, as it provides elemental mastery and unconditional Charged Attack damage."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Gilded provides a high amount of elemental mastery and attack."
     },
     {
      "label": "4pc Desert Pavilion Chronicle",
      "sets": [
       "Desert Pavilion Chronicle"
      ],
-     "note": ""
+     "note": "This makes four-piece Chronicle roughly equal to four-piece Wanderer's Troupe."
     },
     {
      "label": "2pc Mixed Sets",
@@ -7991,7 +7991,7 @@ export const characters = [
       "Thundering Fury",
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Two-piece Options: elemental mastery, thundering Fury, Marechaussee Hunter."
     }
    ],
    "weapons": [
@@ -8000,14 +8000,14 @@ export const characters = [
      "weapons": [
       "Hunter's Path"
      ],
-     "note": ""
+     "note": "Sethos's best weapon, albeit barely an upgrade from Slingshot."
     },
     {
      "label": "Slingshot",
      "weapons": [
       "Slingshot"
      ],
-     "note": ""
+     "note": "It beats every other option except Hunter's Path and is competitive with Hunter's Path as Sethos's Best-in-Slot."
     },
     {
      "label": "Aqua Simulacra, The First Great Magic",
@@ -8015,7 +8015,7 @@ export const characters = [
       "Aqua Simulacra",
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "Alternatives to Slingshot that deal similar damage."
     }
    ],
    "source": {
@@ -8149,21 +8149,21 @@ export const characters = [
      "sets": [
       "Long Night's Oath"
      ],
-     "note": ""
+     "note": "A new set released in 5.5."
     },
     {
      "label": "4pc Obsidian Codex",
      "sets": [
       "Obsidian Codex"
      ],
-     "note": ""
+     "note": "Unlike other Natlan damage dealers, varesa does not remain in Nightsoul's Blessing for the entirety of her field time."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "This set only works reliably with Furina."
     },
     {
      "label": "2pc Mixed Sets",
@@ -8173,7 +8173,7 @@ export const characters = [
       "Scroll of the Hero of Cinder City",
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: Obsidian Codex, long Night's Oath, Thundering Fury, Scroll of the Hero of Cinder City."
     }
    ],
    "weapons": [
@@ -8182,56 +8182,56 @@ export const characters = [
      "weapons": [
       "Vivid Notions"
      ],
-     "note": ""
+     "note": "It provides amazing stats overall and a high CRIT damage buff to Varesa's Plunge damage."
     },
     {
      "label": "5★ Reliquary of Truth",
      "weapons": [
       "Reliquary of Truth"
      ],
-     "note": ""
+     "note": "5★ Reliquary of Truth is a fantastic stat stick for Varesa, even without the second part of its passive."
     },
     {
      "label": "5★ Kagura's Verity",
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "Varesa is able to stack this weapon's full passive by the middle of her first rotation for 36% Skill damage."
     },
     {
      "label": "5★ Crane's Echoing Call",
      "weapons": [
       "Crane's Echoing Call"
      ],
-     "note": ""
+     "note": "Another strong 5-star weapon for Varesa, performing similarly with refinement 5 Widsith."
     },
     {
      "label": "4★ The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "At high refinements, this weapon performs similarly to Kagura's Verity."
     },
     {
      "label": "4★ Clash of Kings",
      "weapons": [
       "Clash of Kings"
      ],
-     "note": ""
+     "note": "At refinement 5, it should be Varesa's top 4-star option."
     },
     {
      "label": "5★ Lost Prayer to the Sacred Winds",
      "weapons": [
       "Lost Prayer to the Sacred Winds"
      ],
-     "note": ""
+     "note": "A 5-star CRIT weapon with a ramping damage passive."
     },
     {
      "label": "4★ Winter's Heavy Heart",
      "weapons": [
       "Winter's Heavy Heart"
      ],
-     "note": ""
+     "note": "Varesa makes little use of its passive aside from the attack buff from Electro teammates."
     },
     {
      "label": "5★ CRIT Weapons",
@@ -8239,14 +8239,14 @@ export const characters = [
       "Surf's Up",
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "Cashflow Supervision, tullaytulah's Remembrance, Surf's Up, Tome of the Eternal Flow."
     },
     {
      "label": "4★ Flowing Purity",
      "weapons": [
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "Varesa's best F2P option and second-best 4-star option after The Widsith, provided she runs with a healing."
     }
    ],
    "source": {
@@ -8322,28 +8322,28 @@ export const characters = [
      "sets": [
       "Disenchantment in Deep Shadow"
      ],
-     "note": ""
+     "note": "This set is Yae's best set for personal damage in Stellar-Conduct teams."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece GD is Yae's second best set as a Stellar-Conduct damage."
     },
     {
      "label": "4pc Heart of the Furnace (HotF)",
      "sets": [
       "Heart of the Furnace"
      ],
-     "note": ""
+     "note": "Four-piece HotF should be used on Yae for team damage when she is the only off the field unit who."
     },
     {
      "label": "4pc Golden Troupe (GT)",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Four-piece GT should be avoided in Stellar-Conduct teams, as Stellar-Conduct damage does not benefit from the set's damage Bonus."
     }
    ],
    "weapons": [
@@ -8352,28 +8352,28 @@ export const characters = [
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "Yae's best weapon in all her playstyles, including Stellar-Conduct."
     },
     {
      "label": "5★ Reliquary of Truth",
      "weapons": [
       "Reliquary of Truth"
      ],
-     "note": ""
+     "note": "This is a powerful weapon for Yae with a high CRIT secondary stat and a useful passive."
     },
     {
      "label": "5★ Vivid Notions",
      "weapons": [
       "Vivid Notions"
      ],
-     "note": ""
+     "note": "Yae's general third-best weapon in all her playstyles thanks to its good amount of unconditional stats."
     },
     {
      "label": "4★ Echoes of the Heart",
      "weapons": [
       "Echoes of the Heart"
      ],
-     "note": ""
+     "note": "Providing ATK, elemental mastery, and Stellar-Conduct damage Bonus."
     },
     {
      "label": "Other 5★ Catalysts",
@@ -8385,35 +8385,35 @@ export const characters = [
       "Angelos' Heptades",
       "Skyward Atlas"
      ],
-     "note": ""
+     "note": "Cashflow Supervision, tulaytullah's Remembrance, Tome of the Eternal Flow, Surf's Up, Nocturne's Curtain Call, Angelos' Heptades, Skyward Atlas."
     },
     {
      "label": "5★ A Thousand Floating Dreams",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Provides a huge amount of elemental mastery to buff Yae's reactions, contributes to her A4 Skill's damage buff."
     },
     {
      "label": "4★ The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "Widsith performs decently in Stellar-Conduct teams and can be used as placeholder while players get a highly refined Echoes of."
     },
     {
      "label": "4★ Wandering Evenstar",
      "weapons": [
       "Wandering Evenstar"
      ],
-     "note": ""
+     "note": "Yae can use this weapon to buff her teammates if her damage contribution is on the lower side."
     },
     {
      "label": "4★ Clash of Kings",
      "weapons": [
       "Clash of Kings"
      ],
-     "note": ""
+     "note": "This weapon is extremely niche on Yae."
     }
    ],
    "source": {
@@ -8487,7 +8487,7 @@ export const characters = [
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Gilded Dreams is Alhaitham's general Best-in-Slot artifact set, provided a teammate can hold four-piece Deepwood Memories."
     },
     {
      "label": "2pc EM + 2pc Deepwood Memories",
@@ -8508,7 +8508,7 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "+ two-piece Golden Troupe."
     },
     {
      "label": "2pc ESF + 2pc Deepwood Memories",
@@ -8529,21 +8529,21 @@ export const characters = [
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Four-piece Golden Troupe is another competitive option that performs on par with two-piece + two-piece set combinations."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is practically his Best-in-Slot option in Furina teams or Nilou Bloom teams without Kirara."
     },
     {
      "label": "4pc Deepwood Memories (DM)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Four-piece Deepwood Memories is Alhaitham's Best-in-Slot artifact set in teams without another viable holder."
     }
    ],
    "weapons": [
@@ -8552,119 +8552,119 @@ export const characters = [
      "weapons": [
       "Light of Foliar Incision"
      ],
-     "note": ""
+     "note": "It provides hefty CRIT stats and an elemental mastery-scaling Additive Base damage Bonus to 28 instances of damage from his."
     },
     {
      "label": "Primordial Jade Cutter",
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "It provides excellent crit rate and an unconditional ATK bonus."
     },
     {
      "label": "Mistsplitter Reforged",
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "Mistsplitter Reforged is another top pick for Alhaitham since he can reliably maintain 3 stacks if you use his Burst."
     },
     {
      "label": "Haran Geppaku Futsu",
      "weapons": [
       "Haran Geppaku Futsu"
      ],
-     "note": ""
+     "note": "Performs on par with Mistsplitter."
     },
     {
      "label": "Uraku Misugiri",
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "In teams without a Geo teammate, uraku Misugiri is a good 5-star option thanks to its stats and passive."
     },
     {
      "label": "Wolf-Fang",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "Alhaitham's Projection Attacks scale with Elemental Skill damage, so Wolf-Fang's passive is perfect for him."
     },
     {
      "label": "Toukabou Shigure",
      "weapons": [
       "Toukabou Shigure"
      ],
-     "note": ""
+     "note": "Iron Sting and Toukabou Shigure are usually Alhaitham's best free-to-play."
     },
     {
      "label": "Iron Sting",
      "weapons": [
       "Iron Sting"
      ],
-     "note": ""
+     "note": "Performs well in any scenario, while Toukabou Shigure prefers single-target sce."
     },
     {
      "label": "Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "Can compete with Mistsplitter and Haran if you can keep Alhaitham's HP above 90%."
     },
     {
      "label": "Splendor of Tranquil Waters",
      "weapons": [
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "Performs on par with Mistsplitter in teams with guaranteed HP fluctuations, which includes Nilou Bloom, furina Quickbloom."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Performs slightly better than Alhaitham's 4-star options."
     },
     {
      "label": "The Black Sword",
      "weapons": [
       "The Black Sword"
      ],
-     "note": ""
+     "note": "If you want a Battle Pass Sword, go with Wolf-Fang."
     },
     {
      "label": "Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "Provides an elemental mastery secondary stat and helps fulfill Alhaitham's energy recharge requirements."
     },
     {
      "label": "Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "Xiphos' Moonlight is a particularly strong option in Nilou Bloom teams."
     },
     {
      "label": "Fleuve Cendre Ferryman",
      "weapons": [
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "Festering Desire and Fleuve Cendre Ferryman help meet Alhaitham's E."
     },
     {
      "label": "Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Alhaitham's extended field time can guarantee 2 procs per rotation and help lower the team's energy recharge requirements."
     },
     {
      "label": "Sacrificial Sword",
      "weapons": [
       "Sacrificial Sword"
      ],
-     "note": ""
+     "note": "It can help make rotations smoother if you defeat overworld mobs early."
     }
    ],
    "source": {
@@ -8739,49 +8739,49 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Four-piece DM is Baizhu's best option in Spread, bloom, Lunar-Bloom, Hyperbloom."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is another solid option in Aggravate and Spread teams thanks to its Electro damage and Dendro damage buff."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece NO provides a teamwide 20% ATK buff for 12s after Baizhu uses his Burst."
     },
     {
      "label": "4pc Ocean-Hued Clam (OHC)",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Four-piece OHC is a generalist set for Baizhu since he can consistently deal maximum \"Clamage\" with his Skill and Burst."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor provides a teamwide 120 elemental mastery buff for 8s if Baizhu triggers a reaction while on the field."
     },
     {
      "label": "4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Four-piece SMS is an alternative to four-piece Instructor in teams with 2 Lunar characters."
     },
     {
      "label": "4pc Song of Days Past (SoDP)",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "Four-piece SoDP is a fairly niche artifact set that performs best in single-target scenarios."
     }
    ],
    "weapons": [
@@ -8790,63 +8790,63 @@ export const characters = [
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Refinement 5 Prototype Amber is one of Baizhu's best 4-star options since it is essentially a free version of Jadefall's."
     },
     {
      "label": "4★ Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Helps reduce Baizhu's and his team's energy recharge requirements."
     },
     {
      "label": "Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "May perform better than other options with high-investment damage teammates si."
     },
     {
      "label": "4★ Waveriding Whirl",
      "weapons": [
       "Waveriding Whirl"
      ],
-     "note": ""
+     "note": "Offers an excellent energy recharge secondary stat and Max HP passive, especially in teams with Hydro teammates."
     },
     {
      "label": "5★ Jadefall's Splendor",
      "weapons": [
       "Jadefall's Splendor"
      ],
-     "note": ""
+     "note": "Furthermore, it lacks team utility or buffs in its passive, making it a selfish option for Baizhu."
     },
     {
      "label": "3★ Thrilling Tales of Dragon Slayers (TTDS)",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "3★ Thrilling Tales of Dragon Slayers (TTDS) is a 3-star Catalyst that provides a good HP% secondary stat and grants."
     },
     {
      "label": "4★ Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "Refinement 5 Hakushin Ring provides a useful energy recharge% stat and an Elemental damage buff to Baizhu's Electro and Dendro."
     },
     {
      "label": "4★ Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "Refinement 3+ Sacrificial Fragments is a good option in Nilou Bloom teams since Baizhu triggers a fair amount of Bountiful."
     },
     {
      "label": "4★ Etherlight Spindlelute",
      "weapons": [
       "Etherlight Spindlelute"
      ],
-     "note": ""
+     "note": "This can be a good option in Nilou Bloom teams if Prototype Amber, favonius Codex, or Sacrificial Fragments are unavailable."
     }
    ],
    "source": {
@@ -8921,49 +8921,49 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "The most important set for teams that deal mostly Dendro damage, including all Bloom variants."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is a useful set for buffing non-ATK scalers."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor can be useful in teams where the Dendro damage share of the team damage profile is negligible or."
     },
     {
      "label": "4pc Tenacity of the Millelith / 4pc Noblesse Oblige",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Support sets valuable for ATK-scaling teammates."
     },
     {
      "label": "Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Makes building energy recharge even more important, and its two-piece bonus also improves Col."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "The strongest set for Collei's personal damage."
     },
     {
      "label": "4pc Flower of Paradise Lost",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "The strongest set for Pure Bloom teams in terms of Collei's personal damage share."
     }
    ],
    "weapons": [
@@ -8972,42 +8972,42 @@ export const characters = [
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Best-in-Slot in nearly all cases."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "May be the biggest leg-up Collei has over Dendro Traveler."
     },
     {
      "label": "4★ Favonius Warbow",
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "One can be acquired for free by completing Mondstadt's story quest."
     },
     {
      "label": "4★ Sacrificial Bow",
      "weapons": [
       "Sacrificial Bow"
      ],
-     "note": ""
+     "note": "Requires extra time on the field, which eats into rotation time from teammates."
     },
     {
      "label": "Other ER Bows",
      "weapons": [
       "End of the Line"
      ],
-     "note": ""
+     "note": "4 Fading Twilight, end of the Line."
     },
     {
      "label": "End of the Line",
      "weapons": [
       "End of the Line"
      ],
-     "note": ""
+     "note": "Gives more energy recharge than Sacrificial Bow."
     },
     {
      "label": "CRIT Bows",
@@ -9021,14 +9021,14 @@ export const characters = [
       "The Viridescent Hunt",
       "Scion of the Blazing Sun"
      ],
-     "note": ""
+     "note": "5 Skyward Harp, polar Star, Aqua Simulacra, Thundering Pulse, Hunter's Path, The First Great Magic, Astral Vulture's Crimson Plumage."
     },
     {
      "label": "3★ Raven Bow",
      "weapons": [
       "Raven Bow"
      ],
-     "note": ""
+     "note": "Default 3-star elemental mastery stat stick."
     }
    ],
    "source": {
@@ -9103,21 +9103,21 @@ export const characters = [
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Four-piece Reverie grants her a permanent damage Bonus in her preferred teams."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "A decent alternative if you don't have an Unfinished Reverie set available."
     },
     {
      "label": "2pc Mixed Sets, 4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: Dendro damage, attack, skill damage."
     }
    ],
    "weapons": [
@@ -9126,14 +9126,14 @@ export const characters = [
      "weapons": [
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "Staff of Scarlet Sands, staff of HomaGreat 5-star options due to their high base stats and slightly useful passives."
     },
     {
      "label": "4★ Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Emilie's best 4-star option."
     },
     {
      "label": "Other 5-star Polearms",
@@ -9142,7 +9142,7 @@ export const characters = [
       "Vortex Vanquisher",
       "Skyward Spine"
      ],
-     "note": ""
+     "note": "Primordial Jade Winged-Spear, crimson Moon's Semblance, Vortex Vanquisher, Skyward Spine."
     },
     {
      "label": "4★",
@@ -9150,21 +9150,21 @@ export const characters = [
       "Wavebreaker's Fin",
       "Prospector's Drill"
      ],
-     "note": ""
+     "note": "Lithic Spear, wavebreaker's Fin, Prospector's DrillThese attack stat sticks are serviceable options if you don't have any alternatives."
     },
     {
      "label": "4★ Tamayuratei no Ohanashi",
      "weapons": [
       "Tamayuratei no Ohanashi"
      ],
-     "note": ""
+     "note": "A viable event 4-star weapon for Emilie's on the field teams."
     },
     {
      "label": "4★ Mountain-Bracing Bolt",
      "weapons": [
       "Mountain-Bracing Bolt"
      ],
-     "note": ""
+     "note": "A usable 4-star option if Emilie can utilize its energy recharge stats."
     }
    ],
    "source": {
@@ -9238,35 +9238,35 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "A generalist support set for Dendro teams."
     },
     {
      "label": "4pc Ocean-Hued Clam (OHC)",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "If there is another consistent four-piece DM holder in the team, kaveh can hold this set to contribute more damage."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Provides a useful teamwide elemental mastery buff."
     },
     {
      "label": "4pc Flower of Paradise Lost (FoPL)",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Functions well, but only when Kaveh has a moderate to high ownership of Blooms."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Slightly worse than four-piece FoPL and has uptime issues, but may be more cheap to farm to farm."
     }
    ],
    "weapons": [
@@ -9275,35 +9275,35 @@ export const characters = [
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "Shows considerable synergy with Kaveh's kit due to his high energy recharge needs and his on the field playstyle."
     },
     {
      "label": "Makhaira Aquamarine / Mailed Flower / Rainslasher / Bloodtainted Greatsword",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "Due to their elemental mastery stat, these weapons function well when Kaveh is triggering Blooms."
     },
     {
      "label": "Sacrificial Greatsword",
      "weapons": [
       "Sacrificial Greatsword"
      ],
-     "note": ""
+     "note": "The main draws of Sacrificial Greatsword are its energy recharge% secondary stat and the ability to recast Kaveh's Skill for."
     },
     {
      "label": "Forest Regalia",
      "weapons": [
       "Forest Regalia"
      ],
-     "note": ""
+     "note": "Provides Kaveh with much needed energy recharge."
     },
     {
      "label": "Katsuragikiri Nagamasa",
      "weapons": [
       "Katsuragikiri Nagamasa"
      ],
-     "note": ""
+     "note": "Provides Kaveh with much needed energy recharge, but lacks the team utility of Favonius Greatsword and Forest Regalia."
     }
    ],
    "source": {
@@ -9378,35 +9378,35 @@ export const characters = [
      "sets": [
       "Obsidian Codex"
      ],
-     "note": ""
+     "note": "Kinich's best set, offering 40% crit rate and 15% damage."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Use this set if you're running a weapon with a high crit rate secondary stat or if you already have."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Uptime on this set can be guaranteed with Burn / Burgeon self-damage or Furina."
     },
     {
      "label": "4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "It is not recommended to farm this set specifically for Kinich."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Kinich does not want to be the holder of this set."
     }
    ],
    "weapons": [
@@ -9415,14 +9415,14 @@ export const characters = [
      "weapons": [
       "A Thousand Blazing Suns"
      ],
-     "note": ""
+     "note": "A very notable 5-star option for Kinich."
     },
     {
      "label": "5★",
      "weapons": [
       "Beacon of the Reed Sea"
      ],
-     "note": ""
+     "note": "5★ is most potent when Kinich is played without a shielder for the guaranteed self-damage from Burgeon or Burning."
     },
     {
      "label": "5★",
@@ -9430,7 +9430,7 @@ export const characters = [
       "Redhorn Stonethresher",
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "Verdict, redhorn Stonethresher, Wolf's GravestoneAll competitive and viable options for Kinich due to their high base stats."
     }
    ],
    "source": {
@@ -9505,28 +9505,28 @@ export const characters = [
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Provides a teamwide elemental mastery buff that is much appreciated in Dendro teams."
     },
     {
      "label": "4pc Tenacity of the Millelith (4TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Enables the strongest possible shield if using Kirara's full Hold Skill."
     },
     {
      "label": "4pc Deepwood Memories (4DM)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "A must-have for teams triggering Spread or any sort of Bloom-derivative reactions."
     },
     {
      "label": "4pc Noblesse Oblige (4NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "If the team benefits from the attack buff and Kirara can Burst every rotation, 4NO is a viable option."
     }
    ],
    "weapons": [
@@ -9535,49 +9535,49 @@ export const characters = [
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Kirara's most recommended option."
     },
     {
      "label": "Key of Khaj-Nisut",
      "weapons": [
       "Key of Khaj-Nisut"
      ],
-     "note": ""
+     "note": "Currently the only HP% secondary stat Sword."
     },
     {
      "label": "Sacrificial Sword",
      "weapons": [
       "Sacrificial Sword"
      ],
-     "note": ""
+     "note": "Increases Kirara's batterying capabilities by allowing her to generate more Energy particles."
     },
     {
      "label": "Sapwood Blade",
      "weapons": [
       "Sapwood Blade"
      ],
-     "note": ""
+     "note": "Kirara's best craftable option."
     },
     {
      "label": "Festering Desire / Fleuve Cendre Ferryman",
      "weapons": [
       "Festering Desire"
      ],
-     "note": ""
+     "note": "F2P options that provide energy recharge and buffs to Kirara's Skill."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Kirara can easily activate its buff with her Short Hold Skill and Burst, but its passive cooldown limits its effectiveness."
     },
     {
      "label": "Primordial Jade Cutter",
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "One of Kirara's best choices for personal damage, along with a small HP% increase."
     }
    ],
    "source": {
@@ -9650,28 +9650,28 @@ export const characters = [
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Overall a good supportive set for Lauma and her most common artifact set."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Since the vast majority of Lauma's teams will feature Dendro damage."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Overall, a viable four-piece set for Lauma's personal damage and buffing through its high amount of elemental mastery."
     },
     {
      "label": "4pc Night of the Sky's Unveiling (NotSU)",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "A good set for Lauma in teams with Ascendant Gleam, where she deals a large part of the team's damage."
     }
    ],
    "weapons": [
@@ -9680,14 +9680,14 @@ export const characters = [
      "weapons": [
       "Nightweaver's Looking Glass"
      ],
-     "note": ""
+     "note": "Lauma's signature weapon and best-in-slot."
     },
     {
      "label": "4★ Etherlight Spindlelute",
      "weapons": [
       "Etherlight Spindlelute"
      ],
-     "note": ""
+     "note": "An event weapon from Version 6.0 that provides a decent amount of energy recharge and elemental mastery."
     },
     {
      "label": "5★ A Thousand Floating Dreams, Starcaller's Watch, Sunny Morning Sleep-In",
@@ -9696,49 +9696,49 @@ export const characters = [
       "Starcaller's Watch",
       "Sunny Morning Sleep-In"
      ],
-     "note": ""
+     "note": "Powerful elemental mastery stat sticks as long as Lauma can reach her energy recharge requirements."
     },
     {
      "label": "4★ Blackmarrow Lantern",
      "weapons": [
       "Blackmarrow Lantern"
      ],
-     "note": ""
+     "note": "This weapon offers a high amount of elemental mastery as its secondary stat."
     },
     {
      "label": "4★ Fruit of Fulfillment",
      "weapons": [
       "Fruit of Fulfillment"
      ],
-     "note": ""
+     "note": "It offers the same secondary stat as Etherlight Spindlelute."
     },
     {
      "label": "4★ Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Can be used to reduce teammates' energy recharge requirements should this be needed."
     },
     {
      "label": "4★ Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Does not offer any buffs to Lauma's personal damage."
     },
     {
      "label": "4★ The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "Its secondary stat of CRIT damage and the chance of getting an elemental mastery buff make this a viable option."
     },
     {
      "label": "4★ Sacrificial Jade",
      "weapons": [
       "Sacrificial Jade"
      ],
-     "note": ""
+     "note": "A solid Battle Pass weapon for Lauma."
     }
    ],
    "source": {
@@ -9814,42 +9814,42 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "A useful generalist set."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Natlan's supportive artifact set is a very potent one that provides Elemental damage Bonus when the wearer triggers an Elemental."
     },
     {
      "label": "4pc Tenacity of the Millelith",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "A great option if the team has ATK-scaling characters who deal disproportionately more damage than Nahida."
     },
     {
      "label": "4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "This set is generally the best for Nahida's personal damage, even in teams without a four-piece Deepwood holder."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "An alternative option to Golden Troupe for maximizing Nahida's personal damage."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Can be useful if paired with teammates who deal the majority of team damage and benefit from elemental mastery."
     }
    ],
    "weapons": [
@@ -9859,14 +9859,14 @@ export const characters = [
       "Starcaller's Watch",
       "Sunny Morning Sleep-In"
      ],
-     "note": ""
+     "note": "Both these weapons provide a high amount of elemental mastery, leading to good performance in any scenario."
     },
     {
      "label": "5★",
      "weapons": [
       "Memory of Dust"
      ],
-     "note": ""
+     "note": "Skyward Atlas, memory of DustPerform similarly to CRIT weapons if Nahida is on the field and not triggering many reactions."
     }
    ],
    "source": {
@@ -9948,7 +9948,7 @@ export const characters = [
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Two-piece elemental mastery + two-piece EMAlthough much worse."
     }
    ],
    "weapons": [
@@ -9957,14 +9957,14 @@ export const characters = [
      "weapons": [
       "Reliquary of Truth"
      ],
-     "note": ""
+     "note": "Nefer's signature weapon and best-in-slot provides 124.2% CRIT damage, 8% crit rate, and 120 elemental mastery."
     },
     {
      "label": "5★ Nightweaver's Looking Glass",
      "weapons": [
       "Nightweaver's Looking Glass"
      ],
-     "note": ""
+     "note": "Lauma's signature weapon stands out as Nefer's second-best weapon, thanks to its elemental mastery stats and Lunar-Bloom damage Bonus."
     },
     {
      "label": "5★ Surf's Up, Tome of the Eternal Flow",
@@ -9979,21 +9979,21 @@ export const characters = [
      "weapons": [
       "Dawning Frost"
      ],
-     "note": ""
+     "note": "It performs slightly better than Blackmarrow Lantern at refinement 1 but scales well with refinements."
     },
     {
      "label": "4★ Blackmarrow Lantern",
      "weapons": [
       "Blackmarrow Lantern"
      ],
-     "note": ""
+     "note": "It provides a decent amount of elemental mastery and Lunar-Bloom damage Bonus."
     },
     {
      "label": "4★ The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "'s passive is random and has a long 30s cooldown, so it only activates every other rotation."
     },
     {
      "label": "5★ A Thousand Floating Dreams, Starcaller's Watch, Sunny Morning Sleep-In",
@@ -10002,7 +10002,7 @@ export const characters = [
       "Starcaller's Watch",
       "Sunny Morning Sleep-In"
      ],
-     "note": ""
+     "note": "These elemental mastery stat sticks all perform similarly to Blackmarrow Lantern."
     }
    ],
    "source": {
@@ -10078,14 +10078,14 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Generally recommended to have a support unit hold 4DM while Tighnari uses one of the sets below."
     },
     {
      "label": "4-piece Wanderer's Troupe (4WT)",
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Provides an unconditional buff to his Charged Shots."
     },
     {
      "label": "4-piece Gilded Dreams (4GD)",
@@ -10101,35 +10101,35 @@ export const characters = [
      "weapons": [
       "Hunter's Path"
      ],
-     "note": ""
+     "note": "Tighnari's uncontested best pick."
     },
     {
      "label": "Aqua Simulacra",
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "A good generalist bow."
     },
     {
      "label": "Polar Star",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "Strong option but requires an NA to be fired when Tighnari enters the field."
     },
     {
      "label": "The First Great Magic",
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "Great pick with a CRIT damage secondary stat and a useful buff to Charged Attacks."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Good for team damage."
     },
     {
      "label": "Thundering Pulse / Skyward Harp / The Viridescent Hunt",
@@ -10143,35 +10143,35 @@ export const characters = [
      "weapons": [
       "Prototype Crescent"
      ],
-     "note": ""
+     "note": "Strong when Tighnari can utilize its passive, but drops off significantly when Tighnari is unable to hit weak points."
     },
     {
      "label": "Windblume Ode",
      "weapons": [
       "Windblume Ode"
      ],
-     "note": ""
+     "note": "A free elemental mastery-based event weapon from Version 1.4."
     },
     {
      "label": "Song of Stillness",
      "weapons": [
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "An attack Fontaine craftable weapon."
     },
     {
      "label": "Slingshot",
      "weapons": [
       "Slingshot"
      ],
-     "note": ""
+     "note": "A 3-star weapon that performs very well on Tighnari."
     },
     {
      "label": "Scion of the Blazing Sun / Ibis Piercer",
      "weapons": [
       "Scion of the Blazing Sun"
      ],
-     "note": ""
+     "note": "Despite these weapons having much appreciated secondary stats and passive buffs."
     }
    ],
    "source": {
@@ -10245,42 +10245,42 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Essential for Dendro teams."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Great for boosting reaction damage, which most Dendro teams rely on."
     },
     {
      "label": "4pc Tenacity of the Millelith",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "A great option if Yaoyao's teammates benefit from attack."
     },
     {
      "label": "4pc Maiden Beloved",
      "sets": [
       "Maiden Beloved"
      ],
-     "note": ""
+     "note": "Boasts extremely high Healing Bonus and full uptime across the durations of Yaoyao's Talents."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "One of Yaoyao's most competitive sets for her personal damage."
     },
     {
      "label": "4pc The Exile",
      "sets": [
       "The Exile"
      ],
-     "note": ""
+     "note": "A 4-star set that extends Yaoyao's supportive capabilities by providing Flat Energy for the whole team."
     }
    ],
    "weapons": [
@@ -10289,49 +10289,49 @@ export const characters = [
      "weapons": [
       "Dialogues of the Desert Sages"
      ],
-     "note": ""
+     "note": "Yaoyao can reliably proc the Energy passive twice per rotation with her constant healing from her Radishes and A4 Passive's."
     },
     {
      "label": "Black Tassel",
      "weapons": [
       "Black Tassel"
      ],
-     "note": ""
+     "note": "Directly boosts Yaoyao's healing potential because it has the highest HP% secondary stat of any Polearm."
     },
     {
      "label": "Kitain Cross Spear",
      "weapons": [
       "Kitain Cross Spear"
      ],
-     "note": ""
+     "note": "Good in many situations, and especially great in Nilou Bloom teams."
     },
     {
      "label": "Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "A flexible support option that supplies the whole team with Energy and lowers Yaoyao's energy recharge requirements."
     },
     {
      "label": "Moonpiercer",
      "weapons": [
       "Moonpiercer"
      ],
-     "note": ""
+     "note": "A unique spear which provides a hefty attack buff to another party member and grants Yaoyao some offensive stats."
     },
     {
      "label": "Rightful Reward",
      "weapons": [
       "Rightful Reward"
      ],
-     "note": ""
+     "note": "Provides both HP% and Flat Energy."
     },
     {
      "label": "Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "'s passive is useless because Quicken auras cannot coexist with Hydro or Pyro auras."
     }
    ],
    "source": {
@@ -10406,42 +10406,42 @@ export const characters = [
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "As a Nod-Krai character, aino can use four-piece SMS for its teamwide elemental mastery buff with full uptime."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "An alternative to four-piece SMS when another character is already holding it."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "A buffing set for teams that do not use elemental mastery buffs well."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll gives similar buff value to four-piece NO."
     },
     {
      "label": "4pc Deepwood Memories (Deepwood)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Aino's Burst constantly hits enemies, which makes her a decent four-piece Deepwood holder for Dendro teams."
     },
     {
      "label": "4pc Gilded Dreams (GD) / 4pc Flower of Paradise Lost (FoPL)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Two sets that focus on Aino's reaction damage instead of team buffs."
     }
    ],
    "weapons": [
@@ -10450,49 +10450,49 @@ export const characters = [
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "Best option for general use."
     },
     {
      "label": "4★ Makhaira Aquamarine",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "Provides elemental mastery to Aino and a Flat ATK buff to the entire team based on her elemental mastery."
     },
     {
      "label": "4★ Forest Regalia",
      "weapons": [
       "Forest Regalia"
      ],
-     "note": ""
+     "note": "An energy recharge-secondary weapon with a passive that creates a Leaf on the ground when Aino triggers Bloom."
     },
     {
      "label": "4★ Sacrificial Greatsword",
      "weapons": [
       "Sacrificial Greatsword"
      ],
-     "note": ""
+     "note": "Nevertheless, a highly refined Sacrificial can be used to energy a Hydro teammate with Aino's double Skill cast."
     },
     {
      "label": "4★ Flame-Forged Insight",
      "weapons": [
       "Flame-Forged Insight"
      ],
-     "note": ""
+     "note": "This event-limited weapon is one of the best 4-star options for Aino's reaction damage: it provides huge amounts of elemental."
     },
     {
      "label": "4★ Master Key",
      "weapons": [
       "Master Key"
      ],
-     "note": ""
+     "note": "Similarly to Flame-Forged Insight, master Key offers elemental mastery and energy recharge to Aino."
     },
     {
      "label": "4★ Katsuragikiri Nagamasa",
      "weapons": [
       "Katsuragikiri Nagamasa"
      ],
-     "note": ""
+     "note": "Katsuragikiri helps Aino meet her energy recharge requirements comfortably with its energy recharge secondary stat and Flat Energy refund passive."
     }
    ],
    "source": {
@@ -10565,7 +10565,7 @@ export const characters = [
      "sets": [
       "Maiden Beloved"
      ],
-     "note": ""
+     "note": "Best pick for healing."
     },
     {
      "label": "4pc Ocean-Hued Clam",
@@ -10586,21 +10586,21 @@ export const characters = [
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Used in Electro-Charged teams with Barbara as a driver."
     },
     {
      "label": "4pc Wanderer's Troupe",
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Vaporize Barbara's best pick."
     },
     {
      "label": "2pc Heart of Depth",
      "sets": [
       "Heart of Depth"
      ],
-     "note": ""
+     "note": "+ two-piece attackVaporize set."
     }
    ],
    "weapons": [
@@ -10609,105 +10609,105 @@ export const characters = [
      "weapons": [
       "Everlasting Moonglow"
      ],
-     "note": ""
+     "note": "Pure stat stick with an unusable passive."
     },
     {
      "label": "Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "F2P weapon that mirrors the Everlasting Moonglow."
     },
     {
      "label": "Thrilling Tales of Dragon Slayers",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "Best pick for team damage."
     },
     {
      "label": "Everlasting Moonglow",
      "weapons": [
       "Everlasting Moonglow"
      ],
-     "note": ""
+     "note": "Best pick option for personal damage."
     },
     {
      "label": "Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "F2P weapon that mirrors the Everlasting Moonglow."
     },
     {
      "label": "Thrilling Tales of Dragon Slayers",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "Lower personal damage that is compensated by the team buf."
     },
     {
      "label": "Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "Generally unable to let Barbara cap out on 4OHC but it does provide buffs to."
     },
     {
      "label": "Skyward Atlas",
      "weapons": [
       "Skyward Atlas"
      ],
-     "note": ""
+     "note": "Best pick for personal damage."
     },
     {
      "label": "Lost Prayer to the Sacred Winds",
      "weapons": [
       "Lost Prayer to the Sacred Winds"
      ],
-     "note": ""
+     "note": "Crit rate stat stick."
     },
     {
      "label": "A Thousand Floating Dreams",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Strong option when paired with Xiangling."
     },
     {
      "label": "Memory of Dust",
      "weapons": [
       "Memory of Dust"
      ],
-     "note": ""
+     "note": "Strong option when Barbara is shielded."
     },
     {
      "label": "The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "CRIT damage stat stick."
     },
     {
      "label": "Wandering Evenstar",
      "weapons": [
       "Wandering Evenstar"
      ],
-     "note": ""
+     "note": "Mirrors A Thousand Floating Dreams and is only slightly worse."
     },
     {
      "label": "Mappa Mare",
      "weapons": [
       "Mappa Mare"
      ],
-     "note": ""
+     "note": "Best pick F2P option."
     },
     {
      "label": "Dodoco Tales",
      "weapons": [
       "Dodoco Tales"
      ],
-     "note": ""
+     "note": "F2P option where Barbara can fully utilize its passive."
     }
    ],
    "source": {
@@ -10780,42 +10780,42 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll of the Hero of Cinder City is a strong set, especially for characters that don't scale with ATK."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece Noblesse Oblige is an alternative to four-piece Scroll that has similar or better performance in ATK-scaling teams."
     },
     {
      "label": "4pc Silken Moon's Serenade",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Four-piece Silken Moon's Serenade is a good set in teams that benefit from the elemental mastery buff."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece Emblem of Severed Fate is the best set for Candace's own personal damage."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor gives a good elemental mastery buff that is appreciated in reaction-based teams."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: HP%, energy Recharge, Scroll of the Hero of Cinder City*, Hydro damage Bonus, Burst damage Bonus."
     }
    ],
    "weapons": [
@@ -10824,7 +10824,7 @@ export const characters = [
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Candace does not mind building crit rate over HP% stats."
     },
     {
      "label": "High CRIT substat Polearms",
@@ -10834,77 +10834,77 @@ export const characters = [
       "Fractured Halo",
       "Symphonist of Scents"
      ],
-     "note": ""
+     "note": "5 Staff of Homa, staff of the Scarlet Sands, Lumidouce Elegy, Fractured Halo, Symphonist of Scents."
     },
     {
      "label": "5★ Engulfing Lightning",
      "weapons": [
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "It is a comfortable option to meet her high energy recharge requirements."
     },
     {
      "label": "5★ Skyward Spine",
      "weapons": [
       "Skyward Spine"
      ],
-     "note": ""
+     "note": "5★ Skyward Spine is a solid option for Candace's damage that also offers an energy recharge secondary stats to help."
     },
     {
      "label": "4★ Wave­break­er's Fin (R5)",
      "weapons": [
       "Wavebreaker's Fin"
      ],
-     "note": ""
+     "note": "At refinement 5, provides a strong damage Bonus to Candace's Burst damage, provided high-cost Bursts are cast."
     },
     {
      "label": "4★ Rightful Reward",
      "weapons": [
       "Rightful Reward"
      ],
-     "note": ""
+     "note": "Its HP% secondary stats, while lower than Black Tassel's, is still appreciated."
     },
     {
      "label": "4★ Prototype Starglitter",
      "weapons": [
       "Prototype Starglitter"
      ],
-     "note": ""
+     "note": "Refinements to this weapon are useless when she's off the field."
     },
     {
      "label": "3★ Black Tassel (R5)",
      "weapons": [
       "Black Tassel"
      ],
-     "note": ""
+     "note": "It doesn't help with Candace's energy recharge requirements, which are often more important."
     },
     {
      "label": "4★ Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "Candace's go-to weapon in teams where she does damage through Blooms."
     },
     {
      "label": "4★ Kitain Cross Spear",
      "weapons": [
       "Kitain Cross Spear"
      ],
-     "note": ""
+     "note": "4★ Kitain Cross Spear is a good craftable option that helps Candace meet her energy recharge requirements while still providing."
     },
     {
      "label": "4★ Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "Provides a higher amount of elemental mastery than Dragon's Bane at refinement 5."
     },
     {
      "label": "4★ Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Can be used to meet Candace and the team's energy recharge requirements."
     }
    ],
    "source": {
@@ -10977,21 +10977,21 @@ export const characters = [
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Columbina should hold this set if her teammates are better suited to other damage or buffing sets."
     },
     {
      "label": "4pc Aubade of Morningstar and Moon (Aubade)",
      "sets": [
       "Aubade of Morningstar and Moon"
      ],
-     "note": ""
+     "note": "In Ascendant Gleam teams."
     },
     {
      "label": "4pc Night of the Sky's Unveiling (NotSU)",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "This is Columbina's best set for her on the field playstyle, or in teams where she can swap in frequently."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
@@ -11005,28 +11005,28 @@ export const characters = [
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: energy recharge, HP%, elemental mastery."
     },
     {
      "label": "4pc Tenacity of the Millelith (TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "A support option on Columbina when SMS is already taken and the personal damage gain from using four-piece Aubade is."
     },
     {
      "label": "4pc Deepwood Memories (Deepwood)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "This set is situationally useful in Dendro teams."
     },
     {
      "label": "4pc Golden Troupe (GT)",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "This set becomes Columbina's best pick in Nascent Gleam teams."
     }
    ],
    "weapons": [
@@ -11039,21 +11039,21 @@ export const characters = [
       "A Thousand Floating Dreams",
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "Reliquary of Truth, surf's Up, Tome of the Eternal Flow, Nightweaver's Looking Glass, A Thousand Floating Dreams, Kagura's Verity."
     },
     {
      "label": "4",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Favonius CodexTogether with Prototype Amber, favonius Codex is one of Columbina's top weapon choices for general use."
     },
     {
      "label": "5★ Surf's Up, Tome of Eternal Flow",
      "weapons": [
       "Surf's Up"
      ],
-     "note": ""
+     "note": "These weapons are solid stat sticks for Columbina, especially when her energy recharge requirements are low."
     },
     {
      "label": "A Thousand Floating Dreams",
@@ -11067,21 +11067,21 @@ export const characters = [
      "weapons": [
       "Dawning Frost"
      ],
-     "note": ""
+     "note": "Dawning FrostDawning Frost provides a similar damage profile to Widsith at equal refinements."
     },
     {
      "label": "4",
      "weapons": [
       "Blackmarrow Lantern"
      ],
-     "note": ""
+     "note": "Blackmarrow LanternWith none of the aforementioned Catalysts being available."
     },
     {
      "label": "4★ Sacrificial Jade",
      "weapons": [
       "Sacrificial Jade"
      ],
-     "note": ""
+     "note": "Due to the crit rate overcap problem with Columbina's innately high crit rate stats and four-piece NotSU."
     }
    ],
    "source": {
@@ -11154,28 +11154,28 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Dahlia Burst is used every rotation, so four-piece NO is a natural choice to buff ATK-scaling teammates."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is an alternative set to buff non-ATK scalers or if another party member is already holding four-piece NO."
     },
     {
      "label": "4pc Archaic Petra (AP)",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Dahlia can equip four-piece AP in teams with a Geo unit."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: HP%, energy Recharge, Scroll of the Hero of Cinder City*."
     }
    ],
    "weapons": [
@@ -11184,7 +11184,7 @@ export const characters = [
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "4★ Favonius Sword is the general best weapon for Dahlia due to his high energy recharge requirements."
     },
     {
      "label": "5★ Freedom-Sworn",
@@ -11198,7 +11198,7 @@ export const characters = [
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "PPS can be a good option even with minimal DEF stats."
     },
     {
      "label": "ER Swords",
@@ -11280,28 +11280,28 @@ export const characters = [
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Four-piece Golden Troupe is by far Furina's best set for her personal damage since the vast majority of her damage."
     },
     {
      "label": "4pc Tenacity of the Millelith (TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Four-piece Tenacity of the Millelith effectively provides a permanent 20% ATK buff."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City / 4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll or four-piece SMS may be used in teams where Furina's damage share is low and her teammates don't."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is a decent option with Furina's constellation 6 unlocked."
     }
    ],
    "weapons": [
@@ -11310,56 +11310,56 @@ export const characters = [
      "weapons": [
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "Furina's signature weapon gives her many stats that maximize her personal damage."
     },
     {
      "label": "Uraku Misugiri",
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "If Furina's energy recharge requirements are already met."
     },
     {
      "label": "Primordial Jade Cutter",
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "Primordial Jade Cutter is the next best option after her signature weapon and Uraku in terms of personal damage."
     },
     {
      "label": "Key of Khaj-Nisut",
      "weapons": [
       "Key of Khaj-Nisut"
      ],
-     "note": ""
+     "note": "Packs a huge amount of HP%, which is still highly beneficial for her personal damage."
     },
     {
      "label": "Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Favonius Sword is the ever-reliable solution to meet team energy recharge requirements."
     },
     {
      "label": "Serenity's Call",
      "weapons": [
       "Serenity's Call"
      ],
-     "note": ""
+     "note": "It is exceptionally good when the team has Moonsign: Ascendant Gleam, furina has high energy recharge requirements."
     },
     {
      "label": "Festering Desire",
      "weapons": [
       "Festering Desire"
      ],
-     "note": ""
+     "note": "Its combination of Skill buffs and energy recharge make it quite formidable on Furina."
     },
     {
      "label": "Fleuve Cendre Ferryman",
      "weapons": [
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "It can be acquired for free through Fontaine's Fishing Association."
     },
     {
      "label": "Light of Foliar Incision",
@@ -11373,14 +11373,14 @@ export const characters = [
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "A cheap CRIT stat stick if you do not have the above options and are not willing to fish."
     },
     {
      "label": "Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "'s passive can only be maintained with high, continuous teamwide healing."
     }
    ],
    "source": {
@@ -11455,77 +11455,77 @@ export const characters = [
      "sets": [
       "Heart of Depth"
      ],
-     "note": ""
+     "note": "Four-piece Heart of Depth is one of Ayato's best sets."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "Four-piece Gladiator's Finale is another top contender."
     },
     {
      "label": "4pc Nymph's Dream",
      "sets": [
       "Nymph's Dream"
      ],
-     "note": ""
+     "note": "Four-piece Nymph's Dream is a great option, performing on par with four-piece Gladiator's Finale and four-piece Heart of Depth."
     },
     {
      "label": "4pc Echoes of an Offering",
      "sets": [
       "Echoes of an Offering"
      ],
-     "note": ""
+     "note": "Four-piece Echoes of an Offering's performance varies based on ping."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: Hydro damage Bonus, normal Attack damage Bonus, attack, Energy Recharge, Scroll of the Hero of Cinder City*."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is his best option when paired with Furina."
     },
     {
      "label": "4pc Blizzard Strayer",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Four-piece Blizzard Strayer is a good option against freezable enemies."
     },
     {
      "label": "4pc Thundering Fury",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "Four-piece Thundering Fury is an option in Electro-Charged teams with 2 Electro characters."
     },
     {
      "label": "4pc Night of the Sky's Unveiling",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Four-piece Night of the Sky's Unveiling is a great option when 2 Nod-Krai characters are on the team."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Four-piece Unfinished Reverie is a strong option in Burgeon and Burnvape teams."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece Emblem of Severed Fate is recommended for Ayato if he is the only Hydro character and he serves as."
     }
    ],
    "weapons": [
@@ -11535,14 +11535,14 @@ export const characters = [
       "Haran Geppaku Futsu",
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "They provide a crit rate secondary stats and solid, practically unconditional stats from their passives."
     },
     {
      "label": "5★ Mistsplitter Reforged",
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "Ayato can struggle to maintain maximum stacks in his typical rotations."
     },
     {
      "label": "5★ Uraku Misugiri, Light of Foliar Incision",
@@ -11557,7 +11557,7 @@ export const characters = [
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "Has good performance in Xilonen teams."
     },
     {
      "label": "5★ Absolution, Splendor of Tranquil Waters, Summit Shaper, Azurelight",
@@ -11567,77 +11567,77 @@ export const characters = [
       "Summit Shaper",
       "Azurelight"
      ],
-     "note": ""
+     "note": "Note that Summit Shaper's performance drops when unshielded or when paired with Bennett."
     },
     {
      "label": "4★ Calamity of Eshu",
      "weapons": [
       "Calamity of Eshu"
      ],
-     "note": ""
+     "note": "Unfortunately, such teams are scarce, but notably, ayato can make use of this weapon when paired with Thoma in Burgeon."
     },
     {
      "label": "4★ The Black Sword",
      "weapons": [
       "The Black Sword"
      ],
-     "note": ""
+     "note": "It provides a valuable crit rate secondary stat and a Normal Attack damage Bonus."
     },
     {
      "label": "5★ Skyward Blade",
      "weapons": [
       "Skyward Blade"
      ],
-     "note": ""
+     "note": "Helps meet Ayato's energy recharge requirements and performs roughly on par with refinement 1 Black Sword."
     },
     {
      "label": "4★ Sturdy Bone",
      "weapons": [
       "Sturdy Bone"
      ],
-     "note": ""
+     "note": "Has impressive performance rivaling some 5-stars even at refinement 1 when paired with Bennett, damage buffs, and RES Shred."
     },
     {
      "label": "4★ Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "4★ Finale of the Deep is a good option for Ayato only if he can consistently clear the Bond of."
     },
     {
      "label": "4★ Kagotsurube Isshin",
      "weapons": [
       "Kagotsurube Isshin"
      ],
-     "note": ""
+     "note": "It provides ATK stats and not much else."
     },
     {
      "label": "3★ Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "Refinement 5 Harbinger of Dawn is a strong option only if you can keep Ayato above 90% Max HP."
     },
     {
      "label": "4★ Lion's Roar",
      "weapons": [
       "Lion's Roar"
      ],
-     "note": ""
+     "note": "In Electro-Charged teams only, lion's Roar is a strong 4-star option for Ayato."
     },
     {
      "label": "4★ Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "4★ Xiphos' Moonlight is a good option in Nilou Bloom teams, providing Ayato with elemental mastery and energy recharge."
     },
     {
      "label": "4★ Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "4★ Favonius Sword is not a good option for Ayato's own personal damage."
     },
     {
      "label": "4★ Amenoma Kageuchi",
@@ -11795,21 +11795,21 @@ export const characters = [
      "sets": [
       "Obsidian Codex"
      ],
-     "note": ""
+     "note": "Easily Mualani's Best-in-Slot and highly recommended to farm for her."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Worse than four-piece Obsidian and only viable in Mualani's Burnvape teams."
     },
     {
      "label": "4pc Heart of Depth",
      "sets": [
       "Heart of Depth"
      ],
-     "note": ""
+     "note": "Mualani can make use of both the Hydro and Normal Attack damage Bonuses from four-piece Heart of Depth."
     }
    ],
    "weapons": [
@@ -11818,7 +11818,7 @@ export const characters = [
      "weapons": [
       "Sacrificial Jade"
      ],
-     "note": ""
+     "note": "Offers crit rate, HP%, and elemental mastery, all stats Mualani appreciates."
     },
     {
      "label": "5★ A Thousand Floating Dreams, Sunny Morning Sleep-In, Starcaller's Watch",
@@ -11827,35 +11827,35 @@ export const characters = [
       "Sunny Morning Sleep-In",
       "Starcaller's Watch"
      ],
-     "note": ""
+     "note": "Decent elemental mastery stat sticks for Mualani if you happen to have them available."
     },
     {
      "label": "5★ Tome of the Eternal Flow",
      "weapons": [
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "Tome offers plenty of CRIT damage and some HP% from its passive, both of which Mualani appreciates."
     },
     {
      "label": "4★ The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "Mualani's best accessible 4-star option."
     },
     {
      "label": "4★ Ring of Yaxche",
      "weapons": [
       "Ring of Yaxche"
      ],
-     "note": ""
+     "note": "It performs similarly to the Widsith, but without the risk-reward of the Widsith's RNG passive."
     },
     {
      "label": "4★ Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Since Ring of Yaxche is craftable, there is no real reason to use Prototype Amber as more than a placeholder."
     }
    ],
    "source": {
@@ -11929,7 +11929,7 @@ export const characters = [
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Marechaussee's Charged Attack damage and hefty crit rate make it Neuvillette's best pick by a sizable margin."
     },
     {
      "label": "4pc Heart of Depth, 4pc Night of the Sky's Unveiling",
@@ -11937,7 +11937,7 @@ export const characters = [
       "Heart of Depth",
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Four-piece Heart of Depth provides Hydro damage and Charged Attack damage, but is worse than Marechaussee."
     },
     {
      "label": "Other 4pc Sets",
@@ -11945,7 +11945,7 @@ export const characters = [
       "Wanderer's Troupe",
       "Nymph's Dream"
      ],
-     "note": ""
+     "note": "Retracing Bolide, wanderer's Troupe, Nymph's Dream."
     }
    ],
    "weapons": [
@@ -11954,14 +11954,14 @@ export const characters = [
      "weapons": [
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "Neuvillette's signature weapon and his best pick."
     },
     {
      "label": "Sacrificial Jade",
      "weapons": [
       "Sacrificial Jade"
      ],
-     "note": ""
+     "note": "Obtained from the Battle Pass, it is Neuvillette's second-best weapon."
     },
     {
      "label": "Recommended 5-Star Options",
@@ -11969,21 +11969,21 @@ export const characters = [
       "Reliquary of Truth",
       "Cashflow Supervision"
      ],
-     "note": ""
+     "note": "Surf's Up, nocturne's Curtain Call, Reliquary of Truth, Lost Prayer to the Sacred Winds, Cashflow Supervision."
     },
     {
      "label": "Ash-Graven Drinking Horn",
      "weapons": [
       "Ash-Graven Drinking Horn"
      ],
-     "note": ""
+     "note": "An event weapon from Version 5.0."
     },
     {
      "label": "Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Provides plenty of HP% and heals, and is Neuvillette's best free weapon at moderate or high energy recharge requirements."
     },
     {
      "label": "Other 5-Star Options",
@@ -11991,7 +11991,7 @@ export const characters = [
       "Everlasting Moonglow",
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "Jadefall Splendor, everlasting Moonglow, Kagura's Verity."
     }
    ],
    "source": {
@@ -12066,28 +12066,28 @@ export const characters = [
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Four-piece FoPL can be considered in teams where Nilou triggers a high portion of Blooms."
     },
     {
      "label": "4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Four-piece SMS is Nilou's default set in Lunar-Bloom teams if her teammates prefer other sets."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Nilou can hold four-piece Instructor if another character is holding four-piece SMS."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Nilou can hold four-piece Deepwood Memories to shred enemy Dendro RES if her teammates prefer other support sets."
     }
    ],
    "weapons": [
@@ -12097,7 +12097,7 @@ export const characters = [
       "Primordial Jade Cutter",
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "Freedom-Sworn, primordial Jade Cutter, Splendor of Tranquil Waters."
     },
     {
      "label": "4★",
@@ -12105,7 +12105,7 @@ export const characters = [
       "Iron Sting",
       "Toukabou Shigure"
      ],
-     "note": ""
+     "note": "Emberwell, iron Sting, Toukabou ShigureThese free 4-star Swords are decent options thanks to their elemental mastery secondary stats."
     }
    ],
    "source": {
@@ -12179,35 +12179,35 @@ export const characters = [
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Recommended for on the field builds."
     },
     {
      "label": "4pc Tenacity of the Millelith (TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Depending on how much the team benefits from its attack buff."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "She can also benefit from the two-piece Energy regen in teams with Nightsoul characters."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "If no one else holds it already."
     },
     {
      "label": "4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "In teams with Nod-Krai units, kokomi can equip this set to provide a team elemental mastery buff."
     }
    ],
    "weapons": [
@@ -12216,35 +12216,35 @@ export const characters = [
      "weapons": [
       "Everlasting Moonglow"
      ],
-     "note": ""
+     "note": "Kokomi's signature weapon boosts her healing and personal damage while also reducing energy recharge requirements as an on the field."
     },
     {
      "label": "5★ Jadefall's Splendor",
      "weapons": [
       "Jadefall's Splendor"
      ],
-     "note": ""
+     "note": "A very small damage gain over Prototype Amber when energy recharge needs are low."
     },
     {
      "label": "4★ Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Kokomi's go-to weapon in most scenarios, providing the best healing output along with competitive damage and powerful Energy regen."
     },
     {
      "label": "4★ Ash-Graven Drinking Horn",
      "weapons": [
       "Ash-Graven Drinking Horn"
      ],
-     "note": ""
+     "note": "This event weapon provides more damage than Prototype Amber when energy recharge needs are low."
     },
     {
      "label": "4★ Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "A potent option when paired with Electro units, granting teamwide Hydro and Electro damage buffs."
     },
     {
      "label": "3★ Thrilling Tales of Dragon Slayers (TTDS)",
@@ -12258,21 +12258,21 @@ export const characters = [
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Kokomi normally cannot trigger this weapon's passive."
     },
     {
      "label": "4★ Sacrificial Fragments",
      "weapons": [
       "Sacrificial Fragments"
      ],
-     "note": ""
+     "note": "Basically an on-demand jellyfish repositioner."
     },
     {
      "label": "5★ A Thousand Floating Dreams",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Offers a small elemental mastery buff in Hyperbloom and Burgeon teams."
     }
    ],
    "source": {
@@ -12347,42 +12347,42 @@ export const characters = [
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "This set deals unconditional Physical damage, due to Sigewinne's strong healing."
     },
     {
      "label": "4pc Song of Days Past",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "This set is competitive with four-piece Clam in single-target and in teams with large amounts of damage and/or CRIT buffs."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece Emblem is the best for Sigewinne's personal damage, which mostly comes from her high-cost Burst."
     },
     {
      "label": "4pc Tenacity of the Millelith",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Sigewinne can keep four-piece Tenacity's passive active for 8-10s per use of her Skill at constellation 0."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "This set provides the same buff as four-piece Tenacity."
     },
     {
      "label": "4pc Fragment of Harmonic Whimsy",
      "sets": [
       "Fragment of Harmonic Whimsy"
      ],
-     "note": ""
+     "note": "Sigewinne's Bond of Life from Sourcewater Droplets allows her to utilize this set."
     }
    ],
    "weapons": [
@@ -12391,35 +12391,35 @@ export const characters = [
      "weapons": [
       "Silvershower Heartstrings"
      ],
-     "note": ""
+     "note": "Sigewinne's signature weapon and one of her best options."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "One of Sigewinne's best options if the Sigewinne uses her Burst and the team can utilize the weapon's buffs."
     },
     {
      "label": "Aqua Simulacra",
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "The CRIT damage, damage Bonus, and HP% from this Bow are all useful for Sigewinne."
     },
     {
      "label": "Recurve Bow",
      "weapons": [
       "Recurve Bow"
      ],
-     "note": ""
+     "note": "The HP% secondary stat is very useful for Sigewinne's damage and buff, even though the passive is useless."
     },
     {
      "label": "Sacrificial Bow",
      "weapons": [
       "Sacrificial Bow"
      ],
-     "note": ""
+     "note": "'s Skill cooldown reset can come in handy for teams that want increased Hydro application or more procs of Sigewinne's."
     }
    ],
    "source": {
@@ -12497,14 +12497,14 @@ export const characters = [
      "sets": [
       "Nymph's Dream"
      ],
-     "note": ""
+     "note": "Childe's new best pick artifact set."
     },
     {
      "label": "4pc Heart of Depth",
      "sets": [
       "Heart of Depth"
      ],
-     "note": ""
+     "note": "Four-piece HoD focuses damage into Childe's Normal and Charged Attacks."
     },
     {
      "label": "2pc Mixed Sets »Any combination of 2pc HoD, ND, 18% ATK, Wanderer's Troupe",
@@ -12520,98 +12520,98 @@ export const characters = [
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "- The current strongest option for Burst-focused builds."
     },
     {
      "label": "Hunter's Path",
      "weapons": [
       "Hunter's Path"
      ],
-     "note": ""
+     "note": "- Low base attack makes this bow perform worse without ATK buffs."
     },
     {
      "label": "Polar Star",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "- The strongest option for Childe if you can prestack the bow."
     },
     {
      "label": "Skyward Harp",
      "weapons": [
       "Skyward Harp"
      ],
-     "note": ""
+     "note": "- Despite being around the longest, is still comparable to all other 5* CRIT."
     },
     {
      "label": "Thundering Pulse",
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "- Strong for Burst-focused builds."
     },
     {
      "label": "The First Great Magic",
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "- Within 10% less damage than Polar Star, childe's best pick."
     },
     {
      "label": "Amos' Bow",
      "weapons": [
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "- Stronger than every 4* Bow except for Viridescent Hunt."
     },
     {
      "label": "Mouun's Moon",
      "weapons": [
       "Mouun's Moon"
      ],
-     "note": ""
+     "note": "- Weapon banner exclusive."
     },
     {
      "label": "Rust",
      "weapons": [
       "Rust"
      ],
-     "note": ""
+     "note": "- Looks good on Childe."
     },
     {
      "label": "The Stringless",
      "weapons": [
       "The Stringless"
      ],
-     "note": ""
+     "note": "- Very strong for Childe's Burst."
     },
     {
      "label": "Hamayumi",
      "weapons": [
       "Hamayumi"
      ],
-     "note": ""
+     "note": "- It is not possible to achieve the full passive, as using Childe's Elemental Bur."
     },
     {
      "label": "King's Squire",
      "weapons": [
       "King's Squire"
      ],
-     "note": ""
+     "note": "- The strongest craftable weapon for Childe if you can vaporize his burst an."
     },
     {
      "label": "Prototype Crescent",
      "weapons": [
       "Prototype Crescent"
      ],
-     "note": ""
+     "note": "- Strongest craftable when passive is utilized."
     },
     {
      "label": "Song of Stillness",
      "weapons": [
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "- Not recommended in teams with Bennett as the only healing."
     }
    ],
    "source": {
@@ -12686,21 +12686,21 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Four-piece TotM is Vodyanitsa's best support set in ATK-scaling teams."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is a good alternative for four-piece TotM if another teammate already holds it."
     },
     {
      "label": "4pc Archaic Petra (AP)",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "In teams with at least one Geo unit."
     },
     {
      "label": "4pc Ocean-Hued Clam (OHC)",
@@ -12723,35 +12723,35 @@ export const characters = [
      "weapons": [
       "Hymn of the Maelstrom"
      ],
-     "note": ""
+     "note": "It buffs her HP and the on-fielder's ATK."
     },
     {
      "label": "3★ Thrilling Tales of Dragon Slayers (TTDS)",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "TTDS is the default F2P option for teams with an ATK-scaling on the field unit."
     },
     {
      "label": "4★ Prototype Amber",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Vodyanitsa uses Prototype Amber when a higher A4 team buff outweighs using TTDS on a single low-impact ATK-scaling teammate."
     },
     {
      "label": "4★ Sacrificial Jade",
      "weapons": [
       "Sacrificial Jade"
      ],
-     "note": ""
+     "note": "In teams where TTDS is not applicable, sacrificial Jade at high refinements is worthwhile to run over other options."
     },
     {
      "label": "4★ Ash-Graven Drinking Horn",
      "weapons": [
       "Ash-Graven Drinking Horn"
      ],
-     "note": ""
+     "note": "It is worth using for free extra damage in teams where Prototype Amber's passive is not useful."
     },
     {
      "label": "5★ Everlasting Moonglow, Jadefall's Splendor",
@@ -12759,14 +12759,14 @@ export const characters = [
       "Everlasting Moonglow",
       "Jadefall's Splendor"
      ],
-     "note": ""
+     "note": "These 5-star stat sticks grant slightly more HP% than Prototype Amber but without other utility."
     },
     {
      "label": "4★ Waveriding Whirl",
      "weapons": [
       "Waveriding Whirl"
      ],
-     "note": ""
+     "note": "At high refinements and in Hydro teams."
     }
    ],
    "source": {
@@ -12841,21 +12841,21 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "By far, xingqiu's Best-in-Slot artifact set that provides everything he needs."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Xingqiu's preferred set when he is the on-fielder in teams with Furina."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Two-piece Set Bonuses: EoSF, scroll, Noblesse Oblige, Hydro damage, attack."
     }
    ],
    "weapons": [
@@ -12869,63 +12869,63 @@ export const characters = [
       "Azurelight",
       "Absolution"
      ],
-     "note": ""
+     "note": "Mistsplitter Reforged, haran Geppaku Futsu, Light of Foliar Incision, Splendor of Tranquil Waters, Uraku Misugiri, Azurelight, Absolution."
     },
     {
      "label": "4★",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "With a crit rate secondary stat and buffs to his Skill and Burst."
     },
     {
      "label": "4★",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "One of Xingqiu's best 4-star weapon choices."
     },
     {
      "label": "4★",
      "weapons": [
       "Sacrificial Sword"
      ],
-     "note": ""
+     "note": "At refinement 1 and refinement 2, sacrificial Sword is mainly an energy recharge% stat stick."
     },
     {
      "label": "4★",
      "weapons": [
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "A great F2P choice that provides plenty of energy recharge% and some crit rate to Xingqiu's Skill."
     },
     {
      "label": "4★",
      "weapons": [
       "Festering Desire"
      ],
-     "note": ""
+     "note": "A good F2P option but from a time-limited event."
     },
     {
      "label": "4★",
      "weapons": [
       "Amenoma Kageuchi"
      ],
-     "note": ""
+     "note": "A solid choice if you don't have the other options."
     },
     {
      "label": "4★",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "Provides an abundance of ATK and is a good F2P weapon at low energy recharge requirements."
     },
     {
      "label": "4★ Kagotsurube Isshin",
      "weapons": [
       "Kagotsurube Isshin"
      ],
-     "note": ""
+     "note": "A good F2P option for on the field or swap playstyles at low Energy needs."
     }
    ],
    "source": {
@@ -13000,21 +13000,21 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Hands-down her best set."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Yelan's preferred set when she is the on-fielder in teams with Furina."
     },
     {
      "label": "4pc Nymph's Dream",
      "sets": [
       "Nymph's Dream"
      ],
-     "note": ""
+     "note": "Its two-piece effect can also be used in a mixed combination with other two-piece sets."
     },
     {
      "label": "2pc + 2pc Mixed Sets»«2pc Set Bonuses: EoSF, Scroll, Noblesse Oblige",
@@ -13030,21 +13030,21 @@ export const characters = [
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "Yelan's strongest option for personal damage."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "This weapon trades Yelan's personal damage for an elemental mastery and attack buf."
     },
     {
      "label": "Favonius Warbow",
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Yelan's general strongest free option (players can get one copy of."
     },
     {
      "label": "5-Star CRIT Bows & Silvershower Heartstrings",
@@ -13055,49 +13055,49 @@ export const characters = [
       "Thundering Pulse",
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "5-Star CRIT Bows: Hunter's Path , astral Vulture's Crimson Plumage , Polar Star , Skyward Harp , Thundering Pulse."
     },
     {
      "label": "Slingshot",
      "weapons": [
       "Slingshot"
      ],
-     "note": ""
+     "note": "A strong free option for Yelan's personal damage that can compete with th."
     },
     {
      "label": "Mouun's Moon",
      "weapons": [
       "Mouun's Moon"
      ],
-     "note": ""
+     "note": "This weapon competes with Slingshot at refinement 3 and surpasses it at refinement 5."
     },
     {
      "label": "The Stringless",
      "weapons": [
       "The Stringless"
      ],
-     "note": ""
+     "note": "At refinement 5, stringless is a sidegrade to Slingshot."
     },
     {
      "label": "Recurve Bow (3★)",
      "weapons": [
       "Recurve Bow"
      ],
-     "note": ""
+     "note": "Another good free option at low energy recharge requirements."
     },
     {
      "label": "Fading Twilight",
      "weapons": [
       "Fading Twilight"
      ],
-     "note": ""
+     "note": "Performs slightly better than Slingshot in high energy recharge requirements."
     },
     {
      "label": "Sacrificial Bow",
      "weapons": [
       "Sacrificial Bow"
      ],
-     "note": ""
+     "note": "An alternative to Favonius Warbow in terms of Energy but worse than i."
     }
    ],
    "source": {
@@ -13173,28 +13173,28 @@ export const characters = [
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Buffs all of Amber's Pyro attacks and reactions."
     },
     {
      "label": "4pc Desert Pavilion Chronicle",
      "sets": [
       "Desert Pavilion Chronicle"
      ],
-     "note": ""
+     "note": "Despite its unutilized two-piece effect, this set performs equal to four-piece CW for a Melt Charged Shot playstyle."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Provides stronger buffs than two-piece combinations for Bunny Bomber."
     },
     {
      "label": "2pc combinations of Crimson Witch of Flames (CW), Marechaussee Hunter (MH), +80 EM, and +18% ATK sets",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Generally, the two-piece combination of CW and +80 elemental mastery is stronger for Bunny Bomber playstyles."
     }
    ],
    "weapons": [
@@ -13203,14 +13203,14 @@ export const characters = [
      "weapons": [
       "Astral Vulture's Crimson Plumage"
      ],
-     "note": ""
+     "note": "Amber's Best-in-Slot, provides a hefty Charged Attack damage buff."
     },
     {
      "label": "5★ The First Great Magic",
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "Very synergic passive and CRIT damage secondary stat."
     },
     {
      "label": "5★ Aqua Simulacra, Amos' Bow",
@@ -13218,28 +13218,28 @@ export const characters = [
       "Aqua Simulacra",
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "Good all-around options with similar power levels."
     },
     {
      "label": "5★ Thundering Pulse",
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "CRIT damage and attack stat stick."
     },
     {
      "label": "4★ Hamayumi",
      "weapons": [
       "Hamayumi"
      ],
-     "note": ""
+     "note": "Decent for Charged Shot playstyle, but falls off if Amber needs to Burst."
     },
     {
      "label": "3★ Sharpshooter's Oath",
      "weapons": [
       "Sharpshooter's Oath"
      ],
-     "note": ""
+     "note": "Offers a potent damage bonus to weak spot hits."
     },
     {
      "label": "4★ Prototype Crescent, Song of Stillness",
@@ -13247,35 +13247,35 @@ export const characters = [
       "Prototype Crescent",
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "Prototype Crescent is a potent attack stat stick with its passive."
     },
     {
      "label": "4★ Ibis Piercer",
      "weapons": [
       "Ibis Piercer"
      ],
-     "note": ""
+     "note": "Free Event weapon that offers both attack and elemental mastery."
     },
     {
      "label": "4★ Blackcliff Warbow",
      "weapons": [
       "Blackcliff Warbow"
      ],
-     "note": ""
+     "note": "Only worth using if options above are unavailable."
     },
     {
      "label": "5★ Astral Vulture's Crimson Plumage",
      "weapons": [
       "Astral Vulture's Crimson Plumage"
      ],
-     "note": ""
+     "note": "Amber's Best-in-Slot, provides a hefty Charged Attack damage buff."
     },
     {
      "label": "5★ The First Great Magic",
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "Very synergic passive and CRIT damage secondary stat."
     },
     {
      "label": "5★ Hunter's Path, Aqua Simulacra, Amos' Bow",
@@ -13284,7 +13284,7 @@ export const characters = [
       "Aqua Simulacra",
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "Good all-around options with similar power levels."
     },
     {
      "label": "5★ Thundering Pulse, Skyward Harp, Polar Star",
@@ -13293,21 +13293,21 @@ export const characters = [
       "Skyward Harp",
       "Polar Star"
      ],
-     "note": ""
+     "note": "CRIT and attack stat sticks."
     },
     {
      "label": "3★ Slingshot",
      "weapons": [
       "Slingshot"
      ],
-     "note": ""
+     "note": "Surprisingly strong close-range 3-star option."
     },
     {
      "label": "4★ Hamayumi",
      "weapons": [
       "Hamayumi"
      ],
-     "note": ""
+     "note": "Decent for Charged Shot playstyle, but falls off if Amber needs to Burst."
     },
     {
      "label": "4★ Prototype Crescent, Song of Stillness",
@@ -13315,21 +13315,21 @@ export const characters = [
       "Prototype Crescent",
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "Prototype Crescent is a potent attack stat stick with its passive."
     },
     {
      "label": "4★ Ibis Piercer",
      "weapons": [
       "Ibis Piercer"
      ],
-     "note": ""
+     "note": "Free Event weapon that offers both attack and elemental mastery."
     },
     {
      "label": "4★ Blackcliff Warbow",
      "weapons": [
       "Blackcliff Warbow"
      ],
-     "note": ""
+     "note": "Only worth using if options above are unavailable."
     },
     {
      "label": "5★ Polar Star, The First Great Magic",
@@ -13337,7 +13337,7 @@ export const characters = [
       "Polar Star",
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "These weapons have similar performance with a very synergic passive and a CRIT secondary stat."
     },
     {
      "label": "5★ Aqua Simulacra, Hunter's Path",
@@ -13345,35 +13345,35 @@ export const characters = [
       "Aqua Simulacra",
       "Hunter's Path"
      ],
-     "note": ""
+     "note": "Good all-around options with similar power levels."
     },
     {
      "label": "5★ Skyward Harp",
      "weapons": [
       "Skyward Harp"
      ],
-     "note": ""
+     "note": "5★ Skyward Harp is high in both CRIT and base attack, making it a decent 5-star stat stick."
     },
     {
      "label": "5★ Astral Vulture's Crimson Plumage",
      "weapons": [
       "Astral Vulture's Crimson Plumage"
      ],
-     "note": ""
+     "note": "CRIT damage stat stick."
     },
     {
      "label": "5★ Amos' Bow",
      "weapons": [
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "Note that at 0 stacks, amos' Bow loses to every 5-star option in this list."
     },
     {
      "label": "5★ Thundering Pulse",
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "CRIT damage and attack stat stick."
     },
     {
      "label": "4★ Prototype Crescent, Song of Stillness",
@@ -13381,7 +13381,7 @@ export const characters = [
       "Prototype Crescent",
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "Prototype Crescent is a potent attack stat stick with its passive."
     }
    ],
    "source": {
@@ -13457,35 +13457,35 @@ export const characters = [
      "sets": [
       "Fragment of Harmonic Whimsy"
      ],
-     "note": ""
+     "note": "Arlecchino's general Best-in-Slot set grants damage Bonus according to Bond of Life."
     },
     {
      "label": "4pc Night of the Sky's Unveiling (NotSU)",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Four-piece NotSU performs just slightly behind four-piece FHW for Arlecchino's personal output in Ascendant Gleam teams."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "This set is strictly limited to use in Burning teams, wherein it performs similarly to four-piece Whimsy."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "Arlecchino's second-best set after four-piece FHW in general, providing an unconditional buff to Normal Attacks, her main source of damage."
     },
     {
      "label": "4pc Echoes of an Offering",
      "sets": [
       "Echoes of an Offering"
      ],
-     "note": ""
+     "note": "This set provides a strong Base damage Bonus to Normal Attacks, but it requires low ping to be consistent."
     },
     {
      "label": "4pc Desert Pavilion Chronicle",
@@ -13499,35 +13499,35 @@ export const characters = [
      "sets": [
       "Retracing Bolide"
      ],
-     "note": ""
+     "note": "A good option that gives a Normal Attack damage Bonus when shielded."
     },
     {
      "label": "4pc Shimenawa's Reminiscence",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "This set gives a large damage Bonus to Arlecchino's Normal Attacks in exchange for some Energy."
     },
     {
      "label": "4pc Crimson Witch of Flames",
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "This Pyro damage-centered set is generally comparable to two-piece mixed sets."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "An alternative to four-piece Crimson Witch in Vaporize teams."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee does not outperform four-piece Fragment even in Furina teams."
     }
    ],
    "weapons": [
@@ -13536,7 +13536,7 @@ export const characters = [
      "weapons": [
       "Fractured Halo"
      ],
-     "note": ""
+     "note": "Arlecchino's best stat stick weapon."
     },
     {
      "label": "5★",
@@ -13545,7 +13545,7 @@ export const characters = [
       "Bloodsoaked Ruins",
       "Disaster and Remorse"
      ],
-     "note": ""
+     "note": "Calamity Queller, vortex Vanquisher, Bloodsoaked Ruins, Disaster and RemorseThese 5-star stat sticks have similar performance to low-refinement Battle Pass Polearms."
     }
    ],
    "source": {
@@ -13621,77 +13621,77 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece Noblesse Oblige is a great addition to Bennett's buffing capabilities since it provides a teamwide attack buff."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll has comparable buffing to four-piece NO on ATK-scaling damage dealers."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor can be optimal in teams where Elemental Mastery is important for reaction-based damage units."
     },
     {
      "label": "4pc Thundering Fury (TF)",
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "Four-piece Thundering Fury is used in Bennett's on the field damage playstyle if he is played with off the field."
     },
     {
      "label": "4pc Crimson Witch of Flames (CW)",
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Four-piece Crimson Witch is a great set for an on the field damage build in Vaporize and Melt teams."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is another good set for Bennett's on the field damage build in teams with Furina."
     },
     {
      "label": "4pc Long Night's Oath (LNO)",
      "sets": [
       "Long Night's Oath"
      ],
-     "note": ""
+     "note": "A niche set used for Bennett's special Plunging playstyles enabled by Xianyun."
     },
     {
      "label": "4pc Flower of Paradise Lost",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "These sets should only be used in Burgeon teams where Bennett is the on the field Burgeon trigger."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Can be used in his other Vape / Melt teams thanks to its useful elemental mastery and attack buff."
     },
     {
      "label": "4pc The Exile",
      "sets": [
       "The Exile"
      ],
-     "note": ""
+     "note": "Four-piece Exile is a useful support option for newer players."
     },
     {
      "label": "4pc Maiden Beloved",
      "sets": [
       "Maiden Beloved"
      ],
-     "note": ""
+     "note": "Bennett already heals enough without this set, so it is generally not recommended to run four-piece Maiden Beloved."
     }
    ],
    "weapons": [
@@ -13700,98 +13700,98 @@ export const characters = [
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "674This Sword shares the highest base attack among Swords in the game, which maximizes Bennett's potential ATK buff."
     },
     {
      "label": "5★ Azurelight",
      "weapons": [
       "Azurelight"
      ],
-     "note": ""
+     "note": "674Azurelight shares the same base attack with Mistsplitter but gives crit rate as the secondary stat instead."
     },
     {
      "label": "5★ Absolution",
      "weapons": [
       "Absolution"
      ],
-     "note": ""
+     "note": "674Absolution also has the same base attack and 44.1% CRIT damage secondary stat as Mistsplitter Reforged."
     },
     {
      "label": "5★ Aquila Favonia",
      "weapons": [
       "Aquila Favonia"
      ],
-     "note": ""
+     "note": "674Aquila Favonia shares the same 674 base attack."
     },
     {
      "label": "5★ Skyward Blade",
      "weapons": [
       "Skyward Blade"
      ],
-     "note": ""
+     "note": "608Skyward Blade is a great option when Bennett's energy recharge needs are high because of its high base attack and."
     },
     {
      "label": "5★ Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "608Freedom-Sworn's buffs cannot be triggered in Bennett's teams where he does not trigger two reactions in a typical rotation."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Freedom-Sworn is particularly good for Bennett when he triggers high amounts of reactions."
     },
     {
      "label": "5★ Peak Patrol Song",
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "542Do 2 Normal Attacks on Bennett to trigger the weapon's passive."
     },
     {
      "label": "Peak Patrol Song",
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "Peak Patrol Song is a potent support weapon on Bennett with a teamwide damage Bonus buff that."
     },
     {
      "label": "4★ The Alley Flash",
      "weapons": [
       "The Alley Flash"
      ],
-     "note": ""
+     "note": "620The Alley Flash is the 4-star Sword with the highest base attack in the game."
     },
     {
      "label": "4★ Sapwood Blade",
      "weapons": [
       "Sapwood Blade"
      ],
-     "note": ""
+     "note": "565Bennett's Best-in-Slot free option."
     },
     {
      "label": "4★ Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "454Favonius Sword can be Bennett's best option when his team has incredibly high energy recharge requirements."
     },
     {
      "label": "5★ Haran Geppaku Futsu",
      "weapons": [
       "Haran Geppaku Futsu"
      ],
-     "note": ""
+     "note": "608Haran Geppaku Futsu can provide a substantial boost to Bennett's personal damage in an invested support or damage build thanks."
     },
     {
      "label": "5★ Summit Shaper",
      "weapons": [
       "Summit Shaper"
      ],
-     "note": ""
+     "note": "608A high base attack stat stick with a decent attack secondary stat that helps with Bennett's damage output."
     },
     {
      "label": "Other 5-star CRIT Swords with 542 Base ATK",
@@ -13799,28 +13799,28 @@ export const characters = [
       "Light of Foliar Incision",
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "542Uraku Misugiri, light of Foliar Incision, Splendor of Tranquil Waters."
     },
     {
      "label": "Splendor of Tranquil Waters",
      "weapons": [
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "Requires Furina for reliable passive activation, and it perfor."
     },
     {
      "label": "5★ Key of Khaj-Nisut",
      "weapons": [
       "Key of Khaj-Nisut"
      ],
-     "note": ""
+     "note": "542Although the Key of Khaj-Nisut's base attack is lower than other Swords, the HP% secondary stats helps maximize Bennett's healing."
     },
     {
      "label": "4★ Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "565Finale of the Deep, a craftable Sword from Fontaine, has the same base attack as Sapwood Blade."
     },
     {
      "label": "4★ Calamity of Eshu, Sturdy Bone",
@@ -13828,35 +13828,35 @@ export const characters = [
       "Calamity of Eshu",
       "Sturdy Bone"
      ],
-     "note": ""
+     "note": "565Calamity of Eshu and Sturdy Bone are also high base attack stat stick 4-star options."
     },
     {
      "label": "4★ Prototype Rancour",
      "weapons": [
       "Prototype Rancour"
      ],
-     "note": ""
+     "note": "565Every player is given a Prototype Rancour at AR10."
     },
     {
      "label": "4★ Wolf-Fang",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "510Wolf-Fang is a good option for Bennett's on the field damage playstyle, especially with four-piece TF."
     },
     {
      "label": "4★ Fleuve Cendre Ferryman",
      "weapons": [
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "510A F2P choice that gives a lot of energy recharge to fulfill Bennett's Energy needs."
     },
     {
      "label": "4★ Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "510Xiphos' Moonlight, despite having a mid-low base attack."
     },
     {
      "label": "4★ Iron Sting, Toukabou Shigure",
@@ -13864,14 +13864,14 @@ export const characters = [
       "Iron Sting",
       "Toukabou Shigure"
      ],
-     "note": ""
+     "note": "510Other good options for an on the field reaction damage build with elemental mastery and damage Bonus stats."
     },
     {
      "label": "3★ Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "401A niche but great F2P option for the Plunging damage playstyle with Xianyun."
     }
    ],
    "source": {
@@ -13946,70 +13946,70 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece Noblesse Oblige lets Chevreuse further increase her teammates' damage with a partywide 20% ATK buff after using her Burst."
     },
     {
      "label": "4pc Song of Days Past",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "Four-piece Song of Days Past records the total healing granted over 6s."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Chevreuse is able to provide a 12% damage Bonus with four-piece Scroll."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "The best option for Chevreuse's personal damage, especially in teams with high energy recharge requirements."
     },
     {
      "label": "4pc Tenacity of the Millelith",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "'s two-piece effect increases Chevreuse's healing and helps her reach 40,000 Max HP."
     },
     {
      "label": "4pc Golden Troupe (C4+)",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "An option for constellation 4+ Chevreuse in teams where she uses all 3 Skill charges."
     },
     {
      "label": "4pc Crimson Witch of Flames (C4+)",
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Another alternative for constellation 4+ Chevreuse, offering unconditional Pyro damage Bonus after using her Skill."
     },
     {
      "label": "4pc Ocean-Hued Clam",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Four-piece Ocean-Hued Clam lets Chevreuse dish out some extra damage while prioritizing her healing."
     },
     {
      "label": "2pc Mixed Sets (Support)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: HP%, healing Bonus, Energy Recharge, Scroll of the Hero of Cinder City*."
     },
     {
      "label": "2pc Mixed Sets (Personal DPS)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: attack, pyro damage Bonus, Elemental Burst damage Bonus, Elemental Skill damage Bonus, Energy Recharge."
     }
    ],
    "weapons": [
@@ -14018,14 +14018,14 @@ export const characters = [
      "weapons": [
       "Symphonist of Scents"
      ],
-     "note": ""
+     "note": "Provides CRIT damage and attack to Chevreuse while also offering an attack buff to teammates healed by her."
     },
     {
      "label": "4★",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Dialogues of the Desert SagesAn Event-exclusive weapon that provides both Energy and more HP% than Rightful Reward."
     },
     {
      "label": "Other ER Polearms",
@@ -14034,7 +14034,7 @@ export const characters = [
       "Prototype Starglitter",
       "Tamayuratei no Ohanashi"
      ],
-     "note": ""
+     "note": "5 Engulfing Lightning, skyward Spine."
     },
     {
      "label": "CRIT Polearms",
@@ -14043,7 +14043,7 @@ export const characters = [
       "Crimson Moon's Semblance",
       "Lumidouce Elegy"
      ],
-     "note": ""
+     "note": "5 Staff of Homa, staff of the Scarlet Sands, Crimson Moon's Semblance, Lumidouce Elegy."
     }
    ],
    "source": {
@@ -14118,35 +14118,35 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Four-piece Tenacity of the Millelith is a good support set for teams that benefit from the attack buff."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll of the Hero of Cinder City is an alternative option to four-piece TotM in teams that would benefit."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor gives a 120 elemental mastery buff that is appreciated in reaction-based teams."
     },
     {
      "label": "4pc Silken Moon's Serenade",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Four-piece Silken Moon's Serenade provides an elemental mastery buff to teams with at least 1 Nod-Krai character."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Four-piece Deepwood Memories is an obligatory set for teams that deal significant Dendro damage."
     }
    ],
    "weapons": [
@@ -14155,21 +14155,21 @@ export const characters = [
      "weapons": [
       "Sacrificial Greatsword"
      ],
-     "note": ""
+     "note": "Allows Dehya to bypass her Elemental Skill's 20s cooldown restriction, especially at refinement 5."
     },
     {
      "label": "4★ Favonius Greatsword",
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "Allows Dehya to generate clear particles for her teammates, lowering their energy recharge requirements."
     },
     {
      "label": "4★ Makhaira Aquamarine",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "Gives Dehya some elemental mastery to improve her reaction damage while also providing a small teamwide Flat ATK buff."
     },
     {
      "label": "4★ Portable Power Saw, The Bell",
@@ -14251,21 +14251,21 @@ export const characters = [
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "This set is practically tailor-made for Diluc, and is ideal for Vaporize or Melt teams as it boosts Pyro-related reactions."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Less effective than CW."
     },
     {
      "label": "4pc Gladiator's Finale",
      "sets": [
       "Gladiator's Finale"
      ],
-     "note": ""
+     "note": "The increased damage obtained through the four-piece effect only applies to Normal Attacks and not Skill or Burst damage."
     }
    ],
    "weapons": [
@@ -14288,21 +14288,21 @@ export const characters = [
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "If you can keep up the stacks on its passive, serpent Spine is Diluc's best 4."
     },
     {
      "label": "Rainslasher",
      "weapons": [
       "Rainslasher"
      ],
-     "note": ""
+     "note": "Or Mailed FlowerEM Claymores with useful passives for Vape Diluc."
     },
     {
      "label": "Blackcliff Slasher",
      "weapons": [
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "A CRIT damage option if you have the Starglitter to spare."
     },
     {
      "label": "Luxurious Sea-Lord",
@@ -14385,56 +14385,56 @@ export const characters = [
      "sets": [
       "Celestial Gift"
      ],
-     "note": ""
+     "note": "Four-piece CG is typically Durin's best support-oriented artifact set for teammates who appreciate its Elemental damage buff."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece NO is Durin's default support set for ATK-scaling damage teammates."
     },
     {
      "label": "4pc Deepwood Memories (DM)",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Four-piece DM buffs team Dendro damage via its Dendro RES Shred."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is another option for PHEC teammates if another teammate can hold four-piece Celestial Gift."
     },
     {
      "label": "4pc Archaic Petra (AP)",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Four-piece AP is a niche set in teams with a PHEC damage unit and a Geo teammate."
     },
     {
      "label": "4pc Silken Moon's Serenade (SMS)",
      "sets": [
       "Silken Moon's Serenade"
      ],
-     "note": ""
+     "note": "Four-piece SMS can be used in teams with one or two Nod-Krai characters."
     },
     {
      "label": "4pc A Day Carved From Rising Winds (Rising Winds)",
      "sets": [
       "A Day Carved From Rising Winds"
      ],
-     "note": ""
+     "note": "Four-piece Rising Winds is Durin's best-in-slot artifact set to maximize his personal damage."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece NO also doubles as a damage option, though it is a fair bit behind four-piece Rising Winds."
     },
     {
      "label": "4pc Crimson Witch of Flames (CW), 4pc Gilded Dreams (GD), 4pc Flower of Paradise Lost (FoPL)",
@@ -14443,21 +14443,21 @@ export const characters = [
       "Gilded Dreams",
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "Four-piece CW is a solid set in Overvape teams."
     },
     {
      "label": "4pc Emblem of Severed Fate (ESF)",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece ESF is a solid generalist option, especially at high energy recharge requirements."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece MH is a solid choice in teams with Furina where Durin plays on the field."
     }
    ],
    "weapons": [
@@ -14466,70 +14466,70 @@ export const characters = [
      "weapons": [
       "Athame Artis"
      ],
-     "note": ""
+     "note": "Its crit rate secondary stat, burst damage, and attack buffs cater to his personal damage."
     },
     {
      "label": "5★ Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "5★ Freedom-Sworn is a great option to buff ATK-scaling Normal, charged, or Plunging Attack damage characters."
     },
     {
      "label": "4★ Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Helps the team meet their energy recharge requirements."
     },
     {
      "label": "4★ Xiphos' Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "Durin requires some elemental mastery investment to make its passive worthwhile, which complements teams where he triggers Burgeon or Overloaded."
     },
     {
      "label": "5★ Athame Artis",
      "weapons": [
       "Athame Artis"
      ],
-     "note": ""
+     "note": "Its crit rate secondary stat, burst damage, and attack buffs cater to his personal damage."
     },
     {
      "label": "4★ Wolf-Fang",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "At refinement 5, it competes with many 5-star options."
     },
     {
      "label": "4★ New Bough",
      "weapons": [
       "New Bough"
      ],
-     "note": ""
+     "note": "Durin can easily maintain its passive for full stacks on its attack and elemental mastery buff."
     },
     {
      "label": "4★ Moonweaver's Dawn",
      "weapons": [
       "Moonweaver's Dawn"
      ],
-     "note": ""
+     "note": "Refinement 1 Moonweaver's Dawn is Durin's best freely accessible Sword."
     },
     {
      "label": "4★ Lion's Roar",
      "weapons": [
       "Lion's Roar"
      ],
-     "note": ""
+     "note": "Refinement 5 Lion's Roar is a viable 4-star option."
     },
     {
      "label": "4★ Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "Refinement 5 Finale of the Deep is a competitive craftable Sword option in teams that enable its passive."
     }
    ],
    "source": {
@@ -14603,35 +14603,35 @@ export const characters = [
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Four-piece Crimson Witch of Flames is Gaming's best artifact set for Melt and Vaporize teams."
     },
     {
      "label": "4pc Long Night's Oath",
      "sets": [
       "Long Night's Oath"
      ],
-     "note": ""
+     "note": "Four-piece Long Night's Oath is a fine alternative to four-piece CW."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Gilded Dreams is a viable alternative in Vape and Melt teams if you already have a good set."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is a strong set for weapons without crit rate secondary stats."
     },
     {
      "label": "4pc Vermillion Hereafter",
      "sets": [
       "Vermillion Hereafter"
      ],
-     "note": ""
+     "note": "Four-piece Vermillion Hereafter provides a large amount of attack that stacks over time."
     }
    ],
    "weapons": [
@@ -14640,21 +14640,21 @@ export const characters = [
      "weapons": [
       "Gest of the Mighty Wolf"
      ],
-     "note": ""
+     "note": "This weapon gives Gaming damage that he greatly appreciates."
     },
     {
      "label": "4★ Fruitful Hook",
      "weapons": [
       "Fruitful Hook"
      ],
-     "note": ""
+     "note": "It scales well with refinements and is on par with an equally refined Serpent Spine past refinement 3+."
     },
     {
      "label": "4★ Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "An ATK buffer and a shielder are recommended to run with this weapon."
     },
     {
      "label": "5★ CRIT Claymores",
@@ -14664,14 +14664,14 @@ export const characters = [
       "Beacon of the Reed Sea",
       "A Thousand Blazing Suns"
      ],
-     "note": ""
+     "note": "Redhorn Stonethresher, A Teaspoon of Transcendence, verdict, Beacon of the Reed Sea, A Thousand Blazing Suns."
     },
     {
      "label": "4★ Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "This is an event-exclusive weapon released in Version 3.5."
     },
     {
      "label": "5★ ATK% Claymores",
@@ -14679,35 +14679,35 @@ export const characters = [
       "The Unforged",
       "Fang of the Mountain King"
      ],
-     "note": ""
+     "note": "Wolf's Gravestone, the Unforged, Fang of the Mountain King."
     },
     {
      "label": "Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "Can also buff the attack of Gaming's teammates."
     },
     {
      "label": "4★ Lithic Blade",
      "weapons": [
       "Lithic Blade"
      ],
-     "note": ""
+     "note": "It requires at least one other Liyue character on the team to be viable."
     },
     {
      "label": "4★ Blackcliff Slasher",
      "weapons": [
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "Performs on par with refinement 5 Blade of Atonement and does not need refinements."
     },
     {
      "label": "5★ Skyward Pride",
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "Performs on par with refinement 5 Blade of Atonement and gains a bit of value if Gaming has high energy."
     }
    ],
    "source": {
@@ -14781,21 +14781,21 @@ export const characters = [
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Very strong on Hu Tao as she is able to benefit from everything it provides and it scales well with."
     },
     {
      "label": "4pc Shimenawa's Reminiscence",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "That said, it does make some notable sacrifices in playability."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Generally, gilded Dreams performs slightly worse than 4CW."
     }
    ],
    "weapons": [
@@ -14804,7 +14804,7 @@ export const characters = [
      "weapons": [
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "Hu Tao's uncontested best pick."
     },
     {
      "label": "Staff of the Scarlet Sands",
@@ -14825,21 +14825,21 @@ export const characters = [
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Deathmatch is a strong and reliable option due to the healthy amount of CRIT Rat."
     },
     {
      "label": "Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "Has a strong passive and provides a substantial amount of elemental mastery, g."
     },
     {
      "label": "White Tassel",
      "weapons": [
       "White Tassel"
      ],
-     "note": ""
+     "note": "White Tassel is Hu Tao's de facto F2P weapon."
     }
    ],
    "source": {
@@ -14913,42 +14913,42 @@ export const characters = [
      "sets": [
       "A Day Carved From Rising Winds"
      ],
-     "note": ""
+     "note": "Klee's best set in almost any team."
     },
     {
      "label": "Crimson Witch of Flames (CW)",
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "A good option for reaction teams because of the Reaction Bonus it provides."
     },
     {
      "label": "Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "An alternative to Rising Winds for Furina teams."
     },
     {
      "label": "Night of the Sky's Unveiling (NotSU)",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "This set limits teams to include either Ineffa or Columbina , but provides exactly what Klee needs in such teams."
     },
     {
      "label": "Unfinished Reverie (UR)",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "A good option, but limited to Burning teams."
     },
     {
      "label": "Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "These two sets generally perform worse than CW."
     },
     {
      "label": "Wanderer's Troupe",
@@ -14962,7 +14962,7 @@ export const characters = [
      "sets": [
       "Fragment of Harmonic Whimsy"
      ],
-     "note": ""
+     "note": "This set can be one of the best when holding Flowing Purity and having a low-heal-tick healing like Chevreuse."
     }
    ],
    "weapons": [
@@ -14971,49 +14971,49 @@ export const characters = [
      "weapons": [
       "Reliquary of Truth"
      ],
-     "note": ""
+     "note": "Klee's best generalist weapon."
     },
     {
      "label": "4★ The Widsith",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "Klee's best generalist 4-star."
     },
     {
      "label": "5★ Cashflow Supervision",
      "weapons": [
       "Cashflow Supervision"
      ],
-     "note": ""
+     "note": "In Furina teams, this weapon is a massive upgrade for Klee, especially with Hexerei buffs."
     },
     {
      "label": "5★ Tome of the Eternal Flow",
      "weapons": [
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "Limited to Furina teams, the old reliable."
     },
     {
      "label": "5★ Vivid Notions",
      "weapons": [
       "Vivid Notions"
      ],
-     "note": ""
+     "note": "This weapon is generally good and competitive with Reliquary of Truth."
     },
     {
      "label": "4★ Dawning Frost",
      "weapons": [
       "Dawning Frost"
      ],
-     "note": ""
+     "note": "In such teams, it usually performs better than Widsith."
     },
     {
      "label": "4★ Flowing Purity",
      "weapons": [
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "Her best F2P alternative, but it requires healing for its passive."
     }
    ],
    "source": {
@@ -15087,49 +15087,49 @@ export const characters = [
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "By far Lyney's best artifact set."
     },
     {
      "label": "Lavawalker",
      "sets": [
       "Lavawalker"
      ],
-     "note": ""
+     "note": "As this artifact set shares a condition with Lyney's A4 Passive."
     },
     {
      "label": "Vermillion Hereafter",
      "sets": [
       "Vermillion Hereafter"
      ],
-     "note": ""
+     "note": "Four-piece Vermillion Hereafter is best used when Lyney uses his Burst every rotation."
     },
     {
      "label": "Shimenawa's Reminiscence",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "Four-piece Shimenawa's Reminiscence is best used in teams where Lyney uses his Burst every other rotation."
     },
     {
      "label": "Wanderer's Troupe",
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Provides the lowest Charged Attack damage Bonus of the sets that increase Charged Attack damages, albeit unconditionally."
     },
     {
      "label": "Retracing Bolide",
      "sets": [
       "Retracing Bolide"
      ],
-     "note": ""
+     "note": "Most Lyney teams will run a shielder, making this set's condition fairly easy to maintain."
     },
     {
      "label": "Desert Pavilion Chronicle",
      "sets": [
       "Desert Pavilion Chronicle"
      ],
-     "note": ""
+     "note": "The passive condition is easy to trigger with a Charged Shot."
     }
    ],
    "weapons": [
@@ -15138,21 +15138,21 @@ export const characters = [
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "As Lyney's signature weapon, the First Great Magic complements his playstyle well."
     },
     {
      "label": "Aqua Simulacra",
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "Its high CRIT damage secondary stats pairs very well into four-piece MH, but is still very strong without four-piece MH."
     },
     {
      "label": "Thundering Pulse",
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "Thundering Pulse is a strong, unconditional weapon providing both CRIT damage and attack."
     },
     {
      "label": "Skyward Harp",
@@ -15166,42 +15166,42 @@ export const characters = [
      "weapons": [
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "Increases Charged Attack damage based on arrow flight time."
     },
     {
      "label": "Song of Stillness",
      "weapons": [
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "Works well with Lyney, who needs healers in his team."
     },
     {
      "label": "Prototype Crescent",
      "weapons": [
       "Prototype Crescent"
      ],
-     "note": ""
+     "note": "Can be potent if you trigger its passive, but tends to be inconsistent due to some enemies lacking weak points."
     },
     {
      "label": "Polar Star",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "This causes Polar Star's crit rate secondary stat to quickly overcap in conjunction with four-piece MH."
     },
     {
      "label": "Hunter's Path",
      "weapons": [
       "Hunter's Path"
      ],
-     "note": ""
+     "note": "Because Lyney's teams do not trigger significant Pyro reactions, lyney will not build elemental mastery."
     },
     {
      "label": "Blackcliff Warbow",
      "weapons": [
       "Blackcliff Warbow"
      ],
-     "note": ""
+     "note": "That being said, gaining its stacks is rather inconsistent, as Lyney performs best in single-target."
     }
    ],
    "source": {
@@ -15276,49 +15276,49 @@ export const characters = [
      "sets": [
       "Obsidian Codex"
      ],
-     "note": ""
+     "note": "Four-piece Obsidian Codex is on the field Mavuika's Best-in-Slot and highly recommended to farm."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "The second-best option in teams with Furina."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "An option for Vaporize / Melt teams, though strictly worse than four-piece Obsidian Codex."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "An option for Burning teams where Mavuika deals the majority of the team's damage."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is off the field Mavuika's best set unless there is a better four-piece Scroll holder in the team."
     },
     {
      "label": "4pc Tenacity of the Millelith",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Mavuika can equip four-piece Tenacity for its teamwide attack buff if there already is a four-piece Scroll holder."
     },
     {
      "label": "4pc Archaic Petra",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Similar to four-piece Tenacity."
     },
     {
      "label": "4pc Instructor",
@@ -15332,21 +15332,21 @@ export const characters = [
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "A support set for Mavuika in teams where the majority of the damage comes from the Dendro Element."
     },
     {
      "label": "4pc Obsidian Codex",
      "sets": [
       "Obsidian Codex"
      ],
-     "note": ""
+     "note": "This set gains more value when there are other Natlan supports who can hold Scroll in the team or when."
     },
     {
      "label": "4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "A placeholder option while farming for four-piece Scroll or four-piece Obsidian Codex."
     }
    ],
    "weapons": [
@@ -15355,7 +15355,7 @@ export const characters = [
      "weapons": [
       "A Thousand Blazing Suns"
      ],
-     "note": ""
+     "note": "Mavuika's signature provides everything she could want: crit rate, CRIT damage, a high base attack, and attack."
     },
     {
      "label": "5★ Verdict, Beacon of the Reed Sea, Redhorn Stonethresher",
@@ -15364,14 +15364,14 @@ export const characters = [
       "Beacon of the Reed Sea",
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "5-star CRIT stat sticks that all perform similarly."
     },
     {
      "label": "4★ Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "If you are able to keep high stacks on it, such as when using a strong shielder."
     },
     {
      "label": "5★ The Unforged, Wolf's Gravestone, Fang of the Mountain King",
@@ -15380,7 +15380,7 @@ export const characters = [
       "Wolf's Gravestone",
       "Fang of the Mountain King"
      ],
-     "note": ""
+     "note": "Other good 5-star Claymores that offer a lot of ATK but little to no CRIT and thus fall behind 5-star."
     },
     {
      "label": "4★ Talking Stick, Mailed Flower",
@@ -15388,28 +15388,28 @@ export const characters = [
       "Talking Stick",
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "Recommended 4-star alternatives for players who have neither 5-star Claymores nor Serpent Spine."
     },
     {
      "label": "Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "Offers attack and elemental mastery to increase Mavuika's Melt / Vaporize damage, while Talki."
     },
     {
      "label": "4★ Tidal Shadow",
      "weapons": [
       "Tidal Shadow"
      ],
-     "note": ""
+     "note": "Mavuika's best F2P option in teams that run a healing."
     },
     {
      "label": "4★ Rainslasher",
      "weapons": [
       "Rainslasher"
      ],
-     "note": ""
+     "note": "Similar to Tidal Shadow in Vaporize teams, but not recommended otherwise."
     },
     {
      "label": "4★ Earth Shaker, Blackcliff Slasher, Ultimate Overlord's Mega Magic Sword",
@@ -15417,14 +15417,14 @@ export const characters = [
       "Earth Shaker",
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "Viable options in teams where Mavuika cannot do Vape / Melt reactions."
     },
     {
      "label": "4★ Makhaira Aquamarine",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "A good weapon that has a teamwide ATK buff with full uptime."
     }
    ],
    "source": {
@@ -15499,7 +15499,7 @@ export const characters = [
      "sets": [
       "Celestial Gift"
      ],
-     "note": ""
+     "note": "Four-piece Celestial is Nicole's default set for essentially all her teams."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
@@ -15515,7 +15515,7 @@ export const characters = [
      "weapons": [
       "Angelos' Heptades"
      ],
-     "note": ""
+     "note": "First, it gives her the largest amount of ATK a Catalyst can give."
     },
     {
      "label": "Other 5★ ATK Catalysts",
@@ -15526,28 +15526,28 @@ export const characters = [
       "Cashflow Supervision",
       "Tulaytullah's Remembrance"
      ],
-     "note": ""
+     "note": "Crane's Echoing Call, skyward Atlas, Memory of Dust, Vivid Notions, Cashflow Supervision, Tulaytullah's Remembrance."
     },
     {
      "label": "5★ Starcaller's Watch",
      "weapons": [
       "Starcaller's Watch"
      ],
-     "note": ""
+     "note": "Trades Nicole's Flat ATK buff for a damage buff to the active teammate."
     },
     {
      "label": "4★ Wine and Song",
      "weapons": [
       "Wine and Song"
      ],
-     "note": ""
+     "note": "At high refinements, wine and Song provides the most attack of any 4-star Catalyst."
     },
     {
      "label": "4★ Oathsworn Eye",
      "weapons": [
       "Oathsworn Eye"
      ],
-     "note": ""
+     "note": "Without a high-refined Wine and Song, oathsworn Eye is Nicole's general best 4-star option with its high base attack."
     },
     {
      "label": "4★ Flowing Purity, Royal Grimoire",
@@ -15555,28 +15555,28 @@ export const characters = [
       "Flowing Purity",
       "Royal Grimoire"
      ],
-     "note": ""
+     "note": "High base attack with secondary attack stat Catalysts that Nicole can use."
     },
     {
      "label": "4★ Hakushin Ring",
      "weapons": [
       "Hakushin Ring"
      ],
-     "note": ""
+     "note": "Can perform competitively at high energy recharge requirements, especially when Nicole can trigger Overloaded for the weapon's passive."
     },
     {
      "label": "4★ Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Should only be used if Nicole's teammates heavily struggle to meet their energy recharge requirements."
     },
     {
      "label": "3★ Thrilling Tales of Dragon Slayers (TTDS)",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "TTDS trades Nicole's teamwide Elemental Skill Flat ATK buff in exchange for an attack buff that is higher in value."
     }
    ],
    "source": {
@@ -15649,14 +15649,14 @@ export const characters = [
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Best-in-slot by a slight margin compared to four-piece Gilded."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "One of Thoma's best sets in a Burgeon playstyle."
     }
    ],
    "weapons": [
@@ -15665,35 +15665,35 @@ export const characters = [
      "weapons": [
       "Kitain Cross Spear"
      ],
-     "note": ""
+     "note": "Kitain reduces Thoma's energy recharge needs and provides him with elemental mastery."
     },
     {
      "label": "Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "Provides elemental mastery and slightly increases Talent damage."
     },
     {
      "label": "Rightful Reward",
      "weapons": [
       "Rightful Reward"
      ],
-     "note": ""
+     "note": "Strengthens Burgeon Thoma's shield through its HP secondary stat and can lower energy recharge requirements through its passive's Flat Energy."
     },
     {
      "label": "Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Favonius helps fulfill Thoma's energy recharge needs and reduces teamwide energy recharge needs."
     },
     {
      "label": "Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "Fjords provides elemental mastery only with its passive."
     }
    ],
    "source": {
@@ -15768,28 +15768,28 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "4pc Emblem of Severed Fate (ESF) is Xiangling's best set in almost every scenario."
     },
     {
      "label": "4pc Crimson Witch of Flames (CW)",
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Crimson Witch is a good option in teams where Xiangling triggers Pyro-related reactions."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "It performs exceptionally well in Burgeon teams."
     },
     {
      "label": "4pc Flower of Paradise Lost (FoPL)",
      "sets": [
       "Flower of Paradise Lost"
      ],
-     "note": ""
+     "note": "FoPL is a good option for Xiangling in Burgeon teams only."
     },
     {
      "label": "2pc set combinations are good transitional sets while you farm 4pc Emblem of Severed Fate",
@@ -15805,63 +15805,63 @@ export const characters = [
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "Stacking its passive is unnecessary and a waste of time."
     },
     {
      "label": "Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "The passive cannot be triggered off the field."
     },
     {
      "label": "Engulfing Lightning",
      "weapons": [
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "It lets her build a lot of energy recharge% without significantly decreasing her damage."
     },
     {
      "label": "R5 Kitain Cross Spear",
      "weapons": [
       "Kitain Cross Spear"
      ],
-     "note": ""
+     "note": "It is most effective in teams where she can cast her Skill twice per rotation."
     },
     {
      "label": "Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "It is generally not worth purchasing solely for Xiangling due to its teammate requirement and The Catch's availability."
     },
     {
      "label": "Wavebreaker's Fin",
      "weapons": [
       "Wavebreaker's Fin"
      ],
-     "note": ""
+     "note": "Can be a good option if Xiangling's team has Bursts with high Energy Costs."
     },
     {
      "label": "Staff of Homa",
      "weapons": [
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "At refinement 1, it performs on par with The Catch."
     },
     {
      "label": "Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "Possesses a valuable elemental mastery secondary stat and a strong passive."
     },
     {
      "label": "Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "It is worse than Ballad of the Fjords where Ballad's passive is active."
     }
    ],
    "source": {
@@ -16064,42 +16064,42 @@ export const characters = [
      "sets": [
       "Echoes of an Offering"
      ],
-     "note": ""
+     "note": "Four-piece Echoes of an Offering is the best alternative option."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is only viable with Furina, but it is by far the best option in such teams."
     },
     {
      "label": "4pc Night of the Sky's Unveiling",
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Four-piece Night of the Sky's Unveiling is a strong set for Yoimiya in teams that can activate its full effect."
     },
     {
      "label": "4pc Crimson Witch of Flames",
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Four-piece Crimson Witch of Flames is an alternative option that can be used in Vaporize-related teams."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece Gilded Dreams is similar to four-piece CW in usage and performance."
     },
     {
      "label": "4pc Retracing Bolide",
      "sets": [
       "Retracing Bolide"
      ],
-     "note": ""
+     "note": "Four-piece Retracing Bolide is not recommended."
     }
    ],
    "weapons": [
@@ -16108,7 +16108,7 @@ export const characters = [
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "This is the only 5-star Bow worth pulling for Yoimiya."
     },
     {
      "label": "Solid 5-star weapons",
@@ -16117,7 +16117,7 @@ export const characters = [
       "Hunter's Path",
       "Polar Star"
      ],
-     "note": ""
+     "note": "The First Great Magic, skyward Harp, Hunter's Path, Polar Star."
     }
    ],
    "source": {
@@ -16320,7 +16320,7 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Grants a teamwide attack buff for 12s and a marginal increase to Charlotte's personal damage."
     },
     {
      "label": "4pc Tenacity of the Millelith",
@@ -16334,28 +16334,28 @@ export const characters = [
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Provides a decent bonus to Charlotte's healing, while also converting it into additional damage via Bubble detonations."
     },
     {
      "label": "4pc Blizzard Strayer",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "In teams that can maintain Cryo or Frozen aura."
     },
     {
      "label": "4pc Golden Troupe",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Good for Charlotte's personal damage, as her Hold Skill is her strongest Talent damage-wise."
     },
     {
      "label": "4pc Maiden Beloved",
      "sets": [
       "Maiden Beloved"
      ],
-     "note": ""
+     "note": "Charlotte's healing is quite substantial already, making this set excessive in many cases."
     }
    ],
    "weapons": [
@@ -16364,28 +16364,28 @@ export const characters = [
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "Charlotte's best weapon for healing by a large margin."
     },
     {
      "label": "Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Recommended alternative to Prototype Amber."
     },
     {
      "label": "Thrilling Tales of Dragon Slayers (TTDS)",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "Only usable in scenarios with very low energy recharge requirements."
     },
     {
      "label": "Kagura's Verity",
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "The best weapon for buffing Charlotte's Skill, as she makes good use of its passive."
     },
     {
      "label": "Offensive Catalysts",
@@ -16399,7 +16399,7 @@ export const characters = [
       "Skyward Atlas",
       "Flowing Purity"
      ],
-     "note": ""
+     "note": "Tome of the Eternal Flow, lost Prayer to the Sacred Winds, Cashflow Supervision, The Widsith, Blackcliff Agate, Solar Pearl."
     }
    ],
    "source": {
@@ -16474,21 +16474,21 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Chongyun can use 4NO to provide a teamwide attack buff with his Burst."
     },
     {
      "label": "4pc Gilded Dreams (4GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Provided that Chongyun is able to Melt his Burst, 4GD is viable due to the elemental mastery and attack."
     },
     {
      "label": "4pc Lavawalker (4LW)",
      "sets": [
       "Lavawalker"
      ],
-     "note": ""
+     "note": "4LW is a strong choice for Reverse Melt teams."
     }
    ],
    "weapons": [
@@ -16497,105 +16497,105 @@ export const characters = [
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "Wolf's Gravestone is Chongyun's most recommended weapon due to its teamwide attack buff, despite its inconsistent uptime."
     },
     {
      "label": "Beacon of the Reed Sea",
      "weapons": [
       "Beacon of the Reed Sea"
      ],
-     "note": ""
+     "note": "One of the best weapons for Chongyun's personal damage due to its crit rate secondary stat and attack passive."
     },
     {
      "label": "Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "If possible, chongyun should stack its passive prior to combat by waiting on the field for 20s."
     },
     {
      "label": "Sacrificial Greatsword",
      "weapons": [
       "Sacrificial Greatsword"
      ],
-     "note": ""
+     "note": "Allows Chongyun to proc his A4 Passive in the first rotation and fit a second Skill use if necessary e.g."
     },
     {
      "label": "Sacrificial Greatsword",
      "weapons": [
       "Sacrificial Greatsword"
      ],
-     "note": ""
+     "note": "Sacrificial Greatsword is on par with Lithic Blade for the first rotation, but performs sl."
     },
     {
      "label": "Lithic Blade",
      "weapons": [
       "Lithic Blade"
      ],
-     "note": ""
+     "note": "It allows Chongyun to deal slightly more damage than with Redhorn Stonethresher."
     },
     {
      "label": "Redhorn Stonethresher",
      "weapons": [
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "As a stat stick, redhorn Stonethresher is comparable to Sacrificial Greatsword and Lithic Blade."
     },
     {
      "label": "Akuoumaru",
      "weapons": [
       "Akuoumaru"
      ],
-     "note": ""
+     "note": "Can be a good option to increase Chongyun's Burst damage in Melt teams."
     },
     {
      "label": "Luxurious Sea-Lord",
      "weapons": [
       "Luxurious Sea-Lord"
      ],
-     "note": ""
+     "note": "Refinement 5 Luxurious Sea-Lord grants hefty amounts of attack and Burst damage Bonus."
     },
     {
      "label": "Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "Chongyun's best free-to-play option in Melt teams if you start the rotation with his Skill and can Melt his Burst."
     },
     {
      "label": "Bloodtainted Greatsword",
      "weapons": [
       "Bloodtainted Greatsword"
      ],
-     "note": ""
+     "note": "Free-to-play option if Chongyun is able to Melt his Burst."
     },
     {
      "label": "Blackcliff Slasher",
      "weapons": [
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "Its damage is respectable, but other options with similar availability deal comparable or greater damage."
     },
     {
      "label": "Prototype Archaic",
      "weapons": [
       "Prototype Archaic"
      ],
-     "note": ""
+     "note": "Can be used if you have nothing else, since it is the only permanent free-to-play option worth using."
     },
     {
      "label": "Favonius Greatsword",
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "Lags behind in terms of Chongyun's personal damage, but it lowers his team's energy recharge requirements."
     },
     {
      "label": "Skyward Pride",
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "May seem like a good option since it has a high base attack, provides both energy recharge."
     }
    ],
    "source": {
@@ -16670,28 +16670,28 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Citlali's best set, providing a 40% damage Bonus buff whenever she triggers a reaction."
     },
     {
      "label": "4pc Tenacity of the Millelith / 4pc Noblesse Oblige",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Citlali easily triggers its passive with Itzpapa's Opal Fire state."
     },
     {
      "label": "4pc Archaic Petra",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "An alternative buffing set when run with Xilonen."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Another viable option to run in teams with Xilonen who is already on Scroll."
     }
    ],
    "weapons": [
@@ -16700,35 +16700,35 @@ export const characters = [
      "weapons": [
       "Starcaller's Watch"
      ],
-     "note": ""
+     "note": "Citlali's best weapon, providing high elemental mastery to herself and an easy-to-trigger damage buff to the on-fielder in the team."
     },
     {
      "label": "3★ Thrilling Tales of Dragon Slayers",
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "Her best weapon after Starcaller's Watch in general."
     },
     {
      "label": "4★ Wandering Evenstar",
      "weapons": [
       "Wandering Evenstar"
      ],
-     "note": ""
+     "note": "This weapon's passive synergizes with Citlali's elemental mastery stat."
     },
     {
      "label": "5★ A Thousand Floating Dreams",
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Providing high elemental mastery and a minor teamwide elemental mastery buff, this weapon is viable."
     },
     {
      "label": "4★ Favonius Codex",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Provides Energy for the whole team."
     },
     {
      "label": "4★ Mappa Mare, Sacrificial Fragments, 3★ Magic Guide",
@@ -16737,7 +16737,7 @@ export const characters = [
       "Sacrificial Fragments",
       "Magic Guide"
      ],
-     "note": ""
+     "note": "These elemental mastery stat-sticks can be used when you lack the above options."
     }
    ],
    "source": {
@@ -16810,42 +16810,42 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece NO is Diona's default set for ATK-scaling damage teammates if no one else on the team can hold it."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll is a viable option for teammates who care about Elemental damage buffs."
     },
     {
      "label": "4pc Song of Days Past (SoDP)",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "Four-piece SoDP is another option if a teammate can hold four-piece NO."
     },
     {
      "label": "4pc Tenacity of the Millelith (TotM)",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Four-piece TotM is only a viable option in Stellar-Conduct, stellar Swirl, and Superconduct teams."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "In teams with Dendro damage , diona can hold four-piece Deepwood Memories."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor allows Diona to provide an additional 120 elemental mastery buff to her team at the expense of her."
     }
    ],
    "weapons": [
@@ -16854,42 +16854,42 @@ export const characters = [
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "One copy is given for free after defeating Dvalin in the Mondstadt Archon Quest."
     },
     {
      "label": "4★ Sacrificial Bow",
      "weapons": [
       "Sacrificial Bow"
      ],
-     "note": ""
+     "note": "Improves Diona's ability to energy Cryo teammates."
     },
     {
      "label": "5★ Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Provides a nice elemental mastery and attack buff to the team when its passive activates."
     },
     {
      "label": "4★ Breezeborne Refrain",
      "weapons": [
       "Breezeborne Refrain"
      ],
-     "note": ""
+     "note": "Diona can easily activate its passive every rotation with her Elemental Skill."
     },
     {
      "label": "5★ Silvershower Heartstrings",
      "weapons": [
       "Silvershower Heartstrings"
      ],
-     "note": ""
+     "note": "Maximizes Diona's HP thanks to its secondary stat and passive."
     },
     {
      "label": "3★ Recurve Bow",
      "weapons": [
       "Recurve Bow"
      ],
-     "note": ""
+     "note": "3★ Recurve Bow is randomly found in chests in Mondstadt."
     }
    ],
    "source": {
@@ -16964,14 +16964,14 @@ export const characters = [
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Four-piece Golden Troupe is Escoffier's default set for personal damage."
     },
     {
      "label": "4pc Blizzard Strayer",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Can situationally perform slightly better than four-piece Golden Troupe when facing Freezable opponents."
     }
    ],
    "weapons": [
@@ -16980,7 +16980,7 @@ export const characters = [
      "weapons": [
       "Symphonist of Scents"
      ],
-     "note": ""
+     "note": "Escoffier's Best-in-Slot weapon by a significant margin."
     },
     {
      "label": "5★ Fractured Halo",
@@ -16988,42 +16988,42 @@ export const characters = [
       "Staff of Homa",
       "Lumidouce Elegy"
      ],
-     "note": ""
+     "note": "Calamity Queller, staff of Homa."
     },
     {
      "label": "Calamity Queller",
      "weapons": [
       "Calamity Queller"
      ],
-     "note": ""
+     "note": "Calamity Queller is a slightly stronger option when there's a lack of attack or ATK-related."
     },
     {
      "label": "4★ Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "If Escoffier's energy recharge requirements are high, it also helps her meet her energy recharge requirements more easily."
     },
     {
      "label": "4★ Frostbreath",
      "weapons": [
       "Frostbreath"
      ],
-     "note": ""
+     "note": "4★ Frostbreath is a Battle-Pass Polearm alternative to Favonius Lance if teammates require Energy."
     },
     {
      "label": "4★ Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Escoffier's best 4-star weapon."
     },
     {
      "label": "4★ Sacrificer's Staff",
      "weapons": [
       "Sacrificer's Staff"
      ],
-     "note": ""
+     "note": "Its passive buffs her ATK and grants her energy recharge."
     },
     {
      "label": "5★ CRIT Rate Polearms",
@@ -17032,14 +17032,14 @@ export const characters = [
       "Staff of the Scarlet Sands",
       "Disaster and Remorse"
      ],
-     "note": ""
+     "note": "Primordial Jade Winged-Spear, crimson Moon's Semblance, Staff of the Scarlet Sands, Disaster and Remorse."
     },
     {
      "label": "5★ Engulfing Lightning",
      "weapons": [
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "'s performance heavily depends on Escoffier's energy recharge requirements."
     },
     {
      "label": "4★ Prospector's Drill, Mountain-Bracing Bolt",
@@ -17047,21 +17047,21 @@ export const characters = [
       "Prospector's Drill",
       "Mountain-Bracing Bolt"
      ],
-     "note": ""
+     "note": "These limited banner 4-star weapons are decent options at high refinements."
     },
     {
      "label": "4★ Prospector's Shovel",
      "weapons": [
       "Prospector's Shovel"
      ],
-     "note": ""
+     "note": "It provides good ATK stats."
     },
     {
      "label": "4★ Blackcliff Pole",
      "weapons": [
       "Blackcliff Pole"
      ],
-     "note": ""
+     "note": "Unless this weapon is already owned or the other alternatives are inaccessible, it's not recommended to purchase this weapon."
     },
     {
      "label": "5★ Skyward Spine",
@@ -17077,7 +17077,7 @@ export const characters = [
       "Tamayuratei no Ohanashi",
       "Wavebreaker's Fin"
      ],
-     "note": ""
+     "note": "Missive performs slightly better on average due to Tamayuratei's limited 10s uptime."
     }
    ],
    "source": {
@@ -17151,14 +17151,14 @@ export const characters = [
      "sets": [
       "Pale Flame"
      ],
-     "note": ""
+     "note": "Eula's Best-in-Slot artifact set, developed with her kit in mind."
     },
     {
      "label": "4pc Emblem of Severed Fate (EoSF)",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Eula's relatively high energy recharge needs and emphasis on Elemental Burst damage make this a serviceable set for her."
     }
    ],
    "weapons": [
@@ -17167,70 +17167,70 @@ export const characters = [
      "weapons": [
       "Song of Broken Pines"
      ],
-     "note": ""
+     "note": "Boasts the highest base attack in the game as well as a Physical damage secondary stats."
     },
     {
      "label": "Beacon of the Reed Sea",
      "weapons": [
       "Beacon of the Reed Sea"
      ],
-     "note": ""
+     "note": "Provides high base attack, a large amount of crit rate, and attack through its passive."
     },
     {
      "label": "Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "A massive ATK stat stick, situationally outperforming the above weapons with its passive active."
     },
     {
      "label": "The Unforged",
      "weapons": [
       "The Unforged"
      ],
-     "note": ""
+     "note": "Similar to Wolf's Gravestone, but with a more consistent passive."
     },
     {
      "label": "Skyward Pride",
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "Offers a high base attack and a respectable amount of energy recharge."
     },
     {
      "label": "Redhorn Stonethresher",
      "weapons": [
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "Mostly a CRIT damage stat stick."
     },
     {
      "label": "Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "The quintessential 4-star Claymore, offering crit rate and additional damage to top it off."
     },
     {
      "label": "Akuoumaru",
      "weapons": [
       "Akuoumaru"
      ],
-     "note": ""
+     "note": "'s high ATK stats and Burst damage in its passive allow it to compete with other 4-star weapons."
     },
     {
      "label": "Luxurious Sea-Lord",
      "weapons": [
       "Luxurious Sea-Lord"
      ],
-     "note": ""
+     "note": "A free event weapon and Eula's strongest F2P option, also providing attack and Burst damage."
     },
     {
      "label": "Prototype Archaic",
      "weapons": [
       "Prototype Archaic"
      ],
-     "note": ""
+     "note": "A craftable Claymore that can be used if the above weapons are not available."
     }
    ],
    "source": {
@@ -17306,84 +17306,84 @@ export const characters = [
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Four-piece BS is one of Freminet's best artifact sets in his Cryo Skill damage playstyle."
     },
     {
      "label": "4pc Golden Troupe (GT)",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Four-piece GT is another top pick if you can consistently execute 5-6 casts of Level 0 Shattering Pressure in a."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece MH is a great option in teams with Furina."
     },
     {
      "label": "4pc Pale Flame (PF)",
      "sets": [
       "Pale Flame"
      ],
-     "note": ""
+     "note": "Four-piece PF is still a good option for Cryo Freminet due to its 4-piece set effect and his Physical Normal."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: Golden Troupe, blizzard Strayer, attack, elemental mastery."
     },
     {
      "label": "4pc Pale Flame (PF)",
      "sets": [
       "Pale Flame"
      ],
-     "note": ""
+     "note": "Four-piece PF is one of Freminet's best artifact sets in his Physical Skill damage playstyle, even in teams with Furina."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is a top pick for Freminet in teams with Furina."
     },
     {
      "label": "4pc Blizzard Strayer (BS)",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Four-piece BS can still be a decent pick in teams with off the field Cryo and Hydro application."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: Physical damage Bonus, golden Troupe, attack, elemental mastery."
     },
     {
      "label": "4pc Long Night's Oath (LNO)",
      "sets": [
       "Long Night's Oath"
      ],
-     "note": ""
+     "note": "Four-piece LNO is Freminet's unequivocal best-in-slot artifact set in any Plunging Attack damage team."
     },
     {
      "label": "4pc Pale Flame (PF)",
      "sets": [
       "Pale Flame"
      ],
-     "note": ""
+     "note": "Four-piece PF is the second-best artifact set for Freminet's Physical Plunging Attack damage playstyle."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece MH can be a viable alternative to four-piece LNO in Plunging Attack damage teams with Furina."
     }
    ],
    "weapons": [
@@ -17392,7 +17392,7 @@ export const characters = [
      "weapons": [
       "Fang of the Mountain King"
      ],
-     "note": ""
+     "note": "A Thousand Blazing Suns."
     },
     {
      "label": "Other 5",
@@ -17402,21 +17402,21 @@ export const characters = [
       "Verdict",
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "ClaymoresBeacon of the Reed Sea, redhorn Stonethresher, The Unforged, Verdict, Wolf's Gravestone."
     },
     {
      "label": "4★ Fruitful Hook",
      "weapons": [
       "Fruitful Hook"
      ],
-     "note": ""
+     "note": "At high refinements is a solid option in Freminet's Plunging Attack damage teams."
     },
     {
      "label": "4★ Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "Refinement 5 Mailed Flower is consistently Freminet's third-best 4-star option in all his playstyles with his best four-piece artifact sets."
     }
    ],
    "source": {
@@ -17546,7 +17546,7 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Grants Ganyu a damage Bonus to her Elemental Burst based on her Energy Recharge."
     }
    ],
    "weapons": [
@@ -17555,196 +17555,196 @@ export const characters = [
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "In Triple Cryo teams, ganyu is able to get all 3 stacks of this weapon's ATK buff."
     },
     {
      "label": "Aqua Simulacra",
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "A strong CRIT damage stat stick with an additional 20% damage Bonus."
     },
     {
      "label": "Polar Star",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "An amazing bow that gives a 12% damage Bonus to Skill and Burst damage, as well as an attack buff."
     },
     {
      "label": "Thundering Pulse",
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "A decent stat stick that gives a high amount of CRIT damage, alongside a 20% ATK buff."
     },
     {
      "label": "Astral Vulture's Crimson Plumage",
      "weapons": [
       "Astral Vulture's Crimson Plumage"
      ],
-     "note": ""
+     "note": "Despite Ganyu being unable to activate this weapon's attack buff, its Charged Attack and Elemental Burst damage Bonus."
     },
     {
      "label": "Amos' Bow",
      "weapons": [
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "A nice attack stat stick that comes with a Charged Attack damage Bonus that increases with the distance between Ganyu."
     },
     {
      "label": "The Daybreak Chronicles",
      "weapons": [
       "The Daybreak Chronicles"
      ],
-     "note": ""
+     "note": "This weapon, aside from a high CRIT damage secondary stat."
     },
     {
      "label": "Prototype Crescent",
      "weapons": [
       "Prototype Crescent"
      ],
-     "note": ""
+     "note": "A good craftable weapon."
     },
     {
      "label": "Song of Stillness",
      "weapons": [
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "Another craftable weapon, from the Fontaine series, that performs excellently."
     },
     {
      "label": "Range Gauge",
      "weapons": [
       "Range Gauge"
      ],
-     "note": ""
+     "note": "A gacha weapon that performs well with a healing, giving a nice attack buff and a damage Bonus."
     },
     {
      "label": "Scion of the Blazing Sun",
      "weapons": [
       "Scion of the Blazing Sun"
      ],
-     "note": ""
+     "note": "A Battle Pass weapon that, aside from a crit rate stat."
     },
     {
      "label": "The Viridescent Hunt",
      "weapons": [
       "The Viridescent Hunt"
      ],
-     "note": ""
+     "note": "Another Battle Pass weapon."
     },
     {
      "label": "Astral Vulture's Crimson Plumage",
      "weapons": [
       "Astral Vulture's Crimson Plumage"
      ],
-     "note": ""
+     "note": "By far Ganyu's best 5-star weapon."
     },
     {
      "label": "Hunter's Path",
      "weapons": [
       "Hunter's Path"
      ],
-     "note": ""
+     "note": "An extremely strong option for Melt Ganyu."
     },
     {
      "label": "The First Great Magic",
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "Even though usually Ganyu only gets 1 stack of this weapon's passive, it's enough to be comparable to Hunter's Path."
     },
     {
      "label": "Aqua Simulacra",
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "Provides a huge amount of CRIT damage, and a damage buff that requires Ganyu to stay close to her enemies."
     },
     {
      "label": "Amos' Bow",
      "weapons": [
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "Gives a large amount of attack and a Charged Attack damage Bonus, increasing the longer Ganyu's arrows spend flying."
     },
     {
      "label": "Thundering Pulse",
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "A respectable stat stick offering a high CRIT damage secondary stat in addition to a 20% ATK increase."
     },
     {
      "label": "Polar Star",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "This weapon offers a nice crit rate secondary stat, a 12% damage Bonus to Skill and Burst."
     },
     {
      "label": "Skyward Harp",
      "weapons": [
       "Skyward Harp"
      ],
-     "note": ""
+     "note": "Its passive also has a chance of inflicting an extra attack that deals Physical damage."
     },
     {
      "label": "Prototype Crescent",
      "weapons": [
       "Prototype Crescent"
      ],
-     "note": ""
+     "note": "Prototype Crescent is a strong craftable option that falls behind Hamayumi if the passive cannot be activated."
     },
     {
      "label": "Hamayumi",
      "weapons": [
       "Hamayumi"
      ],
-     "note": ""
+     "note": "An extremely strong option for Melt."
     },
     {
      "label": "Scion of the Blazing Sun",
      "weapons": [
       "Scion of the Blazing Sun"
      ],
-     "note": ""
+     "note": "A Battle Pass weapon that offers crit rate as its main stat and inflicts a potent Heartsearer debuff on enemies."
     },
     {
      "label": "The Viridescent Hunt",
      "weapons": [
       "The Viridescent Hunt"
      ],
-     "note": ""
+     "note": "A Battle Pass weapon providing a crit rate secondary stat and grouping."
     },
     {
      "label": "The First Great Magic",
      "weapons": [
       "The First Great Magic"
      ],
-     "note": ""
+     "note": "The First Great Magic is Ganyu's best option in Freeze teams as an off the field damage or support."
     },
     {
      "label": "Polar Star",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "Despite Ganyu being unable to snapshot most of the attack buffs Polar Star offers in her off the field playstyle."
     },
     {
      "label": "Thundering Pulse",
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "Thundering Pulse is a good stat stick, giving CRIT damage and an unconditional 20% ATK increase."
     },
     {
      "label": "Aqua Simulacra",
      "weapons": [
       "Aqua Simulacra"
      ],
-     "note": ""
+     "note": "In addition, the damage Bonus still remains active when Ganyu is off the field."
     },
     {
      "label": "Amos' Bow",
@@ -17758,56 +17758,56 @@ export const characters = [
      "weapons": [
       "The Daybreak Chronicles"
      ],
-     "note": ""
+     "note": "Gives Ganyu a massive 60% damage Bonus for Bursts, skills, and Normal Attacks."
     },
     {
      "label": "Elegy for the End",
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "In teams where Ganyu serves as a Melt enabler."
     },
     {
      "label": "Song of Stillness",
      "weapons": [
       "Song of Stillness"
      ],
-     "note": ""
+     "note": "Song of Stillness is a craftable bow that provides a nice damage Bonus after receiving healing."
     },
     {
      "label": "Alley Hunter",
      "weapons": [
       "Alley Hunter"
      ],
-     "note": ""
+     "note": "This weapon's unique passive encourages Ganyu to spend as much time off the field as possible."
     },
     {
      "label": "Fading Twilight",
      "weapons": [
       "Fading Twilight"
      ],
-     "note": ""
+     "note": "Fading Twilight was featured as an event weapon in Version 2.7."
     },
     {
      "label": "The Viridescent Hunt",
      "weapons": [
       "The Viridescent Hunt"
      ],
-     "note": ""
+     "note": "A Battle Pass weapon, provides a respectable amount of crit rate."
     },
     {
      "label": "Mouun's Moon",
      "weapons": [
       "Mouun's Moon"
      ],
-     "note": ""
+     "note": "Provides a large Elemental Burst damage Bonus."
     },
     {
      "label": "Favonius Warbow",
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Lowers the energy recharge requirements of Ganyu's entire team, making it a good option for Burst-intensive teams."
     }
    ],
    "source": {
@@ -17883,21 +17883,21 @@ export const characters = [
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Kaeya's best set for personal damage against Frozen enemies."
     },
     {
      "label": "4pc Emblem of Severed Fate (EoSF)",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Kaeya's best generalist set for personal damage that works in all team archetypes."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Performs well in Reverse Melt playstyle with its mixture of attack and elemental mastery stats."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
@@ -17911,35 +17911,35 @@ export const characters = [
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Niche but strong artifact sets."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece NO is often Kaeya's preferred set for team damage."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll can substitute four-piece NO if someone is already holding it or if Kaeya's teammates do not scale with."
     },
     {
      "label": "4pc Archaic Petra (AP)",
      "sets": [
       "Archaic Petra"
      ],
-     "note": ""
+     "note": "Four-piece AP is a niche set in a team with a Geo character."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Another buffing set to use for Kaeya's Melt support playstyle."
     }
    ],
    "weapons": [
@@ -17948,7 +17948,7 @@ export const characters = [
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "Kaeya's overall best-in-slot for personal damage in Freeze and Mono Cryo teams."
     },
     {
      "label": "5★ Azurelight, Absolution",
@@ -17956,7 +17956,7 @@ export const characters = [
       "Azurelight",
       "Absolution"
      ],
-     "note": ""
+     "note": "Two other good CRIT damage Swords that only perform slightly behind Mistsplitter."
     },
     {
      "label": "Other 5★ CRIT Swords",
@@ -17966,7 +17966,7 @@ export const characters = [
       "Haran Geppaku Futsu",
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "Uraku Misugiri, light of Foliar Incision, Splendor of Tranquil Waters, Haran Geppaku Futsu, Primordial Jade Cutter."
     },
     {
      "label": "5★ Summit Shaper, Skyward Blade",
@@ -17974,7 +17974,7 @@ export const characters = [
       "Summit Shaper",
       "Skyward Blade"
      ],
-     "note": ""
+     "note": "Viable options that perform better than the 4-star Swords in certain scenarios."
     },
     {
      "label": "5★ Freedom-Sworn",
@@ -17988,7 +17988,7 @@ export const characters = [
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Kaeya's most notable 4-star option."
     },
     {
      "label": "4★ Moonweaver's Dawn",
@@ -18002,14 +18002,14 @@ export const characters = [
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "Requires healing to clear its Bond of Life in order to give Kaeya a Flat ATK buff."
     },
     {
      "label": "3★ Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "A free-to-play option that is only viable if you can maintain Kaeya's HP above 90%."
     },
     {
      "label": "4★ Amenoma Kageuchi, Fleuve Cendre Ferryman",
@@ -18017,21 +18017,21 @@ export const characters = [
       "Amenoma Kageuchi",
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "Acceptable options to use when Kaeya's energy recharge requirements are high and Favonius Sword is not available."
     },
     {
      "label": "5★ Primordial Jade Cutter",
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "Has stellar performance and is Kaeya's best-in-slot option in Reverse Melt teams thanks to its high crit rate stat and."
     },
     {
      "label": "5★ Mistsplitter Reforged",
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "Mistsplitter is still one of Kaeya's top performing Swords in Reverse Melt."
     },
     {
      "label": "Other 5★ CRIT Swords",
@@ -18042,28 +18042,28 @@ export const characters = [
       "Absolution",
       "Azurelight"
      ],
-     "note": ""
+     "note": "Uraku Misugiri, light of Foliar Incision, Splendor of Tranquil Waters, Haran Geppaku Futsu, Absolution, Azurelight."
     },
     {
      "label": "5★ Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "It also buffs teammates with attack and damage buffs, so it can be notable for team performance."
     },
     {
      "label": "4★ Wolf-Fang",
      "weapons": [
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "One of Kaeya's top 4-star choices for Reverse Melt teams."
     },
     {
      "label": "4★ Moonweaver's Dawn",
      "weapons": [
       "Moonweaver's Dawn"
      ],
-     "note": ""
+     "note": "At refinement 1, it performs slightly worse than Wolf-Fang."
     },
     {
      "label": "4★ EM Swords",
@@ -18071,14 +18071,14 @@ export const characters = [
       "Toukabou Shigure",
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "Iron Sting, toukabou Shigure, Xiphos' Moonlight."
     },
     {
      "label": "4★ Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Kaeya's most notable 4-star option."
     }
    ],
    "source": {
@@ -18154,14 +18154,14 @@ export const characters = [
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Four-piece Blizzard Strayer is Ayaka's best set on paper because of its powerful statline."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter is Ayaka's recommended artifact set for most content when Furina is on the team."
     }
    ],
    "weapons": [
@@ -18245,42 +18245,42 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Layla's general Best-in-Slot set."
     },
     {
      "label": "4pc Blizzard Strayer",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Layla's strongest option for personal damage in Freeze and Mono Cryo teams."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece Emblem packs a substantial Burst damage Bonus while also accommodating Layla's energy recharge requirements, which can be fairly high."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece Noblesse is essentially a worse four-piece Tenacity for Layla."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Provides a sizable teamwide elemental mastery buff if Layla triggers a reaction while on the field."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Layla can hold this set in Dendro teams if there is no other user."
     }
    ],
    "weapons": [
@@ -18289,21 +18289,21 @@ export const characters = [
      "weapons": [
       "Key of Khaj-Nisut"
      ],
-     "note": ""
+     "note": "The best weapon for Layla's Shield Absorption due to its massive HP% secondary stat."
     },
     {
      "label": "The Dockhand's Assistant",
      "weapons": [
       "The Dockhand's Assistant"
      ],
-     "note": ""
+     "note": "The next best option for Layla's shield."
     },
     {
      "label": "Favonius Sword",
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "A strong supportive option, as its passive provides valuable team Energy and helps fulfill Layla's energy recharge requirement."
     },
     {
      "label": "Freedom-Sworn",
@@ -18319,35 +18319,35 @@ export const characters = [
       "Festering Desire",
       "Fleuve Cendre Ferryman"
      ],
-     "note": ""
+     "note": "Sacrificial Sword, skyward Blade, Festering Desire, Fleuve Cendre Ferryman."
     },
     {
      "label": "Sword of Narzissenkreuz",
      "weapons": [
       "Sword of Narzissenkreuz"
      ],
-     "note": ""
+     "note": "This weapon's passive can deal Pneuma- or Ousia-aligned damage."
     },
     {
      "label": "Primordial Jade Cutter",
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "Layla's general Best-in-Slot for damage, with the added benefit of an HP% buff from its passive."
     },
     {
      "label": "Uraku Misugiri",
      "weapons": [
       "Uraku Misugiri"
      ],
-     "note": ""
+     "note": "Second-best damage option, as even without its full passive it performs slightly ahead of Harbinger of Dawn."
     },
     {
      "label": "Harbinger of Dawn",
      "weapons": [
       "Harbinger of Dawn"
      ],
-     "note": ""
+     "note": "Easily obtainable 3-star weapon that performs similarly or even surpasses most of Layla's 5-star options if its passive is maintained."
     },
     {
      "label": "CRIT Swords",
@@ -18356,14 +18356,14 @@ export const characters = [
       "Light of Foliar Incision",
       "Wolf-Fang"
      ],
-     "note": ""
+     "note": "Mistsplitter Reforged, haran Geppaku Futsu, Light of Foliar Incision, Wolf-Fang."
     },
     {
      "label": "Splendor of Tranquil Waters",
      "weapons": [
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "Splendor is usually comparable to other CRIT weapons since Layla cannot effectively use its passive by herself."
     }
    ],
    "source": {
@@ -18438,21 +18438,21 @@ export const characters = [
      "sets": [
       "A Day Carved From Rising Winds"
      ],
-     "note": ""
+     "note": "In almost all of his playstyles and team archetypes, lohen's best-in-slot artifact set is four-piece Rising Winds."
     },
     {
      "label": "4pc Shimenawa's Reminiscence (SR)",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "Four-piece Shimenawa's Reminiscence is Lohen's second-best artifact set."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Four-piece Unfinished Reverie is slightly better than four-piece Rising Winds in Burnmelt teams."
     },
     {
      "label": "4pc Marechaussee Hunter, 4pc Blizzard Strayer",
@@ -18460,7 +18460,7 @@ export const characters = [
       "Marechaussee Hunter",
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Four-piece Marechaussee Hunter and four-piece Blizzard Strayer are Lohen's runner-up artifact set options in Freeze teams."
     }
    ],
    "weapons": [
@@ -18469,28 +18469,28 @@ export const characters = [
      "weapons": [
       "Disaster and Remorse"
      ],
-     "note": ""
+     "note": "Its passive is tailor-made to maximize the damage from every part of his kit."
     },
     {
      "label": "5★ Primordial Jade Winged-Spear",
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "He quickly reaches the maximum number of stacks with his Normal and Charged Attack combos."
     },
     {
      "label": "5★ Crimson Moon's Semblance",
      "weapons": [
       "Crimson Moon's Semblance"
      ],
-     "note": ""
+     "note": "5★ Crimson Moon's Semblance is another one of Lohen's runner-up weapon options, thanks to its stats."
     },
     {
      "label": "5★ Staff of the Scarlet Sands",
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "In Burnmelt and Reverse Melt teams, staff of the Scarlet Sands is a solid option due to its passive."
     },
     {
      "label": "Other 5★ Polearms",
@@ -18501,63 +18501,63 @@ export const characters = [
       "Fractured Halo",
       "Bloodsoaked Ruins"
      ],
-     "note": ""
+     "note": "Staff of Homa, lumidouce Elegy, Symphonist of Scents, Calamity Queller, Fractured Halo, Bloodsoaked Ruins."
     },
     {
      "label": "4★ Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "It performs slightly worse in multi-target scenarios, but it is still his best overall 4-star option."
     },
     {
      "label": "4★ Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "4★ Ballad of the Fjords is a solid option in Burnmelt and Reverse Melt teams with at least 3 characters."
     },
     {
      "label": "4★ Blackcliff Pole",
      "weapons": [
       "Blackcliff Pole"
      ],
-     "note": ""
+     "note": "Underperforms compared to Deathmatch in single-target scenarios."
     },
     {
      "label": "Blackcliff Pole",
      "weapons": [
       "Blackcliff Pole"
      ],
-     "note": ""
+     "note": "Fares better in multi-wave content since its passive is relevant after def."
     },
     {
      "label": "4★ Sacrificer's Staff",
      "weapons": [
       "Sacrificer's Staff"
      ],
-     "note": ""
+     "note": "4★ Sacrificer's Staff is a competitive gacha-exclusive option for Lohen, performing similarly to Deathmatch at equal refinements."
     },
     {
      "label": "4★ Prospector's Drill",
      "weapons": [
       "Prospector's Drill"
      ],
-     "note": ""
+     "note": "Performs on par with Deathmatch at equal refinements in teams where Lohen can be healed."
     },
     {
      "label": "4★ Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "In teams where Lohen comprises a smaller share of the team's overall damage."
     },
     {
      "label": "4★ Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "Can be a decent option in Burnmelt or Reverse Melt teams since there should be a stable-enough Pyro aura to."
     },
     {
      "label": "4★ Missive Windspear, Tamayuratei no Ohanashi",
@@ -18572,7 +18572,7 @@ export const characters = [
      "weapons": [
       "White Tassel"
      ],
-     "note": ""
+     "note": "Refinement 5 White Tassel is Lohen's best permanently free option."
     }
    ],
    "source": {
@@ -18645,28 +18645,28 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Assuming Mika's teammates can take advantage of the attack buff."
     },
     {
      "label": "4pc Ocean-Hued Clam",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Aside from his initial Burst cast, mika does not provide teamwide healing."
     },
     {
      "label": "4pc Song of Days Past",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "Four-piece Song of Days Past is a viable option for its two-piece Healing Bonus and four-piece Additive Base damage Bonus."
     },
     {
      "label": "4pc The Exile",
      "sets": [
       "The Exile"
      ],
-     "note": ""
+     "note": "Does not refund Energy for Mika, but it helps the rest of the team."
     }
    ],
    "weapons": [
@@ -18675,35 +18675,35 @@ export const characters = [
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "One of the most recommended options since its passive lowers the energy recharge require."
     },
     {
      "label": "Dialogues of the Desert Sages",
      "weapons": [
       "Dialogues of the Desert Sages"
      ],
-     "note": ""
+     "note": "If Favonius Lance is not necessary for the team, desert Sages is one of Mika's best weapon options."
     },
     {
      "label": "Rightful Reward",
      "weapons": [
       "Rightful Reward"
      ],
-     "note": ""
+     "note": "Rightful Reward is a craftable option if Favonius Lance is not necessary a."
     },
     {
      "label": "Prototype Starglitter",
      "weapons": [
       "Prototype Starglitter"
      ],
-     "note": ""
+     "note": "A craftable energy recharge stat stick if the above options are not available."
     },
     {
      "label": "Black Tassel",
      "weapons": [
       "Black Tassel"
      ],
-     "note": ""
+     "note": "Provides slightly more HP% than Desert Sages but lacks any energy recharge or Energy gener."
     }
    ],
    "source": {
@@ -18778,28 +18778,28 @@ export const characters = [
      "sets": [
       "Heart of the Furnace"
      ],
-     "note": ""
+     "note": "Generally one of her best options if the team does not have other suitable holders."
     },
     {
      "label": "4pc Disenchantment in Deep Shadow (DDS)",
      "sets": [
       "Disenchantment in Deep Shadow"
      ],
-     "note": ""
+     "note": "A more damage oriented set for Stellar-Conduct teams, usually optimal if the team already has a good HotF user."
     },
     {
      "label": "4pc A Day Carved From Rising Winds / 4pc Blizzard Strayer",
      "sets": [
       "A Day Carved From Rising Winds"
      ],
-     "note": ""
+     "note": "A placeholder option if you already have a set on standby and there is already a HotF user."
     },
     {
      "label": "4pc Tenacity of the Millelith",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "An alternative option for team damage if buffing teamwide members outpaces Odette's personal damage in teams with another HotF user."
     }
    ],
    "weapons": [
@@ -18808,7 +18808,7 @@ export const characters = [
      "weapons": [
       "Whitelake Frostfeather"
      ],
-     "note": ""
+     "note": "It buffs her Stellar Glimmer damage while also refunding Energy."
     },
     {
      "label": "5★ CRIT Swords",
@@ -18822,42 +18822,42 @@ export const characters = [
       "Athame Artis",
       "Splendor of Tranquil Waters"
      ],
-     "note": ""
+     "note": "Azurelight, absolution, Primordial Jade Cutter, Uraku Misugiri, Light of Foliar Incision, Mistsplitter Reforged, Haran Geppaku Futsu, Athame Artis."
     },
     {
      "label": "Exaiphanes Blade",
      "weapons": [
       "Exaiphanes Blade"
      ],
-     "note": ""
+     "note": "Typically used on Cryo Traveler, but can be a good stat stick if it is unused."
     },
     {
      "label": "Aquila Favonia",
      "weapons": [
       "Aquila Favonia"
      ],
-     "note": ""
+     "note": "A solid choice due to its high base ATK and unconditional attack passive."
     },
     {
      "label": "Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "The best 4 star weapon for Odette if you can clear the BoL."
     },
     {
      "label": "Emberwell",
      "weapons": [
       "Emberwell"
      ],
-     "note": ""
+     "note": "Outperforms Finale of the Deep only if BoL is left uncleared and the weapon's passive is active."
     },
     {
      "label": "Heretic's Molten Blade",
      "weapons": [
       "Heretic's Molten Blade"
      ],
-     "note": ""
+     "note": "A decent option due to the nature of her Elemental Skill teleporting you to the enemy."
     }
    ],
    "source": {
@@ -18932,42 +18932,42 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Four-piece TotM is a good buffing set with ATK-scaling teammates."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (Scroll)",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll gives a teamwide 12% damage Bonus to the Element with which Qiqi triggers a reaction."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Four-piece Instructor grants the team 120 elemental mastery for 8s if Qiqi triggers an Elemental Reaction while on the field."
     },
     {
      "label": "4pc Noblesse Oblige (NO)",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Four-piece NO is a good alternative to four-piece TotM in teams where Qiqi uses her Burst every rotation."
     },
     {
      "label": "4pc Ocean-Hued Clam (OHC)",
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Four-piece OHC is an option in teams where Qiqi has more field time."
     },
     {
      "label": "4pc Song of Days Past (SoDP)",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "Four-piece SoDP is another buffing set that records the amount of healing done and converts it into an Additive damage."
     }
    ],
    "weapons": [
@@ -18976,63 +18976,63 @@ export const characters = [
      "weapons": [
       "Favonius Sword"
      ],
-     "note": ""
+     "note": "Qiqi requires some crit rate investment to consistently trigger Favonius's passive."
     },
     {
      "label": "Freedom-Sworn",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "'s passive gives a teamwide Normal Attack, charged Attack, and Plunging Attack damage Bonus and attack."
     },
     {
      "label": "Key of Khaj-Nisut",
      "weapons": [
       "Key of Khaj-Nisut"
      ],
-     "note": ""
+     "note": "Provides a large teamwide elemental mastery buff, which can make it a strong option for team damage in Melt teams."
     },
     {
      "label": "Peak Patrol Song",
      "weapons": [
       "Peak Patrol Song"
      ],
-     "note": ""
+     "note": "Gives an Elemental damage buff based on the wearer's DEF."
     },
     {
      "label": "Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "It offers the most attack for a 4-star weapon."
     },
     {
      "label": "Azurelight",
      "weapons": [
       "Azurelight"
      ],
-     "note": ""
+     "note": "Ⓘ, summit Shaper ⓘ, Aquila Favonia ⓘThese 5-star weapons have high total ATK."
     },
     {
      "label": "Other ATK% Swords",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "If you have no billets for Finale of the Deep, other attack Swords can be used."
     },
     {
      "label": "Xiphos Moonlight",
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "Gives energy recharge% to the entire team based on Qiqi's elemental mastery."
     },
     {
      "label": "Sacrificial Sword",
      "weapons": [
       "Sacrificial Sword"
      ],
-     "note": ""
+     "note": "Sacrificial Sword is no longer needed for full uptime on Qiqi's Skill, thanks to her Witch's Revelation Passive."
     }
    ],
    "source": {
@@ -19107,28 +19107,28 @@ export const characters = [
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "The two-piece and four-piece bonus elemental mastery and attack make four-piece Gilded Dreams one of Rosaria's best sets for Reverse."
     },
     {
      "label": "4pc Lavawalker",
      "sets": [
       "Lavawalker"
      ],
-     "note": ""
+     "note": "Four-piece Lavawalker grants 35% damage Bonus from the four-piece set bonus."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Rosaria's best option in a Burnmelt team at lower energy recharge requirements."
     },
     {
      "label": "4pc Emblem of Severed Fate (EoSF)",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Four-piece EoSF is a great generalist set and may outperform other sets at higher energy recharge requirements."
     }
    ],
    "weapons": [
@@ -19137,56 +19137,56 @@ export const characters = [
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "It offers a high crit rate secondary stat and a passive that gives her Flat ATK based on her elemental."
     },
     {
      "label": "4★ Ballad of the Fjords",
      "weapons": [
       "Ballad of the Fjords"
      ],
-     "note": ""
+     "note": "Performs on par with Deathmatch at the same refinements, assuming the team has at least three different Elements."
     },
     {
      "label": "4★ Deathmatch",
      "weapons": [
       "Deathmatch"
      ],
-     "note": ""
+     "note": "Has the highest crit rate for a 4-star Polearm, which helps boost Rosaria's crit rate share from her A4 Passive."
     },
     {
      "label": "4★ Wavebreaker's Fin",
      "weapons": [
       "Wavebreaker's Fin"
      ],
-     "note": ""
+     "note": "It scales very well with refinements, even beating some 5-star options at refinement 5."
     },
     {
      "label": "5★ Primordial Jade Winged-Spear",
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "PJWS performs on-par with refinement 1 Deathmatch."
     },
     {
      "label": "4★ Dragon's Bane",
      "weapons": [
       "Dragon's Bane"
      ],
-     "note": ""
+     "note": "'s elemental mastery secondary stat and damage passive make it an excellent choice for Reverse Melt."
     },
     {
      "label": "4★ Missive Windspear",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "Most other weapons surpass it."
     },
     {
      "label": "4★ \"The Catch\"",
      "weapons": [
       "\"The Catch\""
      ],
-     "note": ""
+     "note": "Any of the options above perform better, but it improves at higher energy recharge requirements."
     }
    ],
    "source": {
@@ -19262,21 +19262,21 @@ export const characters = [
      "sets": [
       "Disenchantment in Deep Shadow"
      ],
-     "note": ""
+     "note": "As an on the field Stellar-Conduct damage Unit, four-piece DDS is Sandrone's best artifact set by far."
     },
     {
      "label": "4pc Gilded Dreams (GD)",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Four-piece GD is a good back-up option since Stellar-Conduct scales with attack and elemental mastery."
     },
     {
      "label": "4pc A Day Carved From Rising Winds",
      "sets": [
       "A Day Carved From Rising Winds"
      ],
-     "note": ""
+     "note": "Technically provides greater attack than two-piece attack + two-piece attack combinations."
     }
    ],
    "weapons": [
@@ -19285,14 +19285,14 @@ export const characters = [
      "weapons": [
       "A Teaspoon of Transcendence"
      ],
-     "note": ""
+     "note": "Its high base attack and passive buffs are tailor-made for Sandrone."
     },
     {
      "label": "5★ A Thousand Blazing Suns",
      "weapons": [
       "A Thousand Blazing Suns"
      ],
-     "note": ""
+     "note": "Sandrone should start her field time with her Elemental Skill."
     },
     {
      "label": "Other 5★ Claymores",
@@ -19302,63 +19302,63 @@ export const characters = [
       "Beacon of the Reed Sea",
       "The Unforged"
      ],
-     "note": ""
+     "note": "Wolf's Gravestone, redhorn Stonethresher, Verdict, Beacon of the Reed Sea, The Unforged."
     },
     {
      "label": "Beacon of the Reed Sea",
      "weapons": [
       "Beacon of the Reed Sea"
      ],
-     "note": ""
+     "note": "Becomes competitive with A Thousand Blazing Suns if Sandrone takes."
     },
     {
      "label": "The Unforged",
      "weapons": [
       "The Unforged"
      ],
-     "note": ""
+     "note": "Constellation 6 Diona, constellation 6 Beidou, or N."
     },
     {
      "label": "4★ Forged by the Golden Melody",
      "weapons": [
       "Forged by the Golden Melody"
      ],
-     "note": ""
+     "note": "At refinement 1, it performs comparably to refinement 5 Tidal Shadow in teams with a healing."
     },
     {
      "label": "4★ Blade of Atonement",
      "weapons": [
       "Blade of Atonement"
      ],
-     "note": ""
+     "note": "At refinement 5, it is Sandrone's second-best weapon option as long as she triggers Stellar-Conduct."
     },
     {
      "label": "4★ Tidal Shadow",
      "weapons": [
       "Tidal Shadow"
      ],
-     "note": ""
+     "note": "Refinement 5 Tidal Shadow is Sandrone's best 4-star option in teams with a healing."
     },
     {
      "label": "Tidal Shadow",
      "weapons": [
       "Tidal Shadow"
      ],
-     "note": ""
+     "note": "Tidal Shadow is a free, accessible option whose blueprint is obtainable in Fontaine."
     },
     {
      "label": "4★ Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "In teams with a healing, refinement 5 Mailed Flower performs on par with refinement 5 Tidal Shadow."
     },
     {
      "label": "Mailed Flower",
      "weapons": [
       "Mailed Flower"
      ],
-     "note": ""
+     "note": "Mailed Flower was only obtainable during the Flagship Event of Version 3.5."
     },
     {
      "label": "4★ Blackcliff Slasher, Serpent Spine",
@@ -19448,21 +19448,21 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Four-piece Scroll of the Hero of Cinder City can be used if no Natlan holders of this set are present."
     },
     {
      "label": "Other 2pc Mixed Sets",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Two-piece Bonuses: attack, cryo damage Bonus, Noblesse Oblige, Emblem, Scroll."
     },
     {
      "label": "4pc Blizzard Strayer (BS)",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Four-piece Blizzard Strayer boosts Shenhe's personal damage by a fair margin in Freeze and Mono Cryo teams."
     }
    ],
    "weapons": [
@@ -19471,84 +19471,84 @@ export const characters = [
      "weapons": [
       "Calamity Queller"
      ],
-     "note": ""
+     "note": "It possesses the highest base attack stat of any Polearm and has an extremely useful passive."
     },
     {
      "label": "4★ Favonius Lance",
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "It has a high base attack for a 4-star and significantly lowers her and her teammates' energy recharge requirements."
     },
     {
      "label": "5★ Engulfing Lightning",
      "weapons": [
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "Provides a high base attack stat and an often necessary energy recharge secondary stat."
     },
     {
      "label": "5★ Skyward Spine",
      "weapons": [
       "Skyward Spine"
      ],
-     "note": ""
+     "note": "Offers a high base attack and an appreciated energy recharge secondary stat."
     },
     {
      "label": "5★ Vortex Vanquisher",
      "weapons": [
       "Vortex Vanquisher"
      ],
-     "note": ""
+     "note": "Has the same base attack as Staff of Homa and Engulfing Lightning."
     },
     {
      "label": "5★ Staff of Homa",
      "weapons": [
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "Provides high base attack and a decent passive for increasing Shenhe's ATK stat even when she is above 50% HP."
     },
     {
      "label": "5★ Primordial Jade Winged-Spear",
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "This Polearm has a high base attack and an appreciated CRIT secondary stat."
     },
     {
      "label": "4★ Tamayuratei no Ohanashi",
      "weapons": [
       "Tamayuratei no Ohanashi"
      ],
-     "note": ""
+     "note": "Shenhe can maintain great uptime on its attack passive if she's using her Elemental Skill twice per rotation."
     },
     {
      "label": "4★ Missive Windspear",
      "weapons": [
       "Missive Windspear"
      ],
-     "note": ""
+     "note": "It is a good free-to-play option to maximize Shenhe's ATK stat, granted she can meet her Energy requirements."
     },
     {
      "label": "4★ Prospector's Drill",
      "weapons": [
       "Prospector's Drill"
      ],
-     "note": ""
+     "note": "4★ Prospector's Drill is a weapon banner-exclusive weapon that is viable when Shenhe is paired with a healing."
     },
     {
      "label": "4★ Wavebreaker's Fin",
      "weapons": [
       "Wavebreaker's Fin"
      ],
-     "note": ""
+     "note": "At higher refinements and combined team Energy Costs, it moderately increases Shenhe's Burst damage."
     },
     {
      "label": "5★ Staff of the Scarlet Sands",
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "5★ Staff of the Scarlet Sands is a limited 5-star Polearm that can be used to increase Shenhe's personal damage."
     }
    ],
    "source": {
@@ -19623,21 +19623,21 @@ export const characters = [
      "sets": [
       "Finale of the Deep Galleries"
      ],
-     "note": ""
+     "note": "Four-piece Galleries is Skirk's signature artifact set."
     },
     {
      "label": "4pc Marechaussee Hunter (MH)",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Skirk's best artifact set for her on the field playstyle in teams with Furina."
     },
     {
      "label": "4pc Blizzard Strayer (BS)",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Despite Blizzard Strayer slightly outperforming both Marechaussee and Galleries on paper, it's unreliable due to its dependence on freezable enemies."
     }
    ],
    "weapons": [
@@ -19646,7 +19646,7 @@ export const characters = [
      "weapons": [
       "Azurelight"
      ],
-     "note": ""
+     "note": "5★ Azurelight is Skirk's signature weapon and offers high base attack, a crit rate secondary stat."
     },
     {
      "label": "5★ Haran Geppaku Futsu (Haran), Primordial Jade Cutter (PJC), Beyond the Chrysalis, Mistsplitter Reforged",
@@ -19656,14 +19656,14 @@ export const characters = [
       "Beyond the Chrysalis",
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "Skirk's best non-signature options."
     },
     {
      "label": "4★ Calamity of Eshu (Eshu)",
      "weapons": [
       "Calamity of Eshu"
      ],
-     "note": ""
+     "note": "Eshu is Skirk's best 4-star Sword for her on the field playstyle if a shield can be maintained."
     },
     {
      "label": "Uraku Misugiri, Light of Foliar Incision, Absolution",
@@ -19692,28 +19692,28 @@ export const characters = [
       "The Black Sword",
       "Heretic's Molten Blade"
      ],
-     "note": ""
+     "note": "These Swords narrowly outperform refinement 5 Finale of the Deep, depending on the situation."
     },
     {
      "label": "4★ Finale of the Deep",
      "weapons": [
       "Finale of the Deep"
      ],
-     "note": ""
+     "note": "The requirement for a healing is usually mitigated by the fact that Skirk's most common teammates, furina, Escoffier, and Vodyanitsa."
     },
     {
      "label": "4★ Moonweaver's Dawn",
      "weapons": [
       "Moonweaver's Dawn"
      ],
-     "note": ""
+     "note": "A free copy can be obtained through the Nod-Krai World Quest \"Echoes of an Unfinished Past\"."
     },
     {
      "label": "4★ New Bough",
      "weapons": [
       "New Bough"
      ],
-     "note": ""
+     "note": "Without Stellar Glimmer, new Bough at any refinement is strictly worse than refinement 5 Finale of the Deep."
     }
    ],
    "source": {
@@ -19787,14 +19787,14 @@ export const characters = [
      "sets": [
       "Disenchantment in Deep Shadow"
      ],
-     "note": ""
+     "note": "In Stellar-Conduct teams, four-piece DiDS is Wriothesley's best set, but it only provides a slight damage increase over four-piece MH."
     },
     {
      "label": "2pc Mixed Sets",
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "2-piece combinations of Marechaussee Hunter, blizzard Strayer, and attack sets."
     }
    ],
    "weapons": [
@@ -19810,35 +19810,35 @@ export const characters = [
      "weapons": [
       "Reliquary of Truth"
      ],
-     "note": ""
+     "note": "Reliquary is a simple but effective stat stick that holds the joint second-best position in Stellar-Conduct teams."
     },
     {
      "label": "5★ Kagura's Verity",
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "The Stellar-Conduct damage buff from this weapon's passive can be stacked over multiple rotations."
     },
     {
      "label": "5★ Memory of Dust",
      "weapons": [
       "Memory of Dust"
      ],
-     "note": ""
+     "note": "Despite providing no CRIT stats."
     },
     {
      "label": "4★ R1 Clash of Kings",
      "weapons": [
       "Clash of Kings"
      ],
-     "note": ""
+     "note": "Wriothesley can easily extend the passive's duration by performing a normal Charged Attack during the first 6s of his field."
     },
     {
      "label": "4★ Echoes of the Heart",
      "weapons": [
       "Echoes of the Heart"
      ],
-     "note": ""
+     "note": "If Wriothesley cannot reliably trigger this weapon's passive, he should use Widsith instead."
     }
    ],
    "source": {

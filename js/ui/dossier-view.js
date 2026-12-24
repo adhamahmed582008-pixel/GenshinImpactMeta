@@ -86,11 +86,7 @@ function buildRows(items, kind) {
         el("span.build-row__label", { text: rankLabel(index) }),
         el("span.build-row__names", {}, names.map((name) => buildItem(name, kind)))
       ]),
-      el("p.build-row__note", {
-        text: index === 0
-          ? t(kind === "artifact" ? "dossier.summaryBestSet" : "dossier.summaryBestWeapon")
-          : t("dossier.summaryAlt")
-      })
+      item.note ? el("p.build-row__note", { text: item.note }) : null
     ]);
   }));
 }
