@@ -69,18 +69,21 @@ Travelers; the Manekin pair is a Traveler outfit and is not listed as a characte
 The roster view shows all of them; only the five on record carry build data.
 
 Every character the app can show has a portrait: all 126 on the roster, everyone named in a
-team composition, and every character node in the lore network.
+team composition, and every character node in the lore network. The Manekin pair is not a
+playable character but a Traveler outfit, so it is left out of the roster and has no portrait.
+A dossier uses splash art when the character has some and the portrait otherwise; only a
+character with neither would show the typographic monogram.
 
 | Kind | Files | Source | Missing |
 | --- | --- | --- | --- |
 | Character portraits | 126 (the whole roster) | yatta | none |
 | Splash art | 5 (the five on record) | enka | none |
 | Element glyphs | 7 | Genshin wiki, SVG | none |
-| Weapon icons | 49 (every weapon named in a build row) | yatta | none |
-| Artifact set icons | 14 (every set named in a build row) | enka | none |
+| Weapon icons | 211 (every weapon named in a build row) | yatta | none |
+| Artifact set icons | 48 (every set named in a build row) | enka | none |
 | Material icons | 318 (every item in an ascension or talent cost) | yatta | none |
 
-All 519 files are WebP except the element glyphs, 4.3 MB together. `assets/asset-source-map.json`
+All 715 files are WebP except the element glyphs, 6.0 MB together. `assets/asset-source-map.json`
 holds the source URL, original name, final size and pixel size for each one.
 The whole set was rebuilt from the sources above; a rerun skips files that already
 exist, and `FORCE_REFETCH=1` re-downloads.

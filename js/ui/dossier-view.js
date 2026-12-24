@@ -111,11 +111,8 @@ export function renderDossier(character, { characters, onSelect, travelerElement
   const talents = activeForm ? activeForm.talents : character.talents;
   const books = activeForm ? activeForm.talentBooks : character.talentBooks;
   const weekly = activeForm ? activeForm.weeklyBoss : character.weeklyBoss;
-  const hero = splashImage(character, { className: "sheet__hero__img" });
   const rail = el("aside.sheet__rail", {}, [
-    hero
-      ? el("div.sheet__hero", { style: elementStyle(character.element) }, [hero, starsLine(character, { variant: "art" })])
-      : el("div.sheet__portrait", {}, [monogram(character, { index: pad2(characters.indexOf(character) + 1) })]),
+    railArt(character),
     el("div", {}, [
       el("h1.sheet__name", { id: "dossier-title", text: character.name }),
       character.title ? el("p.sheet__title", { text: character.title }) : null
@@ -258,6 +255,28 @@ export function renderDossier(character, { characters, onSelect, travelerElement
 
   wrap.append(rail, body);
   return wrap;
+}
+
+// The picture at the top of the rail: splash art when there is some, the
+// portrait when there is not, and the monogram only when neither exists.
+function railArt(character) {
+  const splash = splashImage(character, { className: "sheet__hero__img" });
+  if (splash) {
+    return el("div.sheet__hero", { style: elementStyle(character.element) }, [
+      splash,
+      starsLine(character, { variant: "art" })
+    ]);
+  }
+  const bust = portraitImage(character, { className: "sheet__bust__img" });
+  if (bust) {
+    return el("div.sheet__bust", { style: elementStyle(character.element) }, [
+      bust,
+      starsLine(character, { variant: "art" })
+    ]);
+  }
+  return el("div.sheet__portrait", {}, [
+    monogram(character, { index: pad2(characters.indexOf(character) + 1) })
+  ]);
 }
 
 function talentRow(slotKey, name) {

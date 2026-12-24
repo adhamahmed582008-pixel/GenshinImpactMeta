@@ -77,6 +77,18 @@
 .sheet__portrait .monogram { aspect-ratio: 1; }
 .sheet__portrait .monogram__glyph { font-size: clamp(2.5rem, 5vw, 3.5rem); }
 
+/* the rail picture when a character has a portrait but no splash art */
+.sheet__bust {
+  position: relative;
+  max-width: 240px;
+  aspect-ratio: 1;
+  border-radius: var(--r-2);
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+  overflow: hidden;
+}
+.sheet__bust__img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
 .sheet__name {
   font-size: var(--fs-600);
   line-height: 1.05;
