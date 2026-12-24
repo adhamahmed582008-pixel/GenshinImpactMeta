@@ -121,7 +121,13 @@ def main() -> int:
         main_ids = json.loads(active_path.read_text())["ids"]
     else:
         main_ids = ["flins", "mitya", "varka", "wriothesley", "neuvillette"]
-    wanted_ids = list(dict.fromkeys(main_ids + sorted(team_ids)))
+    # every character node in the lore network, so no view falls back to a
+    # monogram for a character the app already shows
+    lore_src = (DATA / "lore-graph.js").read_text(encoding="utf-8")
+    lore_ids = set()
+    for m in re.finditer(r'"id": "([^"]+)",\s*\n\s*"type": "character"', lore_src):
+        lore_ids.add(m.group(1))
+    wanted_ids = list(dict.fromkeys(main_ids + sorted(team_ids) + sorted(lore_ids)))
     id_to_name = {c["id"]: c["name"] for c in roster}
 
     # weapons and artifact sets referenced by the five dossiers

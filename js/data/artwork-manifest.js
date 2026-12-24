@@ -58,7 +58,22 @@ export const characterPortraits = {
  "yaoyao": "./assets/character-portraits/yaoyao.webp",
  "yelan": "./assets/character-portraits/yelan.webp",
  "yunjin": "./assets/character-portraits/yunjin.webp",
- "zhongli": "./assets/character-portraits/zhongli.webp"
+ "zhongli": "./assets/character-portraits/zhongli.webp",
+ "arlecchino": "./assets/character-portraits/arlecchino.webp",
+ "barbara": "./assets/character-portraits/barbara.webp",
+ "chevreuse": "./assets/character-portraits/chevreuse.webp",
+ "chiori": "./assets/character-portraits/chiori.webp",
+ "clorinde": "./assets/character-portraits/clorinde.webp",
+ "diluc": "./assets/character-portraits/diluc.webp",
+ "eula": "./assets/character-portraits/eula.webp",
+ "freminet": "./assets/character-portraits/freminet.webp",
+ "kaeya": "./assets/character-portraits/kaeya.webp",
+ "lyney": "./assets/character-portraits/lyney.webp",
+ "navia": "./assets/character-portraits/navia.webp",
+ "noelle": "./assets/character-portraits/noelle.webp",
+ "razor": "./assets/character-portraits/razor.webp",
+ "sigewinne": "./assets/character-portraits/sigewinne.webp",
+ "tartaglia": "./assets/character-portraits/tartaglia.webp"
 };
 
 export const characterSplashArt = {

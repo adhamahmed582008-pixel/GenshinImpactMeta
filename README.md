@@ -138,7 +138,7 @@ js/
   utils/text-formatters.js            initials, star strings, zero padding, escaping
 
 assets/
-  character-portraits/                56 character busts, WebP, 300px
+  character-portraits/                71 character busts, WebP, up to 300px
   character-splash-art/               the five on record, WebP, 1100px
   element-icons/                      the seven element glyphs, SVG
   weapon-icons/                       49 weapon icons, WebP, 160px

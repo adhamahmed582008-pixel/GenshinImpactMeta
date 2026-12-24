@@ -69,7 +69,11 @@ python3 tools/generate-lore-graph-module.py           # lore-graph.js
 `gen_*` scripts to widen the app; `overrides.json` holds hand-transcribed builds for characters
 with no Keqing Mains guide, each with its own source and date.
 
-## Artwork coverage
+## Artwork
+
+Portraits cover every character the app shows: the five on record, everyone named in a
+team composition, and every character node in the lore network (28 characters, all with
+a portrait). coverage
 
 | Kind | Files | Source | Missing |
 | --- | --- | --- | --- |

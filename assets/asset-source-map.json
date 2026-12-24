@@ -448,6 +448,126 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-portraits/arlecchino.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Arlecchino.png",
+  "original_name": "Arlecchino",
+  "bytes": 16722,
+  "pixels": "233x248",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/barbara.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Barbara.png",
+  "original_name": "Barbara",
+  "bytes": 22556,
+  "pixels": "237x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/chevreuse.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chevreuse.png",
+  "original_name": "Chevreuse",
+  "bytes": 18462,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/chiori.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Chiori.png",
+  "original_name": "Chiori",
+  "bytes": 17794,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/clorinde.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Clorinde.png",
+  "original_name": "Clorinde",
+  "bytes": 17492,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/diluc.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Diluc.png",
+  "original_name": "Diluc",
+  "bytes": 16094,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/eula.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Eula.png",
+  "original_name": "Eula",
+  "bytes": 21050,
+  "pixels": "254x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/freminet.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Freminet.png",
+  "original_name": "Freminet",
+  "bytes": 16720,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/kaeya.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Kaeya.png",
+  "original_name": "Kaeya",
+  "bytes": 15184,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/lyney.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Liney.png",
+  "original_name": "Lyney",
+  "bytes": 13852,
+  "pixels": "239x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/navia.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Navia.png",
+  "original_name": "Navia",
+  "bytes": 23554,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/noelle.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Noel.png",
+  "original_name": "Noelle",
+  "bytes": 20088,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/razor.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Razor.png",
+  "original_name": "Razor",
+  "bytes": 14542,
+  "pixels": "248x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/sigewinne.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Sigewinne.png",
+  "original_name": "Sigewinne",
+  "bytes": 20756,
+  "pixels": "220x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-portraits/tartaglia.webp",
+  "source": "https://gi.yatta.moe/assets/UI/UI_AvatarIcon_Tartaglia.png",
+  "original_name": "Tartaglia",
+  "bytes": 17584,
+  "pixels": "256x256",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-splash-art/flins.webp",
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Flins.png",
   "original_name": "Flins",
