@@ -179,6 +179,8 @@ export default {
 
   "footer.legal": "مشروع من محبّي اللعبة. جينشين إمباكت وشخصياتها وأسماؤها ورسوماتها ملك لـ HoYoverse. الرسومات معروضة للتعريف فقط، والموقع غير تابع لـ HoYoverse ولا معتمد منها.",
   "footer.source": "لقطة بيانات {date} · الإصدار {patch} «{name}» · {source}",
+  "footer.credit": "صنعه",
+  "footer.creditName": "أدهم أحمد",
 
   "element.None": "متغيّر",
   "element.Anemo": "أنيمو",

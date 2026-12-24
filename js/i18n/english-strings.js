@@ -179,6 +179,8 @@ export default {
 
   "footer.legal": "Fan project. Genshin Impact, its characters, names and artwork belong to HoYoverse. Artwork is shown for identification only; this site is not affiliated with or endorsed by HoYoverse.",
   "footer.source": "Data snapshot {date} · patch {patch} “{name}” · {source}",
+  "footer.credit": "Made by",
+  "footer.creditName": "Adham Ahmed",
 
   "element.None": "Varies",
   "element.Anemo": "Anemo",
