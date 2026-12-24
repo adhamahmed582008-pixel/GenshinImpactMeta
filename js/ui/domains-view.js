@@ -60,17 +60,22 @@ function setCard(set, { characters, today, highlight }) {
   ]);
 }
 
+// "Name Set · Name Set" for a row of characters, separated by dots.
+function nameList(list) {
+  return list.map((character, index) => el("span", {}, [
+    index ? el("span", { text: " · ", style: { color: "var(--ink-3)" } }) : null,
+    el("strong", { text: character.name }),
+    el("span", { text: ` ${character.talentBooks.set}` })
+  ]));
+}
+
 function summary(characters, today) {
   const canFarm = characters.filter((c) => c.talentBooks?.days?.includes(today));
 
   if (canFarm.length) {
     return el("div.callout", { style: { marginBlockEnd: "var(--s-4)" } }, [
       el("span.callout__tag", { text: t("domains.today") }),
-      el("span", {}, canFarm.map((c, i) => el("span", {}, [
-        i ? el("span", { text: " · ", style: { color: "var(--ink-3)" } }) : null,
-        el("strong", { text: c.name }),
-        el("span", { text: ` ${c.talentBooks.set}` })
-      ])))
+      el("span", {}, nameList(canFarm))
     ]);
   }
 
@@ -85,10 +90,7 @@ function summary(characters, today) {
       el("span", {}, [
         el("strong", { text: term("day", day) }),
         el("span", { text: " — " }),
-        ...next.map((c, i) => el("span", {}, [
-          i ? el("span", { text: " · ", style: { color: "var(--ink-3)" } }) : null,
-          el("span", { text: `${c.name} ${c.talentBooks.set}` })
-        ]))
+        ...nameList(next)
       ])
     ]);
   }

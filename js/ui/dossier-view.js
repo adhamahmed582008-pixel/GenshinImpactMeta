@@ -69,9 +69,9 @@ function splitRef(raw) {
 
 function buildItem(raw, kind) {
   const { ref, name } = splitRef(raw);
-  const icon = kind === "artifact" ? artifactIcon(name) : weaponIcon(name);
-  return el("span.build-item" + (kind === "artifact" ? ".build-item--set" : ""), {}, [
-    icon,
+  const isSet = kind === "artifact";
+  return el("span.build-item" + (isSet ? ".build-item--set" : ""), {}, [
+    isSet ? artifactIcon(name) : weaponIcon(name),
     el("span", { text: name }),
     ref ? el("span.build-item__ref", { text: ref }) : null
   ]);

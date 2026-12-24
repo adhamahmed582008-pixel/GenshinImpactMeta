@@ -8,10 +8,6 @@ import { section } from "./section-headings.js";
 // Every slot shows the character's portrait; the swaps sit under it.
 
 
-function indexById(rosterIndex) {
-  return new Map(rosterIndex.map((c) => [c.id, c]));
-}
-
 function slotBlock(slot, byId) {
   const picks = (slot.ids || []).map((id) => byId.get(id)).filter(Boolean);
 
@@ -69,20 +65,16 @@ function rotationBlock(rotations) {
   if (!rotations?.length) return null;
   return el("div", { style: { marginBlockStart: "var(--s-3)" } }, [
     el("span.prio__label", { text: t("teams.rotation") }),
-    ...rotations.map((rotation, index) => {
-      const cleaned = String(rotation).replace(/^Sample Rotation[^:]*:\s*/i, "").replace(/^Sample Rotation\s*/i, "");
-      const steps = cleaned.split(/\s*>\s*/).map((s) => s.trim()).filter(Boolean);
-      return el("div.rotation", {}, [
-        rotations.length > 1 ? el("span.rotation__label", { text: `R${index + 1}` }) : null,
-        el("div.steps", { style: { display: "inline-flex" } },
-          steps.map((step) => el("span.step", { text: step })))
-      ]);
-    })
+    ...rotations.map((rotation, index) => el("div.rotation", {}, [
+      rotations.length > 1 ? el("span.rotation__label", { text: `R${index + 1}` }) : null,
+      el("div.steps", { style: { display: "inline-flex" } },
+        rotationSteps(rotation).map((step) => el("span.step", { text: step })))
+    ]))
   ]);
 }
 
 export function renderTeams(character, { teamsByCharacter, rosterIndex, onSelectCharacter }) {
-  const byId = indexById(rosterIndex);
+  const byId = new Map(rosterIndex.map((character) => [character.id, character]));
   const entry = teamsByCharacter[character.id];
 
   if (!entry?.teams?.length) {

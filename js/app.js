@@ -99,6 +99,13 @@ function parseHash() {
   return { view: VIEWS.includes(view) ? view : "roster", param: param || null };
 }
 
+// Read the hash and remember the character it names, when it names one.
+function readHash() {
+  const { view, param } = parseHash();
+  if (param && characters.some((c) => c.id === param)) state.characterId = param;
+  return { view, param };
+}
+
 function setView(view, { push = true } = {}) {
   state.view = view;
   dom.navButtons.forEach((btn) => {
@@ -266,8 +273,7 @@ function boot() {
   state.theme = store.get("theme", DEFAULT_THEME);
   applyTheme(state.theme);
 
-  const { view, param } = parseHash();
-  if (param && characters.some((c) => c.id === param)) state.characterId = param;
+  const { view } = readHash();
   state.view = view;
 
   paintChrome();
@@ -287,17 +293,15 @@ dom.themeBtn.addEventListener("click", () => {
   applyTheme(state.theme === "night" ? "parchment" : "night");
 });
 
+// toggleLocale fires "localechange", and the listener below redraws the page,
+// so this only has to remember the choice and let the lore view rebuild.
 dom.langBtn.addEventListener("click", () => {
-  const next = toggleLocale();
-  store.set("locale", next);
   state.loreReady = false;
-  paintChrome();
-  renderView();
+  store.set("locale", toggleLocale());
 });
 
 window.addEventListener("hashchange", () => {
-  const { view, param } = parseHash();
-  if (param && characters.some((c) => c.id === param)) state.characterId = param;
+  const { view, param } = readHash();
   if (view !== state.view || param) setView(view, { push: false });
 });
 
