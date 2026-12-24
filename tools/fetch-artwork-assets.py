@@ -127,7 +127,11 @@ def main() -> int:
     lore_ids = set()
     for m in re.finditer(r'"id": "([^"]+)",\s*\n\s*"type": "character"', lore_src):
         lore_ids.add(m.group(1))
-    wanted_ids = list(dict.fromkeys(main_ids + sorted(team_ids) + sorted(lore_ids)))
+    # the whole playable roster: every entry in the roster index except the
+    # Manekin pair, which is a Traveler outfit rather than a character
+    NON_PLAYABLE = {"manekin", "manekina"}
+    roster_ids = [c["id"] for c in roster if c["id"] not in NON_PLAYABLE]
+    wanted_ids = list(dict.fromkeys(main_ids + roster_ids + sorted(team_ids) + sorted(lore_ids)))
     id_to_name = {c["id"]: c["name"] for c in roster}
 
     # weapons and artifact sets referenced by the five dossiers
@@ -182,15 +186,20 @@ def main() -> int:
         print(f"  + {out.relative_to(REPO)}  {size // 1024} KB  {w}x{h}")
         return True
 
+    # the Traveler pair has no entry in the avatar index: the game ships the two
+    # player models under these fixed icon names
+    TRAVELER_ICONS = {"Aether": "UI_AvatarIcon_PlayerBoy", "Lumine": "UI_AvatarIcon_PlayerGirl"}
+
     print("character portraits")
     for cid in wanted_ids:
         name = id_to_name.get(cid, cid)
         entry = avatars_by_name.get(name)
-        if not entry:
+        icon = entry["icon"] if entry else TRAVELER_ICONS.get(name)
+        if not icon:
             missing["portraits"].append(name)
             continue
         out = ASSETS / "character-portraits" / f"{cid}.webp"
-        if grab(YATTA.format(entry["icon"]), "portrait", out, name):
+        if grab(YATTA.format(icon), "portrait", out, name):
             manifest["portraits"][cid] = f"./assets/character-portraits/{cid}.webp"
 
     print("splash art (the five on record only)")

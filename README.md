@@ -120,7 +120,7 @@ js/
   data/artifact-sets.js               artifact sets and bonuses (generated)
   data/weapons.js                     weapons, base ATK, substat, R1 passive (generated)
   data/lore-graph.js                  nodes and mention edges (generated)
-  data/roster-index.js                all 128 characters as a light index (generated)
+  data/roster-index.js                all 128 roster entries as a light index (generated)
   data/artwork-manifest.js            every bundled image path, keyed by character / item
   ui/roster-view.js                   search, filters, card grid
   ui/dossier-view.js                  the character dossier
@@ -138,7 +138,7 @@ js/
   utils/text-formatters.js            initials, star strings, zero padding, escaping
 
 assets/
-  character-portraits/                71 character busts, WebP, up to 300px
+  character-portraits/                126 character busts, WebP, up to 300px
   character-splash-art/               the five on record, WebP, 1100px
   element-icons/                      the seven element glyphs, SVG
   weapon-icons/                       49 weapon icons, WebP, 160px

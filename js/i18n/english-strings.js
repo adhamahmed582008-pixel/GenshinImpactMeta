@@ -17,14 +17,15 @@ export default {
   "tool.lang": "EN",
 
   "roster.eyebrow": "Meta / Roster",
-  "roster.title": "Five characters, patch 7.3",
-  "roster.lede": "Builds, teams, rotations and the talent book schedule, taken from the game's own data at patch 7.3. Pick a character to open the dossier.",
+  "roster.title": "All 126 characters, patch 7.3",
+  "roster.lede": "Every playable character at patch 7.3. Five have a full dossier; the rest show the basics.",
   "roster.search": "Search name, element, weapon, region, material",
   "roster.reset": "Reset",
   "roster.empty": "No entry matches that search.",
   "roster.count": "{shown} of {total} entries",
   "roster.filterElement": "Element",
   "roster.filterWeapon": "Weapon",
+  "roster.noBuild": "No dossier yet",
   "roster.open": "Open dossier",
   "roster.all": "All",
 
@@ -129,6 +130,7 @@ export default {
   "footer.legal": "Fan project. Genshin Impact, its characters, names and artwork belong to HoYoverse. Artwork is shown for identification only; this site is not affiliated with or endorsed by HoYoverse.",
   "footer.source": "Data snapshot {date} · patch {patch} “{name}” · {source}",
 
+  "element.None": "Varies",
   "element.Anemo": "Anemo",
   "element.Geo": "Geo",
   "element.Electro": "Electro",

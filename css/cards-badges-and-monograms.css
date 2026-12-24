@@ -455,3 +455,22 @@
 /* small item icon inside a roster row */
 .card__row dd { display: inline-flex; align-items: center; gap: 6px; justify-content: flex-end; }
 .card__row-icon { width: 18px; height: 18px; object-fit: contain; flex: 0 0 auto; }
+
+/* roster entries without a dossier: same card, no hover lift, no pointer */
+.char-card.is-stub { cursor: default; }
+.char-card.is-stub:hover,
+.char-card.is-stub:focus-visible {
+  border-color: var(--rule);
+  transform: none;
+  box-shadow: none;
+}
+.char-card.is-stub:hover .char-card__portrait { transform: none; }
+.card__note {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  padding: 0 var(--s-4) var(--s-4);
+  margin: 0;
+}

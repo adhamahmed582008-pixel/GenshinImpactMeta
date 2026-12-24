@@ -17,7 +17,7 @@ export default {
   "tool.lang": "ع",
 
   "roster.eyebrow": "الميتا / السجل",
-  "roster.title": "خمس شخصيات، الإصدار 7.3",
+  "roster.title": "كل الشخصيات الـ126، الإصدار 7.3",
   "roster.lede": "بناءات وفرق وتتابعات وجدول كتب المواهب، مأخوذة من بيانات اللعبة نفسها عند الإصدار 7.3. اختر شخصية لتفتح ملفها.",
   "roster.search": "ابحث بالاسم أو العنصر أو السلاح أو المنطقة أو المادة",
   "roster.reset": "إعادة الضبط",
@@ -25,6 +25,7 @@ export default {
   "roster.count": "{shown} من {total} سجلًا",
   "roster.filterElement": "العنصر",
   "roster.filterWeapon": "السلاح",
+  "roster.noBuild": "لا يوجد ملف بعد",
   "roster.open": "افتح الملف",
   "roster.all": "الكل",
 
@@ -129,6 +130,7 @@ export default {
   "footer.legal": "مشروع من محبّي اللعبة. جينشين إمباكت وشخصياتها وأسماؤها ورسوماتها ملك لـ HoYoverse. الرسومات معروضة للتعريف فقط، والموقع غير تابع لـ HoYoverse ولا معتمد منها.",
   "footer.source": "لقطة بيانات {date} · الإصدار {patch} «{name}» · {source}",
 
+  "element.None": "متغيّر",
   "element.Anemo": "أنيمو",
   "element.Geo": "جييو",
   "element.Electro": "إلكترو",

@@ -75,6 +75,7 @@ export function createRoster(ctx) {
     const books = character.talentBooks;
     const bestSet = character.build?.artifacts?.[0]?.sets?.[0] || null;
     const portrait = portraitImage(character, { className: "char-card__portrait" });
+    const hasDossier = character.hasDossier !== false;
 
     const art = el("div.char-card__art", {}, [
       portrait || monogram(character, { index: pad2(index + 1) }),
@@ -83,12 +84,14 @@ export function createRoster(ctx) {
       starsLine(character, { variant: "art" })
     ]);
 
-    return el("button.char-card", {
-      type: "button",
-      style: elementStyle(character.element),
-      "aria-label": `${character.name} — ${t("roster.open")}`,
-      onclick: () => onOpen(character.id)
-    }, [
+    const rows = [
+      character.region ? row(t("card.region"), character.region) : null,
+      books ? row(t("card.books"), books.set) : null,
+      bestSet ? row(t("card.bestSet"), bestSet, artifactIcon(bestSet, { className: "card__row-icon" })) : null,
+      character.released ? row(t("card.released"), character.released) : null
+    ].filter(Boolean);
+
+    const body = [
       art,
       el("div.char-card__head", {}, [
         el("h2.char-card__name", { text: character.name }),
@@ -98,16 +101,28 @@ export function createRoster(ctx) {
           weaponBadge(character.weapon)
         ])
       ]),
-      el("dl.card__rows", {}, [
-        row(t("card.region"), character.region || "—"),
-        row(t("card.books"), books ? `${books.set}` : "—"),
-        row(t("card.bestSet"), bestSet || "—", bestSet ? artifactIcon(bestSet, { className: "card__row-icon" }) : null),
-        row(t("card.released"), character.released || "—")
-      ]),
-      el("div.chips", {}, (books?.days || []).map((day) =>
-        el("span.chip.chip--day", { text: term("day.short", day) })
-      ))
-    ]);
+      el("dl.card__rows", {}, rows),
+      books?.days?.length
+        ? el("div.chips", {}, books.days.map((day) =>
+            el("span.chip.chip--day", { text: term("day.short", day) })
+          ))
+        : el("p.card__note", { text: hasDossier ? "" : t("roster.noBuild") })
+    ];
+
+    // a card without a dossier is not a link: there is nothing behind it yet
+    if (!hasDossier) {
+      return el("div.char-card.is-stub", {
+        style: elementStyle(character.element),
+        "aria-label": character.name
+      }, body);
+    }
+
+    return el("button.char-card", {
+      type: "button",
+      style: elementStyle(character.element),
+      "aria-label": `${character.name} — ${t("roster.open")}`,
+      onclick: () => onOpen(character.id)
+    }, body);
   }
 
   function row(label, value, icon = null) {

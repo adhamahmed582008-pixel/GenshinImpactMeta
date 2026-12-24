@@ -146,8 +146,19 @@ function characterSwitch(container, activeId, onPick) {
 }
 
 /* ------------------------------------------------------------------ views */
+// The roster view lists the whole playable roster; only the characters with a
+// recorded dossier carry build data, the rest are marked as having none.
+const NON_PLAYABLE = new Set(["manekin", "manekina"]);
+const dossierById = new Map(characters.map((c) => [c.id, c]));
+const fullRoster = rosterIndex
+  .filter((c) => !NON_PLAYABLE.has(c.id))
+  .map((c) => {
+    const dossier = dossierById.get(c.id);
+    return dossier ? { ...c, ...dossier, hasDossier: true } : { ...c, hasDossier: false };
+  });
+
 const roster = createRoster({
-  characters,
+  characters: fullRoster,
   ...dom.roster,
   onOpen: (id) => goTo("dossier", id)
 });

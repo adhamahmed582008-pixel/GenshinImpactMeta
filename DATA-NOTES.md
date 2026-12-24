@@ -71,6 +71,10 @@ with no Keqing Mains guide, each with its own source and date.
 
 ## Artwork
 
+Every one of the 126 playable characters has a portrait (124 characters plus the two
+Travelers; the Manekin pair is a Traveler outfit and is not listed as a character).
+The roster view shows all of them; only the five on record carry build data.
+
 Portraits cover every character the app shows: the five on record, everyone named in a
 team composition, and every character node in the lore network (28 characters, all with
 a portrait). coverage
