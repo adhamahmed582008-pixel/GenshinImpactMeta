@@ -37,7 +37,10 @@ function slotBlock(slot, byId) {
             title: pick.name,
             style: elementStyle(pick.element)
           }, [
-            portraitImage(pick) || el("span.slot__swap-glyph", { text: initials(pick.name) })
+            el("span.slot__swap-face", {}, [
+              portraitImage(pick) || el("span.slot__swap-glyph", { text: initials(pick.name) })
+            ]),
+            el("span.slot__swap-name", { text: pick.name })
           ]))
         ])
       : null

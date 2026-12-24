@@ -366,26 +366,35 @@
 }
 .slot__swaps {
   display: flex;
+  flex-direction: column;
   gap: 3px;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  min-height: 26px;
+  align-items: stretch;
+  width: 100%;
 }
+/* One swap: a small face and the name beside it, so the reader never has to
+   guess who the alternative is. */
 .slot__swap {
-  position: relative;
-  width: 26px;
-  height: 26px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px 2px 2px;
   border-radius: var(--r-pill);
   border: 1px solid color-mix(in srgb, var(--el-soft, var(--rule)) 90%, var(--rule));
   background: var(--paper-2);
+  min-width: 0;
+}
+.slot__swap-face {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
   overflow: hidden;
+  flex: 0 0 auto;
   display: grid;
   place-items: center;
-  padding: 0;
 }
-.slot__swap img {
-  /* zoom into the head so a 26px circle still reads as a face */
+.slot__swap-face img {
+  /* zoom into the head so a 20px circle still reads as a face */
   position: absolute;
   width: 210%;
   height: 210%;
@@ -393,6 +402,15 @@
   inset-inline-start: -55%;
   object-fit: cover;
   object-position: top center;
+}
+.slot__swap-name {
+  font-size: 0.625rem;
+  line-height: 1.2;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
 }
 .slot__swap-glyph { font-family: var(--font-mono); font-size: 0.5rem; color: var(--ink-3); }
 .slot__swap-label {
@@ -448,8 +466,9 @@
   .section__head { flex-wrap: wrap; gap: 4px; }
   .comp-slots { gap: 4px; }
   .slot__name { font-size: 0.625rem; }
-  .slot__swap { width: 22px; height: 22px; }
-  .slot__swaps { min-height: 22px; }
+  .slot__swap { padding-inline-end: 5px; }
+  .slot__swap-face { width: 18px; height: 18px; }
+  .slot__swap-name { font-size: 0.5625rem; }
 }
 
 /* small item icon inside a roster row */

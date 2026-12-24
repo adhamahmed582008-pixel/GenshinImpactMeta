@@ -25,7 +25,7 @@ const LEGACY_THEMES = { codex: "parchment", elemental: "night" };
 
 const state = {
   view: "roster",
-  characterId: characters[0]?.id || null,
+  characterId: featuredIds[0] || characters[0]?.id || null,
   theme: store.get("theme", DEFAULT_THEME),
   loreReady: false,
   travelerElement: "Anemo"
@@ -124,8 +124,13 @@ function goTo(view, param = null) {
   location.hash = hash;
 }
 
+// The character a view opens on. A link that names one wins; otherwise start
+// with a featured character, which always has a build and teams, rather than
+// whichever character happens to sit first in the roster.
 function currentCharacter() {
-  return characters.find((c) => c.id === state.characterId) || characters[0];
+  return characters.find((c) => c.id === state.characterId)
+    || characters.find((c) => featuredIds.includes(c.id))
+    || characters[0];
 }
 
 /* ---------------------------------------------------------------- switches */
