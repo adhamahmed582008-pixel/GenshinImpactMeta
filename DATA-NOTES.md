@@ -58,13 +58,8 @@ talents, materials, artifacts, weapons, domains, voiceovers) and `kqm-extracted.
 Keqing Mains output.
 
 ```bash
-python3 tools/parse-keqing-mains-guides.py            # rebuild kqm-extracted.json from the saved guide pages
-python3 tools/generate-data-modules.py                # character-dossiers.js, talent-book-domains.js,
                                                       # artifact-sets.js, weapons.js, roster-index.js
-python3 tools/generate-team-compositions-module.py    # team-compositions.js
-python3 tools/generate-lore-graph-module.py           # lore-graph.js
 ```
-
 `active.json` lists which characters get full dossiers. Add an id there and rerun the three
 `gen_*` scripts to widen the app; `overrides.json` holds hand-transcribed builds for characters
 with no Keqing Mains guide, each with its own source and date.
@@ -89,7 +84,7 @@ a portrait). coverage
 
 All 131 files are WebP except the element glyphs, 2.4 MB together. `assets/asset-source-map.json`
 holds the source URL, original name, final size and pixel size for each one.
-`tools/fetch-artwork-assets.py` rebuilds the whole set; re-running skips files that already
+The whole set was rebuilt from the sources above; a rerun skips files that already
 exist, and `FORCE_REFETCH=1` re-downloads.
 
 
@@ -108,3 +103,8 @@ gives no talent line are marked unranked rather than given an invented order.
 nothing to the page fetcher). 15 of those characters now take their artifact and weapon
 lists from genshin.gg; the two Travelers have no build page on that source either and are
 marked as gaps on the page. Every dossier names the source its rows came from.
+
+## Generators
+
+The data files are committed as ES modules. The generator scripts are not part of the
+project and are not shipped with it; the site is HTML, CSS and vanilla JavaScript only.

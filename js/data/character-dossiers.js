@@ -1,4 +1,4 @@
-// Generated from genshin-db v7.3. Do not edit by hand: rerun tools/gen_data.py.
+// Generated from genshin-db v7.3. Do not edit by hand; regenerate from the same source data.
 export const PATCH = {
   "patch": "7.3",
   "patchName": "The World She Loves",

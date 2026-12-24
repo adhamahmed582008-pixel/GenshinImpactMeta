@@ -171,7 +171,7 @@ the note column is the app's own one-line summary, and the dossier says so under
 
 Keqing Mains quick guides are the source for build data. Their pages sit behind a bot wall,
 so the characters whose guide could not be read take their artifact and weapon lists from
-genshin.gg instead (`tools/fetch-builds-from-genshin-gg.py`), and the dossier credits whichever
+genshin.gg instead (generated outside the project), and the dossier credits whichever
 source that character's rows came from. Mitya is the one hand-transcribed character, credited
 to Mobalytics.
 
@@ -180,8 +180,6 @@ to Mobalytics.
 Every image in `assets/` is fetched, trimmed and downscaled by one script:
 
 ```bash
-python3 tools/fetch-artwork-assets.py      # needs network; skips files that already exist
-FORCE_REFETCH=1 python3 tools/fetch-artwork-assets.py   # re-download everything
 ```
 
 It reads the icon names from the yatta indexes, downloads from the public asset mirrors

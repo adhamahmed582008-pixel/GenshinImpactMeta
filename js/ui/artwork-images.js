@@ -3,7 +3,7 @@
 // typographic monogram instead of showing a broken frame.
 //
 // Paths come from js/data/artwork-manifest.js, which
-// tools/fetch-artwork-assets.py generates. Sources and credits for each file:
+// js/data/artwork-manifest.js. Sources and credits for each file:
 // assets/asset-source-map.json
 
 import { el } from "../utils/dom-builders.js";
