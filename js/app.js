@@ -99,10 +99,12 @@ function parseHash() {
   return { view: VIEWS.includes(view) ? view : "roster", param: param || null };
 }
 
-// Read the hash and remember the character it names, when it names one.
+// Read the hash and remember the character it names, when it names one. Ids are
+// lowercase, so a hand-typed "#/dossier/Furina" still finds her.
 function readHash() {
   const { view, param } = parseHash();
-  if (param && characters.some((c) => c.id === param)) state.characterId = param;
+  const named = param && characters.find((c) => c.id.toLowerCase() === param.toLowerCase());
+  if (named) state.characterId = named.id;
   return { view, param };
 }
 
