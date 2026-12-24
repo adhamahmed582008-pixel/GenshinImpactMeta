@@ -31,7 +31,7 @@ function buildModel(graph, rosterIds) {
 }
 
 function seedPositions(nodes, width, height) {
-  const rings = { character: 0.34, faction: 0.62, region: 0.86 };
+  const rings = { character: 0.66, faction: 0.62, region: 0.86 };
   const groups = { character: [], faction: [], region: [] };
   nodes.forEach((n) => (groups[n.type] || groups.character).push(n));
   const cx = width / 2;
@@ -114,10 +114,19 @@ function simulate(model, width, height, ticks = 320) {
 export function createLoreNetwork(ctx) {
   const { svg, stage, inspector, legendEl, searchEl, resetEl, graph, rosterIndex, onOpenCharacter } = ctx;
   const rosterIds = new Set(rosterIndex.map((c) => c.id));
-  const model = buildModel(graph, rosterIds);
+  // the graph is the characters and the voice lines between them; factions and
+  // regions are shown on the inspector instead of as nodes
+  const characterNodes = graph.nodes.filter((node) => node.type === "character");
+  const characterIds = new Set(characterNodes.map((node) => node.id));
+  const model = buildModel({
+    nodes: characterNodes,
+    edges: graph.edges.filter((edge) => edge.type === "mentioned_by"
+      && characterIds.has(edge.source) && characterIds.has(edge.target))
+  }, rosterIds);
   const state = {
     k: 1, tx: 0, ty: 0,
-    filters: new Set(["mentioned_by", "faction_ally", "region"]),
+    showLines: false,
+    filters: new Set(["mentioned_by"]),
     selectedId: null,
     focusId: null,
     dragging: null,
@@ -229,6 +238,7 @@ export function createLoreNetwork(ctx) {
       if (wrap) wrap.style.transform = `translate(${(node.x - node.r).toFixed(1)}px, ${(node.y - node.r).toFixed(1)}px)`;
     });
 
+    const active = state.selectedId || state.focusId;
     model.edges.forEach((edge, i) => {
       const line = edgeEls.get(i);
       if (!line) return;
@@ -236,8 +246,10 @@ export function createLoreNetwork(ctx) {
       line.setAttribute("y1", edge.sourceNode.y.toFixed(1));
       line.setAttribute("x2", edge.targetNode.x.toFixed(1));
       line.setAttribute("y2", edge.targetNode.y.toFixed(1));
-      line.classList.toggle("is-hidden", !state.filters.has(edge.type));
-      line.style.display = state.filters.has(edge.type) ? "" : "none";
+      const touches = edge.source === active || edge.target === active;
+      const visible = state.showLines || touches;
+      line.classList.toggle("is-hidden", !visible);
+      line.style.display = visible ? "" : "none";
     });
 
     model.nodes.forEach((node) => {
@@ -504,24 +516,18 @@ export function createLoreNetwork(ctx) {
   /* -------------------------------------------------------------- controls */
   function renderLegend() {
     clear(legendEl);
-    Object.entries(EDGE_LABEL).forEach(([type, key]) => {
-      const on = state.filters.has(type);
-      legendEl.append(el("button.legend__btn", {
-        type: "button",
-        "aria-pressed": on ? "true" : "false",
-        onclick: () => {
-          if (on) state.filters.delete(type);
-          else state.filters.add(type);
-          renderLegend();
-          paint();
-        }
-      }, [
-        el("span" + (type === "mentioned_by" ? ".legend__swatch" : ".legend__swatch.legend__swatch--dot"), {
-          style: { "--swatch": type === "mentioned_by" ? "var(--accent)" : "var(--rule-strong)" }
-        }),
-        el("span", { text: t(key) })
-      ]));
-    });
+    legendEl.append(el("button.legend__btn", {
+      type: "button",
+      "aria-pressed": state.showLines ? "true" : "false",
+      onclick: () => {
+        state.showLines = !state.showLines;
+        renderLegend();
+        paint();
+      }
+    }, [
+      el("span.legend__swatch", { style: { "--swatch": "var(--accent)" } }),
+      el("span", { text: t("lore.legend.mention") })
+    ]));
   }
 
   searchEl.addEventListener("input", () => {

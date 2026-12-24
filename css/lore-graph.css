@@ -39,7 +39,9 @@
   color: var(--ink-2);
   transition: opacity var(--dur-1) var(--ease), border-color var(--dur-1) var(--ease);
 }
-.legend__btn[aria-pressed="false"] { opacity: 0.4; text-decoration: line-through; }
+/* the one legend control is a switch, not a filter: the off state stays legible */
+.legend__btn[aria-pressed="false"] { opacity: 0.75; }
+.legend__btn[aria-pressed="false"] .legend__swatch { background: transparent; border: 1px solid var(--rule-strong); }
 .legend__btn:hover { border-color: var(--rule-strong); }
 .legend__swatch {
   width: 16px;

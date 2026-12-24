@@ -110,7 +110,7 @@ css/
   tables-steps-and-drawer.css         tables, chips, rotation step pills, empty states, drawer
   character-dossier.css               dossier rail and splash hero, talent priority, build rows
   talent-domains.css                  portrait stack and avatar chips on the book-schedule cards
-  lore-graph.css                      graph stage, portrait layer, legend, node inspector
+  lore-graph.css                      graph stage, portrait layer, line switch, node inspector
 
 js/
   app.js                              router, view state, shortcuts, theme and locale switches
@@ -126,7 +126,7 @@ js/
   ui/dossier-view.js                  the character dossier
   ui/teams-view.js                    archetypes, comps, rotations
   ui/domains-view.js                  schedule, today per server, who needs what, portraits per set
-  ui/lore-graph-view.js               force layout with portrait nodes, pan and zoom, inspector
+  ui/lore-graph-view.js               character-only force layout, lines on demand, inspector
   ui/artwork-images.js                the one place a view asks for a portrait or an icon
   ui/character-badges-and-monograms.js  element and weapon badges, stars, monogram fallback
   ui/section-headings.js              the ruled section head used by every long view
