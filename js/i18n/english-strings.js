@@ -62,6 +62,7 @@ export default {
   "dossier.note": "Why",
   "dossier.pick": "Pick",
   "dossier.biS": "Best in slot",
+  "dossier.noList": "The guide for this character has no list we could read. Nothing is shown rather than guessed.",
   "dossier.sourceNote": "Short summaries written from the source, not quotes.",
   "dossier.buildMissing": "No build for this character yet. What is above is checked game data. The build fields stay empty rather than guessed.",
   "dossier.slotNormal": "Normal",

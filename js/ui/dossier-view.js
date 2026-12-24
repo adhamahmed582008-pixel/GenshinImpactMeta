@@ -165,7 +165,9 @@ export function renderDossier(character, { characters, onSelect }) {
   if (artifacts || weapons) {
     const sourceNote = [el("p.table__note", { text: t("dossier.sourceNote"), style: { marginBlockStart: "var(--s-3)" } })];
     if (artifacts) body.append(section("dossier.artifacts", [artifacts, ...sourceNote]));
+    else body.append(section("dossier.artifacts", [el("p.table__note", { text: t("dossier.noList") })]));
     if (weapons) body.append(section("dossier.weapons", [weapons]));
+    else body.append(section("dossier.weapons", [el("p.table__note", { text: t("dossier.noList") })]));
   } else {
     body.append(section("dossier.artifacts", [
       el("div.callout", {}, [
