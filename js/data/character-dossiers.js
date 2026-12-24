@@ -125,7 +125,7 @@ export const characters = [
      "weapons": [
       "Chain Breaker"
      ],
-     "note": ""
+     "note": "ATK substat. For every party member from Natlan or who has a different Elemental Type from the equipping."
     },
     {
      "label": "Song of Stillness",
@@ -264,7 +264,7 @@ export const characters = [
      "weapons": [
       "End of the Line"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Triggers the Flowrider effect after using an Elemental Skill."
     },
     {
      "label": "Sacrificial Bow",
@@ -678,14 +678,14 @@ export const characters = [
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Gain a 12% Elemental DMG Bonus for all elements and receive the might of the Mistsplitter's."
     },
     {
      "label": "Festering Desire",
      "weapons": [
       "Festering Desire"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Increases Elemental Skill DMG by 16% and Elemental Skill CRIT Rate by 6%."
     },
     {
      "label": "Sapwood Blade",
@@ -713,7 +713,7 @@ export const characters = [
      "weapons": [
       "Iron Sting"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. Dealing Elemental DMG increases all DMG by 6% for 6s."
     },
     {
      "label": "Favonius Sword",
@@ -1009,7 +1009,7 @@ export const characters = [
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. Party members other than the equipping character will provide the equipping character with buffs based."
     },
     {
      "label": "Sacrificial Fragments",
@@ -1030,7 +1030,7 @@ export const characters = [
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. CRIT Hits have a 60% chance to generate a small amount of Elemental Particles."
     }
    ],
    "source": {
@@ -1334,21 +1334,21 @@ export const characters = [
      "sets": [
       "Viridescent Venerer"
      ],
-     "note": ""
+     "note": "Increases Swirl reaction DMG dealt by 60%, and Stellar Swirl reaction DMG dealt by 20%."
     },
     {
      "label": "4pc Celestial Gift",
      "sets": [
       "Celestial Gift"
      ],
-     "note": ""
+     "note": "Passive: If the equipping character has completed Witch's Homework, after they use an Elemental Skill."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Passive: After the equipping character triggers a reaction related to their Elemental Type."
     },
     {
      "label": "4pc Noblesse Oblige",
@@ -1375,7 +1375,7 @@ export const characters = [
      "weapons": [
       "Oathsworn Eye"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Energy Recharge by 24% for 10s after using an Elemental Skill."
     },
     {
      "label": "Oathsworn Eye",
@@ -1417,7 +1417,7 @@ export const characters = [
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "HP substat."
     }
    ],
    "source": {
@@ -1522,7 +1522,7 @@ export const characters = [
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Increases all DMG by 8%."
     },
     {
      "label": "Favonius Greatsword",
@@ -2208,14 +2208,14 @@ export const characters = [
      "weapons": [
       "Elegy for the End"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. A part of the \"Millennial Movement\" that wanders amidst the winds."
     },
     {
      "label": "5★ The Daybreak Chronicles",
      "weapons": [
       "The Daybreak Chronicles"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. The equipping character gains Stirring Dawn Breeze: 3s after leaving combat, Normal Attack, Elemental Skill."
     },
     {
      "label": "5★ Astral Vulture's Crimson Plumage, Polar Star, Aqua Simulacra, Hunter's Path",
@@ -2225,7 +2225,7 @@ export const characters = [
       "Aqua Simulacra",
       "Hunter's Path"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. For 12s after triggering a Swirl or Stellar Swirl reaction, ATK increases by 24%."
     },
     {
      "label": "5★ Thundering Pulse, The First Great Magic, Skyward Harp",
@@ -2241,7 +2241,7 @@ export const characters = [
      "weapons": [
       "The Stringless"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. Increases Elemental Skill and Elemental Burst DMG by 24%."
     },
     {
      "label": "4★ Mouun's Moon, Alley Hunter",
@@ -2249,7 +2249,7 @@ export const characters = [
       "Mouun's Moon",
       "Alley Hunter"
      ],
-     "note": ""
+     "note": "ATK substat. For every point of the entire party's combined maximum Energy capacity."
     },
     {
      "label": "Mouun's Moon",
@@ -2263,7 +2263,7 @@ export const characters = [
      "weapons": [
       "Favonius Warbow"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. CRIT Hits have a 60% chance to generate a small amount of Elemental Particles."
     },
     {
      "label": "4★ Cloudforged, Windblume Ode",
@@ -2279,14 +2279,14 @@ export const characters = [
       "Song of Stillness",
       "Chain Breaker"
      ],
-     "note": ""
+     "note": "ATK substat. Passive: After the wielder is healed, they will deal 16% more DMG for 8s."
     },
     {
      "label": "3★ Raven Bow",
      "weapons": [
       "Raven Bow"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. Increases DMG against opponents affected by Hydro or Pyro by 12%."
     }
    ],
    "source": {
@@ -2845,7 +2845,7 @@ export const characters = [
      "weapons": [
       "Skyward Spine"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Increases CRIT Rate by 8% and increases Normal ATK SPD by 12%."
     },
     {
      "label": "Deathmatch",
@@ -3295,7 +3295,7 @@ export const characters = [
      "weapons": [
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Passive: After defeating an opponent, ATK is increased by 12% for 30s."
     },
     {
      "label": "Blackcliff Slasher",
@@ -4258,7 +4258,7 @@ export const characters = [
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Passive: After leaving combat for 3s, DMG dealt increased by 50%."
     },
     {
      "label": "4pc Emblem of Severed Fate",
@@ -4674,7 +4674,7 @@ export const characters = [
      "weapons": [
       "Xiphos' Moonlight"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. The following effect will trigger every 10s: The equipping character will gain 0.036% Energy Recharge."
     },
     {
      "label": "Any ER / DEF% Sword That is Already Leveled and Not in Use",
@@ -4914,7 +4914,7 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Passive: When an Elemental Skill hits an opponent."
     },
     {
      "label": "4pc Archaic Petra",
@@ -5397,7 +5397,7 @@ export const characters = [
       "Sacrificial Greatsword",
       "Katsuragikiri Nagamasa"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. CRIT Hits have a 60% chance to generate a small amount of Elemental Particles."
     }
    ],
    "source": {
@@ -5888,28 +5888,28 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst increases all party members' ATK by 20% for 12s."
     },
     {
      "label": "4pc Deepwood Memories",
      "sets": [
       "Deepwood Memories"
      ],
-     "note": ""
+     "note": "Passive: After Elemental Skills or Bursts hit opponents, the targets' Dendro RES will be decreased by 30% for 8s."
     },
     {
      "label": "4pc Instructor",
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Passive: Upon triggering an Elemental Reaction, increases all party members' Elemental Mastery by 120 for 8s."
     },
     {
      "label": "4pc The Exile",
      "sets": [
       "The Exile"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst regenerates 2 Energy for all party members every 2s for 6s."
     },
     {
      "label": "2pc Emblem of Severed Fate",
@@ -5925,70 +5925,70 @@ export const characters = [
      "weapons": [
       "Favonius Greatsword"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. CRIT Hits have a 60% chance to generate a small amount of Elemental Particles."
     },
     {
      "label": "Sacrificial Greatsword",
      "weapons": [
       "Sacrificial Greatsword"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Passive: After damaging an opponent with an Elemental Skill."
     },
     {
      "label": "Katsuragikiri Nagamasa",
      "weapons": [
       "Katsuragikiri Nagamasa"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Increases Elemental Skill DMG by 6%."
     },
     {
      "label": "Forest Regalia",
      "weapons": [
       "Forest Regalia"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Passive: After triggering Burning, Quicken, Aggravate, Spread, Bloom, Lunar-Bloom, Hyperbloom, or Burgeon."
     },
     {
      "label": "Serpent Spine",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Passive: Every 4s a character is on the field."
     },
     {
      "label": "Rainslasher",
      "weapons": [
       "Rainslasher"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. Increases DMG against opponents affected by Hydro or Electro by 20%."
     },
     {
      "label": "Makhaira Aquamarine",
      "weapons": [
       "Makhaira Aquamarine"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. The following effect will trigger every 10s: The equipping character will gain 24% of their Elemental."
     },
     {
      "label": "Blackcliff Slasher",
      "weapons": [
       "Blackcliff Slasher"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Passive: After defeating an opponent, ATK is increased by 12% for 30s."
     },
     {
      "label": "Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "ATK substat."
     },
     {
      "label": "The Bell",
      "weapons": [
       "The Bell"
      ],
-     "note": ""
+     "note": "HP substat. Taking DMG generates a shield which absorbs DMG up to 20% of Max HP."
     },
     {
      "label": "The Bell",
@@ -6280,7 +6280,7 @@ export const characters = [
      "weapons": [
       "Vortex Vanquisher"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Shield Strength by 20%."
     },
     {
      "label": "5★ Skyward Spine, Engulfing Lightning",
@@ -6410,7 +6410,7 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst increases all party members' ATK by 20% for 12s."
     },
     {
      "label": "2pc Mixed Sets",
@@ -6426,7 +6426,7 @@ export const characters = [
      "weapons": [
       "Symphonist of Scents"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. ATK is increased by 12%."
     },
     {
      "label": "Symphonist of Scents",
@@ -6635,14 +6635,14 @@ export const characters = [
      "weapons": [
       "Lumidouce Elegy"
      ],
-     "note": ""
+     "note": "CRIT Rate substat."
     },
     {
      "label": "Symphonist of Scents",
      "weapons": [
       "Symphonist of Scents"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. ATK is increased by 12%."
     },
     {
      "label": "Calamity Queller",
@@ -6656,7 +6656,7 @@ export const characters = [
      "weapons": [
       "Crimson Moon's Semblance"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Grants a Bond of Life equal to 25% of Max HP when a Charged Attack hits."
     },
     {
      "label": "Primordial Jade Winged-Spear",
@@ -6733,7 +6733,7 @@ export const characters = [
      "weapons": [
       "Favonius Lance"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. CRIT Hits have a 60% chance to generate a small amount of Elemental Particles."
     },
     {
      "label": "Favonius Lance",
@@ -6810,21 +6810,21 @@ export const characters = [
      "sets": [
       "Thundering Fury"
      ],
-     "note": ""
+     "note": "Increases the DMG caused by Overloaded, Electro-Charged, Superconduct, and Hyperbloom by 40%."
     },
     {
      "label": "4pc Thundersoother",
      "sets": [
       "Thundersoother"
      ],
-     "note": ""
+     "note": "Increases DMG against opponents affected by Electro by 35%."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Within 8s of triggering an Elemental Reaction."
     },
     {
      "label": "2pc Shimenawa's Reminiscence",
@@ -6840,28 +6840,28 @@ export const characters = [
      "weapons": [
       "Mistsplitter Reforged"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Gain a 12% Elemental DMG Bonus for all elements and receive the might of the Mistsplitter's."
     },
     {
      "label": "2",
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "CRIT Rate substat."
     },
     {
      "label": "3",
      "weapons": [
       "Haran Geppaku Futsu"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Obtain 12% All Elemental DMG Bonus."
     },
     {
      "label": "4",
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. A part of the \"Millennial Movement\" that wanders amidst the winds."
     },
     {
      "label": "5",
@@ -6943,14 +6943,14 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Increases Elemental Burst DMG by 25% of Energy Recharge."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst increases all party members' ATK by 20% for 12s."
     },
     {
      "label": "2pc Shimenawa's Reminiscence",
@@ -7267,7 +7267,7 @@ export const characters = [
      "weapons": [
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. HP is increased by 16%."
     },
     {
      "label": "The Widsith",
@@ -7733,7 +7733,7 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Passive: When an Elemental Skill hits an opponent."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
@@ -7749,28 +7749,28 @@ export const characters = [
      "weapons": [
       "Engulfing Lightning"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. ATK increased by 28% of Energy Recharge over the base 100%."
     },
     {
      "label": "2",
      "weapons": [
       "Staff of Homa"
      ],
-     "note": ""
+     "note": "CRIT DMG substat."
     },
     {
      "label": "3",
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. On hit, increases ATK by 3.2% for 6s."
     },
     {
      "label": "4",
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. The equipping character gains 52% of their Elemental Mastery as bonus ATK."
     },
     {
      "label": "5",
@@ -7933,7 +7933,7 @@ export const characters = [
      "weapons": [
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. DEF is increased by 28%."
     },
     {
      "label": "Song of Broken Pines",
@@ -8668,7 +8668,7 @@ export const characters = [
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Increases Elemental Skill DMG by 20%."
     },
     {
      "label": "2pc Deepwood Memories",
@@ -8689,7 +8689,7 @@ export const characters = [
      "sets": [
       "Golden Troupe"
      ],
-     "note": ""
+     "note": "Increases Elemental Skill DMG by 20%."
     },
     {
      "label": "4pc Golden Troupe",
@@ -10108,7 +10108,7 @@ export const characters = [
      "sets": [
       "Night of the Sky's Unveiling"
      ],
-     "note": ""
+     "note": "Passive: When nearby party members trigger Lunar Reactions, if the equipping character is on the field."
     },
     {
      "label": "4pc Gilded Dreams",
@@ -10139,7 +10139,7 @@ export const characters = [
       "Surf's Up",
       "Tome of the Eternal Flow"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Max HP increased by 20%."
     },
     {
      "label": "4★ Dawning Frost",
@@ -10259,7 +10259,7 @@ export const characters = [
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Increases Elemental Mastery by 80."
     }
    ],
    "weapons": [
@@ -10303,7 +10303,7 @@ export const characters = [
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Increases ATK by 20% and grants the might of the Thunder Emblem."
     },
     {
      "label": "Prototype Crescent",
@@ -10740,7 +10740,7 @@ export const characters = [
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Passive: When the character equipping this artifact set heals a character in the party."
     },
     {
      "label": "2pc combination of Maiden Beloved",
@@ -11167,7 +11167,7 @@ export const characters = [
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Within 8s of triggering an Elemental Reaction."
     },
     {
      "label": "4pc Flower of Paradise Lost (FoPL)",
@@ -11229,7 +11229,7 @@ export const characters = [
      "weapons": [
       "A Thousand Floating Dreams"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. Party members other than the equipping character will provide the equipping character with buffs based."
     },
     {
      "label": "4",
@@ -11360,7 +11360,7 @@ export const characters = [
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. A part of the \"Millennial Movement\" that wanders amidst the winds."
     },
     {
      "label": "5★ Peak Patrol Song (PPS)",
@@ -11376,7 +11376,7 @@ export const characters = [
       "Sapwood Blade",
       "Festering Desire"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Increases Elemental Skill CRIT Rate by 8%."
     }
    ],
    "source": {
@@ -11535,7 +11535,7 @@ export const characters = [
      "weapons": [
       "Light of Foliar Incision"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. CRIT Rate is increased by 4%."
     },
     {
      "label": "Harbinger of Dawn",
@@ -11719,7 +11719,7 @@ export const characters = [
       "Uraku Misugiri",
       "Light of Foliar Incision"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Normal Attack DMG is increased by 16% and Elemental Skill DMG is increased by 24%."
     },
     {
      "label": "Uraku Misugiri",
@@ -11813,14 +11813,14 @@ export const characters = [
      "weapons": [
       "Amenoma Kageuchi"
      ],
-     "note": ""
+     "note": "ATK substat. Passive: After casting an Elemental Skill, gain 1 Succession Seed."
     },
     {
      "label": "Amenoma Kageuchi",
      "weapons": [
       "Amenoma Kageuchi"
      ],
-     "note": ""
+     "note": "ATK substat. Passive: After casting an Elemental Skill, gain 1 Succession Seed."
     }
    ],
    "source": {
@@ -11896,14 +11896,14 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst increases all party members' ATK by 20% for 12s."
     },
     {
      "label": "4pc Tenacity of the Millelith",
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Passive: When an Elemental Skill hits an opponent."
     },
     {
      "label": "2pc Emblem of Severed Fate",
@@ -11917,7 +11917,7 @@ export const characters = [
      "sets": [
       "Scholar"
      ],
-     "note": ""
+     "note": "Gaining Elemental Particles or Orbs gives 3 Energy to all party members who have a bow."
     }
    ],
    "weapons": [
@@ -11926,35 +11926,35 @@ export const characters = [
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "HP substat."
     },
     {
      "label": "2",
      "weapons": [
       "Favonius Codex"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. CRIT Hits have a 60% chance to generate a small amount of Elemental Particles."
     },
     {
      "label": "3",
      "weapons": [
       "Prototype Amber"
      ],
-     "note": ""
+     "note": "HP substat. Using an Elemental Burst regenerates 4 Energy every 2s for 6s."
     },
     {
      "label": "4",
      "weapons": [
       "Wine and Song"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Hitting an opponent with a Normal Attack decreases the Stamina consumption of Sprint or Alternate Sprint."
     },
     {
      "label": "5",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Passive: When the character takes the field, they will gain a random theme song for 10s."
     }
    ],
    "source": {
@@ -12486,7 +12486,7 @@ export const characters = [
      "weapons": [
       "Thrilling Tales of Dragon Slayers"
      ],
-     "note": ""
+     "note": "HP substat."
     },
     {
      "label": "4★ Favonius Codex",
@@ -12746,7 +12746,7 @@ export const characters = [
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Increases Elemental Mastery by 80."
     }
    ],
    "weapons": [
@@ -12943,14 +12943,14 @@ export const characters = [
      "sets": [
       "Ocean-Hued Clam"
      ],
-     "note": ""
+     "note": "Passive: When the character equipping this artifact set heals a character in the party."
     },
     {
      "label": "4pc Song of Days Past (SoDP)",
      "sets": [
       "Song of Days Past"
      ],
-     "note": ""
+     "note": "Passive: When the equipping character heals a party member, the Yearning effect will be created for 6s."
     }
    ],
    "weapons": [
@@ -13728,7 +13728,7 @@ export const characters = [
      "sets": [
       "Desert Pavilion Chronicle"
      ],
-     "note": ""
+     "note": "Passive: When Charged Attacks hit opponents, the equipping character's Normal Attack SPD will increase by 10% while Normal, Charged."
     },
     {
      "label": "4pc Retracing Bolide",
@@ -14413,7 +14413,7 @@ export const characters = [
       "Portable Power Saw",
       "The Bell"
      ],
-     "note": ""
+     "note": "HP substat. Passive: When the wielder is healed or heals others."
     }
    ],
    "source": {
@@ -14510,14 +14510,14 @@ export const characters = [
      "weapons": [
       "Beacon of the Reed Sea"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Passive: After the character's Elemental Skill hits an opponent."
     },
     {
      "label": "Wolf's Gravestone",
      "weapons": [
       "Wolf's Gravestone"
      ],
-     "note": ""
+     "note": "ATK substat."
     },
     {
      "label": "Serpent Spine",
@@ -14545,7 +14545,7 @@ export const characters = [
      "weapons": [
       "Luxurious Sea-Lord"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Elemental Burst DMG by 12%."
     }
    ],
    "source": {
@@ -15047,14 +15047,14 @@ export const characters = [
      "weapons": [
       "Staff of the Scarlet Sands"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. The equipping character gains 52% of their Elemental Mastery as bonus ATK."
     },
     {
      "label": "Primordial Jade Winged-Spear",
      "weapons": [
       "Primordial Jade Winged-Spear"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. On hit, increases ATK by 3.2% for 6s."
     },
     {
      "label": "Deathmatch",
@@ -15191,7 +15191,7 @@ export const characters = [
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Increases Elemental Mastery by 80."
     },
     {
      "label": "Fragment of Harmonic Whimsy (Whimsy)",
@@ -15395,7 +15395,7 @@ export const characters = [
      "weapons": [
       "Skyward Harp"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Increases CRIT DMG by 20%."
     },
     {
      "label": "Amos' Bow",
@@ -15561,7 +15561,7 @@ export const characters = [
      "sets": [
       "Instructor"
      ],
-     "note": ""
+     "note": "Passive: Upon triggering an Elemental Reaction, increases all party members' Elemental Mastery by 120 for 8s."
     },
     {
      "label": "4pc Deepwood Memories",
@@ -15742,7 +15742,7 @@ export const characters = [
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Passive: After the equipping character triggers a reaction related to their Elemental Type."
     }
    ],
    "weapons": [
@@ -16032,7 +16032,7 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Increases Elemental Burst DMG by 25% of Energy Recharge."
     }
    ],
    "weapons": [
@@ -16172,7 +16172,7 @@ export const characters = [
      "sets": [
       "Pale Flame"
      ],
-     "note": ""
+     "note": "Passive: When an Elemental Skill hits an opponent, ATK is increased by 9% for 7s."
     },
     {
      "label": "2pc Emblem of Severed Fate",
@@ -16195,35 +16195,35 @@ export const characters = [
      "weapons": [
       "Redhorn Stonethresher"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. DEF is increased by 28%."
     },
     {
      "label": "2",
      "weapons": [
       "Skyward Pride"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Increases all DMG by 8%."
     },
     {
      "label": "3",
      "weapons": [
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Passive: Every 4s a character is on the field."
     },
     {
      "label": "4",
      "weapons": [
       "The Unforged"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Shield Strength by 20%."
     },
     {
      "label": "5",
      "weapons": [
       "Song of Broken Pines"
      ],
-     "note": ""
+     "note": "Physical DMG Bonus substat. A part of the \"Millennial Movement\" that wanders amidst the winds."
     }
    ],
    "talentPriority": null,
@@ -16303,21 +16303,21 @@ export const characters = [
      "sets": [
       "Crimson Witch of Flames"
      ],
-     "note": ""
+     "note": "Increases Overloaded, Burning, and Burgeon DMG by 40%."
     },
     {
      "label": "4pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Within 8s of triggering an Elemental Reaction."
     },
     {
      "label": "4pc Wanderer's Troupe",
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
     }
    ],
    "weapons": [
@@ -16326,35 +16326,35 @@ export const characters = [
      "weapons": [
       "Skyward Atlas"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Elemental DMG Bonus by 12%."
     },
     {
      "label": "2",
      "weapons": [
       "Memory of Dust"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Shield Strength by 20%."
     },
     {
      "label": "3",
      "weapons": [
       "Lost Prayer to the Sacred Winds"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Increases Movement SPD by 10%."
     },
     {
      "label": "4",
      "weapons": [
       "Kagura's Verity"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Using an Elemental Skill grants the Kagura Dance effect."
     },
     {
      "label": "5",
      "weapons": [
       "The Widsith"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Passive: When the character takes the field, they will gain a random theme song for 10s."
     }
    ],
    "source": {
@@ -16560,7 +16560,7 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst increases all party members' ATK by 20% for 12s."
     },
     {
      "label": "2pc Blizzard Strayer",
@@ -16574,14 +16574,14 @@ export const characters = [
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Increases Elemental Burst DMG by 25% of Energy Recharge."
     },
     {
      "label": "2pc Gilded Dreams",
      "sets": [
       "Gilded Dreams"
      ],
-     "note": ""
+     "note": "Increases Elemental Mastery by 80."
     }
    ],
    "weapons": [
@@ -16590,35 +16590,35 @@ export const characters = [
      "weapons": [
       "Thundering Pulse"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Increases ATK by 20% and grants the might of the Thunder Emblem."
     },
     {
      "label": "2",
      "weapons": [
       "Polar Star"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Elemental Skill and Elemental Burst DMG increased by 12%."
     },
     {
      "label": "3",
      "weapons": [
       "Skyward Harp"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Increases CRIT DMG by 20%."
     },
     {
      "label": "4",
      "weapons": [
       "The Stringless"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. Increases Elemental Skill and Elemental Burst DMG by 24%."
     },
     {
      "label": "5",
      "weapons": [
       "The Viridescent Hunt"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Passive: Upon hit, Normal and Charged Attacks have a 50% chance to generate a Cyclone."
     }
    ],
    "source": {
@@ -16760,7 +16760,7 @@ export const characters = [
      "sets": [
       "Tenacity of the Millelith"
      ],
-     "note": ""
+     "note": "Passive: When an Elemental Skill hits an opponent."
     },
     {
      "label": "4pc Ocean-Hued Clam",
@@ -17502,7 +17502,7 @@ export const characters = [
      "weapons": [
       "Skyward Spine"
      ],
-     "note": ""
+     "note": "Energy Recharge substat. Increases CRIT Rate by 8% and increases Normal ATK SPD by 12%."
     },
     {
      "label": "4★ Missive Windspear, Tamayuratei no Ohanashi, Wavebreaker's Fin",
@@ -17924,56 +17924,56 @@ export const characters = [
      "sets": [
       "Blizzard Strayer"
      ],
-     "note": ""
+     "note": "Passive: When a character attacks an opponent affected by Cryo, their CRIT Rate is increased by 20%."
     },
     {
      "label": "4pc Marechaussee Hunter",
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Passive: When current HP increases or decreases, CRIT Rate will be increased by 12% for 5s."
     },
     {
      "label": "4pc Wanderer's Troupe",
      "sets": [
       "Wanderer's Troupe"
      ],
-     "note": ""
+     "note": "Increases Charged Attack DMG by 35% if the character uses a Catalyst or a Bow."
     },
     {
      "label": "4pc Shimenawa's Reminiscence",
      "sets": [
       "Shimenawa's Reminiscence"
      ],
-     "note": ""
+     "note": "Passive: When casting an Elemental Skill, if the character has 15 or more Energy."
     },
     {
      "label": "4pc Unfinished Reverie",
      "sets": [
       "Unfinished Reverie"
      ],
-     "note": ""
+     "note": "Passive: After leaving combat for 3s, DMG dealt increased by 50%."
     },
     {
      "label": "4pc Noblesse Oblige",
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst increases all party members' ATK by 20% for 12s."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City",
      "sets": [
       "Scroll of the Hero of Cinder City"
      ],
-     "note": ""
+     "note": "Passive: After the equipping character triggers a reaction related to their Elemental Type."
     },
     {
      "label": "4pc Emblem of Severed Fate",
      "sets": [
       "Emblem of Severed Fate"
      ],
-     "note": ""
+     "note": "Increases Elemental Burst DMG by 25% of Energy Recharge."
     },
     {
      "label": "4pc Emblem of Severed Fate",
@@ -18185,7 +18185,7 @@ export const characters = [
      "weapons": [
       "Amos' Bow"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Normal and Charged Attack DMG by 12%."
     },
     {
      "label": "The Daybreak Chronicles",
@@ -18338,7 +18338,7 @@ export const characters = [
      "sets": [
       "Marechaussee Hunter"
      ],
-     "note": ""
+     "note": "Passive: When current HP increases or decreases, CRIT Rate will be increased by 12% for 5s."
     },
     {
      "label": "4pc Unfinished Reverie (UR)",
@@ -18415,7 +18415,7 @@ export const characters = [
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. A part of the \"Millennial Movement\" that wanders amidst the winds."
     },
     {
      "label": "4★ Favonius Sword",
@@ -18429,7 +18429,7 @@ export const characters = [
      "weapons": [
       "Moonweaver's Dawn"
      ],
-     "note": ""
+     "note": "ATK substat. Increases Elemental Burst DMG by 20%."
     },
     {
      "label": "4★ Finale of the Deep",
@@ -18604,7 +18604,7 @@ export const characters = [
      "weapons": [
       "Primordial Jade Cutter"
      ],
-     "note": ""
+     "note": "CRIT Rate substat."
     }
    ],
    "source": {
@@ -18744,7 +18744,7 @@ export const characters = [
      "weapons": [
       "Freedom-Sworn"
      ],
-     "note": ""
+     "note": "Elemental Mastery substat. A part of the \"Millennial Movement\" that wanders amidst the winds."
     },
     {
      "label": "ER% Swords",
@@ -18999,7 +18999,7 @@ export const characters = [
       "Missive Windspear",
       "Tamayuratei no Ohanashi"
      ],
-     "note": ""
+     "note": "ATK substat. Within 10s after an Elemental Reaction is triggered."
     },
     {
      "label": "3★ White Tassel",
@@ -19800,7 +19800,7 @@ export const characters = [
       "Blackcliff Slasher",
       "Serpent Spine"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Passive: After defeating an opponent, ATK is increased by 12% for 30s."
     }
    ],
    "source": {
@@ -19875,7 +19875,7 @@ export const characters = [
      "sets": [
       "Noblesse Oblige"
      ],
-     "note": ""
+     "note": "Using an Elemental Burst increases all party members' ATK by 20% for 12s."
     },
     {
      "label": "4pc Scroll of the Hero of Cinder City (4pc Scroll)",
@@ -20106,7 +20106,7 @@ export const characters = [
       "Light of Foliar Incision",
       "Absolution"
      ],
-     "note": ""
+     "note": "CRIT DMG substat. Normal Attack DMG is increased by 16% and Elemental Skill DMG is increased by 24%."
     },
     {
      "label": "Exaiphanes Blade, Athame Artis, Splendor of Tranquil Waters, Whitelake Frostfeather, Lightbearing Moonshard",
@@ -20117,7 +20117,7 @@ export const characters = [
       "Whitelake Frostfeather",
       "Lightbearing Moonshard"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Passive: When the Traveler equips this."
     },
     {
      "label": "5★ Summit Shaper, 4★ The Black Sword, 4★ Heretic's Molten Blade (Heretic's)",
@@ -20237,7 +20237,7 @@ export const characters = [
      "weapons": [
       "Clash of Kings"
      ],
-     "note": ""
+     "note": "CRIT Rate substat. Using an Elemental Skill grants the equipping character \"Laws of the Board."
     },
     {
      "label": "5★ Reliquary of Truth",
