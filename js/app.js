@@ -1,0 +1,297 @@
+// app.js — router, view state, theme and locale switches, keyboard shortcuts.
+
+import { characters, PATCH } from "./data/characters.js";
+import { talentBookSets } from "./data/domains.js";
+import { teamsByCharacter } from "./data/teams.js";
+import { loreGraph } from "./data/lore-graph.js";
+import { rosterIndex } from "./data/roster-index.js";
+
+import { qs, qsa, el, clear, store } from "./utils/dom.js";
+import { setLocale, getLocale, t, translateDom, toggleLocale } from "./i18n/index.js";
+import { createRoster } from "./ui/roster.js";
+import { renderDossier } from "./ui/character-sheet.js";
+import { renderTeams } from "./ui/teams.js";
+import { createDomains } from "./ui/domains.js";
+import { createLoreNetwork } from "./ui/lore-network.js";
+
+const VIEWS = ["roster", "dossier", "teams", "domains", "lore"];
+const THEMES = ["codex", "elemental"];
+
+const state = {
+  view: "roster",
+  characterId: characters[0]?.id || null,
+  theme: store.get("theme", "codex"),
+  loreReady: false
+};
+
+const dom = {
+  views: {},
+  navButtons: qsa(".viewnav__btn"),
+  brandPatch: qs("#brand-patch"),
+  langBtn: qs("#btn-lang"),
+  langLabel: qs("#lang-label"),
+  themeBtn: qs("#btn-theme"),
+  themeLabel: qs("#theme-label"),
+  themeGlyph: qs("#theme-glyph"),
+  footerSource: qs("#footer-source"),
+  roster: {
+    gridEl: qs("#roster-grid"),
+    searchEl: qs("#roster-search"),
+    elementEl: qs("#filter-element"),
+    weaponEl: qs("#filter-weapon"),
+    emptyEl: qs("#roster-empty"),
+    metaEl: qs("#roster-meta"),
+    resetEl: qs("#roster-reset")
+  },
+  dossierBody: qs("#dossier-body"),
+  dossierSwitch: qs("#dossier-switch"),
+  teamsBody: qs("#teams-body"),
+  teamsSwitch: qs("#teams-switch"),
+  domains: {
+    bodyEl: qs("#domains-body"),
+    metaEl: qs("#domains-meta"),
+    dayEl: qs("#filter-day"),
+    serverEl: qs("#server-select")
+  },
+  lore: {
+    svg: qs("#lore-svg"),
+    stage: qs("#lore-stage"),
+    inspector: qs("#lore-inspector"),
+    legendEl: qs("#lore-legend"),
+    searchEl: qs("#lore-search"),
+    resetEl: qs("#lore-reset"),
+    metaEl: qs("#lore-meta")
+  }
+};
+
+VIEWS.forEach((view) => {
+  dom.views[view] = qs(`#view-${view}`);
+});
+
+/* ------------------------------------------------------------------ theme */
+function applyTheme(theme) {
+  const next = THEMES.includes(theme) ? theme : "codex";
+  document.documentElement.dataset.theme = next;
+  state.theme = next;
+  store.set("theme", next);
+  if (dom.themeLabel) dom.themeLabel.textContent = t("tool.theme");
+  if (dom.themeGlyph) dom.themeGlyph.textContent = next === "codex" ? "◑" : "◐";
+  dom.themeBtn?.setAttribute("aria-pressed", next === "elemental" ? "true" : "false");
+}
+
+/* ----------------------------------------------------------------- router */
+function parseHash() {
+  const raw = (location.hash || "#/roster").replace(/^#\/?/, "");
+  const [view, param] = raw.split("/");
+  return { view: VIEWS.includes(view) ? view : "roster", param: param || null };
+}
+
+function setView(view, { push = true } = {}) {
+  state.view = view;
+  dom.navButtons.forEach((btn) => {
+    const active = btn.dataset.view === view;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-current", active ? "page" : "false");
+  });
+  VIEWS.forEach((name) => {
+    dom.views[name].hidden = name !== view;
+  });
+  if (push && location.hash !== `#/${view}`) {
+    history.replaceState(null, "", `#/${view}`);
+  }
+  renderView();
+}
+
+function goTo(view, param = null) {
+  const hash = param ? `#/${view}/${param}` : `#/${view}`;
+  if (location.hash === hash) {
+    setView(view);
+    return;
+  }
+  location.hash = hash;
+}
+
+function currentCharacter() {
+  return characters.find((c) => c.id === state.characterId) || characters[0];
+}
+
+/* ---------------------------------------------------------------- switches */
+function characterSwitch(container, activeId, onPick) {
+  clear(container);
+  characters.forEach((character) => {
+    container.append(el("button.pill" + (character.id === activeId ? ".is-active" : ""), {
+      type: "button",
+      "aria-pressed": character.id === activeId ? "true" : "false",
+      onclick: () => onPick(character.id)
+    }, [el("span", { text: character.name })]));
+  });
+}
+
+/* ------------------------------------------------------------------ views */
+const roster = createRoster({
+  characters,
+  ...dom.roster,
+  onOpen: (id) => goTo("dossier", id)
+});
+
+const domains = createDomains({
+  characters,
+  sets: talentBookSets,
+  ...dom.domains
+});
+
+const lore = createLoreNetwork({
+  graph: loreGraph,
+  rosterIndex,
+  ...dom.lore,
+  onOpenCharacter: (id) => goTo("dossier", id)
+});
+
+function renderDossierView() {
+  const character = currentCharacter();
+  if (!character) return;
+  characterSwitch(dom.dossierSwitch, character.id, (id) => goTo("dossier", id));
+  clear(dom.dossierBody);
+  dom.dossierBody.append(renderDossier(character, {
+    characters,
+    onSelect: (id) => goTo("dossier", id)
+  }));
+}
+
+function renderTeamsView() {
+  const character = currentCharacter();
+  if (!character) return;
+  characterSwitch(dom.teamsSwitch, character.id, (id) => goTo("teams", id));
+  clear(dom.teamsBody);
+  dom.teamsBody.append(renderTeams(character, {
+    teamsByCharacter,
+    rosterIndex,
+    onSelectCharacter: (id) => goTo("dossier", id)
+  }));
+}
+
+function renderLoreView() {
+  if (!state.loreReady) {
+    lore.render();
+    state.loreReady = true;
+  }
+  if (dom.lore.metaEl) {
+    dom.lore.metaEl.textContent = t("lore.meta", {
+      nodes: loreGraph.nodes.length,
+      edges: loreGraph.edges.length
+    });
+  }
+}
+
+function renderView() {
+  switch (state.view) {
+    case "roster": roster.render(); break;
+    case "dossier": renderDossierView(); break;
+    case "teams": renderTeamsView(); break;
+    case "domains": domains.render(); break;
+    case "lore": renderLoreView(); break;
+    default: break;
+  }
+}
+
+/* ------------------------------------------------------------------- boot */
+function paintChrome() {
+  if (dom.brandPatch) {
+    dom.brandPatch.textContent = `v${PATCH.patch} · ${PATCH.patchName}`;
+  }
+  if (dom.footerSource) {
+    dom.footerSource.textContent = t("footer.source", {
+      date: PATCH.snapshot,
+      patch: PATCH.patch,
+      name: PATCH.patchName,
+      source: PATCH.source
+    });
+  }
+  if (dom.langLabel) dom.langLabel.textContent = getLocale() === "ar" ? "ع" : "EN";
+  if (dom.themeLabel) dom.themeLabel.textContent = t("tool.theme");
+}
+
+function boot() {
+  // ?lang=ar and ?theme=elemental let a link carry its own presentation
+  const params = new URLSearchParams(location.search);
+  const langParam = params.get("lang");
+  const themeParam = params.get("theme");
+  if (langParam) store.set("locale", langParam);
+  if (themeParam) store.set("theme", themeParam);
+
+  setLocale(store.get("locale", "en"), { silent: true });
+  applyTheme(state.theme);
+
+  const { view, param } = parseHash();
+  if (param && characters.some((c) => c.id === param)) state.characterId = param;
+  state.view = view;
+
+  paintChrome();
+  setView(view, { push: false });
+}
+
+/* ---------------------------------------------------------------- controls */
+dom.navButtons.forEach((btn) => {
+  btn.addEventListener("click", () => goTo(btn.dataset.view));
+});
+
+dom.themeBtn.addEventListener("click", () => {
+  applyTheme(state.theme === "codex" ? "elemental" : "codex");
+});
+
+dom.langBtn.addEventListener("click", () => {
+  const next = toggleLocale();
+  store.set("locale", next);
+  state.loreReady = false;
+  paintChrome();
+  renderView();
+});
+
+window.addEventListener("hashchange", () => {
+  const { view, param } = parseHash();
+  if (param && characters.some((c) => c.id === param)) state.characterId = param;
+  if (view !== state.view || param) setView(view, { push: false });
+});
+
+document.addEventListener("localechange", () => {
+  paintChrome();
+  renderView();
+});
+
+document.addEventListener("keydown", (event) => {
+  const target = event.target;
+  const typing = target instanceof HTMLElement
+    && (target.tagName === "INPUT" || target.tagName === "SELECT" || target.tagName === "TEXTAREA");
+
+  if (event.key === "Escape") {
+    const inspector = dom.lore.inspector;
+    if (inspector && !inspector.hidden) {
+      inspector.hidden = true;
+    }
+    if (typing) target.blur();
+    return;
+  }
+
+  if (typing || event.metaKey || event.ctrlKey || event.altKey) return;
+
+  const index = Number(event.key);
+  if (index >= 1 && index <= VIEWS.length) {
+    goTo(VIEWS[index - 1]);
+    return;
+  }
+  if (event.key === "/") {
+    event.preventDefault();
+    const field = state.view === "lore" ? dom.lore.searchEl : dom.roster.searchEl;
+    field?.focus();
+    return;
+  }
+  if (event.key.toLowerCase() === "t") {
+    dom.themeBtn.click();
+    return;
+  }
+  if (event.key.toLowerCase() === "l") {
+    dom.langBtn.click();
+  }
+});
+
+boot();
