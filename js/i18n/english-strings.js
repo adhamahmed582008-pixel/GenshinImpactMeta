@@ -49,6 +49,7 @@ export default {
   "dossier.note": "Why",
   "dossier.pick": "Pick",
   "dossier.biS": "Best in slot",
+  "dossier.sourceNote": "Build notes are quoted from the source in English.",
   "dossier.buildMissing": "No curated build for this character yet. The mechanical data above is complete and verified; the build fields stay empty rather than guessed.",
   "dossier.slotNormal": "Normal",
   "dossier.slotSkill": "Skill",

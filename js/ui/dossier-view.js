@@ -1,4 +1,4 @@
-import { t, term } from "../i18n/translation.js";
+import { t, term, getLocale } from "../i18n/translation.js";
 import { el, append } from "../utils/dom-builders.js";
 import { pad2 } from "../utils/text-formatters.js";
 import { elementVar, monogram, elementBadge, weaponBadge, statusBadge, starsLine } from "./character-badges-and-monograms.js";
@@ -146,7 +146,10 @@ export function renderDossier(character, { characters, onSelect }) {
   const weapons = buildRows(character.build?.weapons, "weapon");
 
   if (artifacts || weapons) {
-    if (artifacts) body.append(section("dossier.artifacts", [artifacts]));
+    const sourceNote = getLocale() === "ar"
+      ? [el("p.table__note", { text: t("dossier.sourceNote"), style: { marginBlockStart: "var(--s-3)" } })]
+      : [];
+    if (artifacts) body.append(section("dossier.artifacts", [artifacts, ...sourceNote]));
     if (weapons) body.append(section("dossier.weapons", [weapons]));
   } else {
     body.append(section("dossier.artifacts", [

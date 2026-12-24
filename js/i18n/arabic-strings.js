@@ -49,6 +49,7 @@ export default {
   "dossier.note": "السبب",
   "dossier.pick": "الاختيار",
   "dossier.biS": "الأفضل في الخانة",
+  "dossier.sourceNote": "ملاحظات البناء منقولة عن المصدر بالإنجليزية.",
   "dossier.buildMissing": "لا توجد توصيات بناء لهذه الشخصية بعد. بياناتها الميكانيكية أعلاه كاملة ومؤكدة، وخانات البناء تُركت فارغة بدلًا من تخمينها.",
   "dossier.slotNormal": "عادي",
   "dossier.slotSkill": "مهارة",
