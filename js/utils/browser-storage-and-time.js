@@ -10,6 +10,8 @@ export function debounce(fn, wait = 160) {
   };
 }
 
+const PREFIX = "genshin-impact-meta:";
+
 export const store = {
   get(key, fallback = null) {
     try {

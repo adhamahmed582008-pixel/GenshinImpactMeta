@@ -221,6 +221,7 @@ function boot() {
   if (themeParam) store.set("theme", themeParam);
 
   setLocale(store.get("locale", "en"), { silent: true });
+  state.theme = store.get("theme", "codex");
   applyTheme(state.theme);
 
   const { view, param } = parseHash();
