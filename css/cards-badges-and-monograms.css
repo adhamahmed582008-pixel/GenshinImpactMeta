@@ -178,5 +178,16 @@
   font-size: var(--fs-500);
   font-weight: 600;
 }
-.section__note { font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
+.section__note {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
 
+
+@media (max-width: 640px) {
+  .section__head { flex-wrap: wrap; gap: 4px; }
+}

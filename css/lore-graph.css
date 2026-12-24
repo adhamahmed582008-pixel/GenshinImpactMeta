@@ -180,6 +180,9 @@
 
 @media (max-width: 720px) {
   .lore-stage, .lore-svg { height: 58vh; min-height: 380px; }
+  /* faction and region labels are secondary and collide at phone width */
+  .lore-svg .node--faction text,
+  .lore-svg .node--region text { display: none; }
   .lore-inspector {
     inset-inline: var(--s-2);
     inset-block-end: var(--s-2);
