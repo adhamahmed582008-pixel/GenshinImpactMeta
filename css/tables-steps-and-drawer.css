@@ -1,0 +1,96 @@
+/* ==========================================================================
+   tables-steps-and-drawer.css — tables, chips, rotation steps, empty states, drawer
+   ========================================================================== */
+.table { font-size: var(--fs-200); }
+.table th,
+.table td {
+  padding: var(--s-2) var(--s-3);
+  border-block-end: 1px solid var(--rule);
+  text-align: start;
+  vertical-align: top;
+}
+.table th {
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.table td:first-child { white-space: nowrap; }
+.table tr:last-child td { border-block-end: 0; }
+.table__note { color: var(--ink-2); font-size: var(--fs-100); line-height: 1.5; }
+.table__num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+
+
+.chips { display: flex; flex-wrap: wrap; gap: var(--s-1); }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-1);
+  font-size: var(--fs-100);
+  color: var(--ink-2);
+  background: var(--chip);
+}
+.chip--day { font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.chip--day.is-today { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.chip--book { color: var(--ink); }
+
+
+.steps { display: flex; flex-wrap: wrap; gap: var(--s-2); counter-reset: step; }
+.step {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  padding: 5px var(--s-3);
+  border: 1px solid var(--rule);
+  border-radius: var(--r-2);
+  background: var(--paper-2);
+  font-size: var(--fs-100);
+  color: var(--ink-2);
+  max-width: 100%;
+}
+.step::before {
+  counter-increment: step;
+  content: counter(step, decimal-leading-zero);
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  flex: 0 0 auto;
+}
+
+
+.empty {
+  padding: var(--s-7) var(--s-4);
+  text-align: center;
+  color: var(--ink-3);
+  border: 1px dashed var(--rule-strong);
+  border-radius: var(--r-2);
+  font-size: var(--fs-200);
+}
+
+
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 12, 15, 0.4);
+  z-index: var(--z-drawer);
+}
+.drawer {
+  position: fixed;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: min(420px, 92vw);
+  background: var(--paper);
+  border-inline-start: 1px solid var(--rule-strong);
+  box-shadow: var(--shadow-drawer);
+  z-index: calc(var(--z-drawer) + 1);
+  padding: var(--s-5);
+  overflow-y: auto;
+}
+.drawer__close { position: absolute; inset-block-start: var(--s-3); inset-inline-end: var(--s-3); }

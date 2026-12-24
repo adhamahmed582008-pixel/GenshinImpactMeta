@@ -94,40 +94,52 @@ The chosen language, theme and server timezone are remembered in `localStorage`.
 
 ## Project structure
 
+Every file name says what the file holds.
+
 ```
-index.html                 single entry point, semantic shells only
+index.html                            single entry point, semantic shells only
+
 css/
-  tokens.css               design tokens + both themes (the only file to touch for a new look)
-  reset.css                modern reset and focus rules
-  layout.css               top bar, view switcher, grids, responsive rules
-  components.css           cards, pills, fields, badges, chips, steps, tables
-  character-sheet.css      dossier rail, talent priority bars, materials
-  lore-network.css         graph stage, legend, node inspector
+  design-tokens.css                   colour, type, spacing, radii, both themes
+  base-reset.css                      modern reset, focus rings, base typography
+  page-layout-and-topbar.css          shell, top bar, view switcher, grids, breakpoints
+  buttons-fields-and-pills.css        buttons, search field, server select, filter pills
+  cards-badges-and-monograms.css      roster cards, typographic portraits, badges, section heads
+  tables-steps-and-drawer.css         tables, chips, rotation step pills, empty states, drawer
+  character-dossier.css               dossier rail, talent priority bars, material cards
+  lore-graph.css                      graph stage, legend, node inspector
+
 js/
-  app.js                   router, view state, shortcuts, theme and locale switches
-  data/characters.js       the five dossiers (generated)
-  data/teams.js            comps and rotations (generated)
-  data/domains.js          talent book sets, domains, days (generated)
-  data/artifacts.js        artifact sets and bonuses (generated)
-  data/weapons.js          weapons, base ATK, substat, R1 passive (generated)
-  data/lore-graph.js       nodes and mention edges (generated)
-  data/roster-index.js     all 128 characters as a light index, for cross-references
-  ui/roster.js             search, filters, cards
-  ui/character-sheet.js    the dossier view
-  ui/teams.js              archetypes, comps, rotations
-  ui/domains.js            schedule, today per server, who needs what
-  ui/lore-network.js       force layout, pan/zoom, inspector
-  ui/parts.js              shared pieces: monogram, badges, section heads
-  i18n/en.js, ar.js        every UI string, both languages
-  i18n/index.js            locale lookup and the DOM translation pass
-  utils/dom.js             small DOM helpers, storage, date helpers
-tools/                     data generators (see DATA-NOTES.md)
-DATA-NOTES.md              where every number came from, and what is missing
+  app.js                              router, view state, shortcuts, theme and locale switches
+  data/character-dossiers.js          the five dossiers (generated)
+  data/team-compositions.js           comps and rotations (generated)
+  data/talent-book-domains.js         book sets, domains, days (generated)
+  data/artifact-sets.js               artifact sets and bonuses (generated)
+  data/weapons.js                     weapons, base ATK, substat, R1 passive (generated)
+  data/lore-graph.js                  nodes and mention edges (generated)
+  data/roster-index.js                all 128 characters as a light index (generated)
+  ui/roster-view.js                   search, filters, card grid
+  ui/dossier-view.js                  the character dossier
+  ui/teams-view.js                    archetypes, comps, rotations
+  ui/domains-view.js                  schedule, today per server, who needs what
+  ui/lore-graph-view.js               force layout, pan and zoom, node inspector
+  ui/character-badges-and-monograms.js  monogram, element and weapon badges, stars
+  ui/section-headings.js              the ruled section head used by every long view
+  i18n/english-strings.js             every English UI string
+  i18n/arabic-strings.js              every Arabic UI string
+  i18n/translation.js                 locale lookup, interpolation, DOM translation pass
+  utils/dom-builders.js               query, create, clear, SVG helpers
+  utils/browser-storage-and-time.js   localStorage wrapper, debounce, server clock
+  utils/text-formatters.js            initials, star strings, zero padding, escaping
+
+tools/                                data generators (see DATA-NOTES.md)
+docs/screenshots/                     the images used above
+DATA-NOTES.md                         where every number came from, and what is missing
 ```
 
 ### Changing the look
 
-`css/tokens.css` holds two complete themes: `codex` (parchment manuscript, the shipped
+`css/design-tokens.css` holds two complete themes: `codex` (parchment manuscript, the shipped
 default) and `elemental` (deep slate with louder elemental colour). Switch by changing the
 `data-theme` attribute on `<html>`, or use the theme button. Nothing else needs to change.
 

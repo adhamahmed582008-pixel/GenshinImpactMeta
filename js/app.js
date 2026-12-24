@@ -1,18 +1,19 @@
 // app.js — router, view state, theme and locale switches, keyboard shortcuts.
 
-import { characters, PATCH } from "./data/characters.js";
-import { talentBookSets } from "./data/domains.js";
-import { teamsByCharacter } from "./data/teams.js";
+import { characters, PATCH } from "./data/character-dossiers.js";
+import { talentBookSets } from "./data/talent-book-domains.js";
+import { teamsByCharacter } from "./data/team-compositions.js";
 import { loreGraph } from "./data/lore-graph.js";
 import { rosterIndex } from "./data/roster-index.js";
+import { setLocale, getLocale, t, translateDom, toggleLocale } from "./i18n/translation.js";
+import { createRoster } from "./ui/roster-view.js";
+import { renderDossier } from "./ui/dossier-view.js";
+import { renderTeams } from "./ui/teams-view.js";
+import { createDomains } from "./ui/domains-view.js";
+import { createLoreNetwork } from "./ui/lore-graph-view.js";
+import { qs, qsa, el, append, clear } from "./utils/dom-builders.js";
+import { store } from "./utils/browser-storage-and-time.js";
 
-import { qs, qsa, el, clear, store } from "./utils/dom.js";
-import { setLocale, getLocale, t, translateDom, toggleLocale } from "./i18n/index.js";
-import { createRoster } from "./ui/roster.js";
-import { renderDossier } from "./ui/character-sheet.js";
-import { renderTeams } from "./ui/teams.js";
-import { createDomains } from "./ui/domains.js";
-import { createLoreNetwork } from "./ui/lore-network.js";
 
 const VIEWS = ["roster", "dossier", "teams", "domains", "lore"];
 const THEMES = ["codex", "elemental"];

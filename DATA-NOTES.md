@@ -56,10 +56,11 @@ talents, materials, artifacts, weapons, domains, voiceovers) and `kqm-extracted.
 Keqing Mains output.
 
 ```bash
-python3 tools/parse_kqm.py    # rebuild kqm-extracted.json from the saved guide pages
-python3 tools/gen_data.py     # characters.js, domains.js, artifacts.js, weapons.js, roster-index.js
-python3 tools/gen_teams.py    # teams.js
-python3 tools/gen_lore.py     # lore-graph.js
+python3 tools/parse-keqing-mains-guides.py            # rebuild kqm-extracted.json from the saved guide pages
+python3 tools/generate-data-modules.py                # character-dossiers.js, talent-book-domains.js,
+                                                      # artifact-sets.js, weapons.js, roster-index.js
+python3 tools/generate-team-compositions-module.py    # team-compositions.js
+python3 tools/generate-lore-graph-module.py           # lore-graph.js
 ```
 
 `active.json` lists which characters get full dossiers. Add an id there and rerun the three
