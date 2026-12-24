@@ -46,7 +46,9 @@ Lore graph: 48 nodes (28 characters, 15 factions, 5 regions) and 102 edges, of w
 - **Quest and event nodes.** No reachable source verifies quest participation per character (the
   Genshin wiki blocks automated reads). Rather than invent "appeared in" edges, the graph ships
   character, faction and region nodes plus mention edges, and `meta.questNodes` is 0.
-- **Portraits.** The dataset has no images. The app draws a typographic monogram per character.
+- **Images inside the dataset.** The dataset carries none. Artwork is bundled separately (see
+  Artwork below), and the monogram is only what a character with neither splash art nor portrait
+  would fall back to.
 - **Anything after 2026-12-24.** Nothing later exists in this snapshot.
 - **Guessed builds.** If a character had no source, the build block stays empty and the UI marks
   it `needs_update` instead of filling it in.
@@ -88,6 +90,14 @@ holds the source URL, original name, final size and pixel size for each one.
 The whole set was rebuilt from the sources above; a rerun skips files that already
 exist, and `FORCE_REFETCH=1` re-downloads.
 
+
+## Entrance effect
+
+The burst that plays when a dossier opens is drawn by the site itself in a canvas
+(`js/ui/dossier-entrance-effect.js`), coloured by the character's element and shaped by a short
+per-character table in `js/data/dossier-entrance-motifs.js`. It is art direction, not game data:
+no game asset is used, and nothing in it is a claim about how a burst behaves in the game. Readers
+whose system asks for reduced motion get a soft glow and nothing moving.
 
 ## Materials calculator
 

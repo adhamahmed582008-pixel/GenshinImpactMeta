@@ -15,6 +15,7 @@ import { qs, qsa, el, append, clear } from "./utils/dom-builders.js";
 import { store } from "./utils/browser-storage-and-time.js";
 import { elementStyle } from "./ui/character-badges-and-monograms.js";
 import { portraitImage } from "./ui/artwork-images.js";
+import { playDossierEntrance } from "./ui/dossier-entrance-effect.js";
 
 
 const VIEWS = ["roster", "dossier", "teams", "domains", "lore"];
@@ -109,6 +110,7 @@ function readHash() {
 }
 
 function setView(view, { push = true } = {}) {
+  if (view !== "dossier") entranceCharacterId = null;
   state.view = view;
   dom.navButtons.forEach((btn) => {
     const active = btn.dataset.view === view;
@@ -194,12 +196,16 @@ const lore = createLoreNetwork({
   onOpenCharacter: (id) => goTo("dossier", id)
 });
 
+// The entrance burst plays when the dossier opens or the character changes,
+// not on every redraw (a language switch, a different Traveler element).
+let entranceCharacterId = null;
+
 function renderDossierView() {
   const character = currentCharacter();
   if (!character) return;
   characterSwitch(dom.dossierSwitch, character.id, (id) => goTo("dossier", id));
   clear(dom.dossierBody);
-  dom.dossierBody.append(renderDossier(character, {
+  const sheet = renderDossier(character, {
     characters,
     onSelect: (id) => goTo("dossier", id),
     travelerElement: state.travelerElement,
@@ -207,7 +213,13 @@ function renderDossierView() {
       state.travelerElement = element;
       renderDossierView();
     }
-  }));
+  });
+  dom.dossierBody.append(sheet);
+
+  if (state.view === "dossier" && character.id !== entranceCharacterId) {
+    entranceCharacterId = character.id;
+    playDossierEntrance(sheet, character);
+  }
 }
 
 function renderTeamsView() {

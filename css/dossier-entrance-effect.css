@@ -1,0 +1,15 @@
+/* ==========================================================================
+   dossier-entrance-effect.css — the burst that plays when a dossier opens
+   ========================================================================== */
+
+/* Drawn by js/ui/dossier-entrance-effect.js and removed when it finishes.
+   It sits above the page but never takes a click. */
+.sheet > .entrance {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-3);
+  pointer-events: none;
+}

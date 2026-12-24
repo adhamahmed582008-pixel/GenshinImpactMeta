@@ -3,6 +3,7 @@
    ========================================================================== */
 
 .sheet {
+  position: relative;
   display: grid;
   grid-template-columns: var(--rail) minmax(0, 1fr);
   gap: var(--s-7);
