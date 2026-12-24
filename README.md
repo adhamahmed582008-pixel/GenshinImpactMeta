@@ -5,6 +5,8 @@ builds, artifact and weapon picks, team compositions, rotation order, the talent
 domain calendar, and a lore network built from real in-game voice lines.
 
 - Five views: **Roster**, **Dossier**, **Teams**, **Domains**, **Lore network**.
+- Real artwork bundled locally: character portraits and splash art, element glyphs, weapon and
+  artifact-set icons (2.4 MB, all downscaled to WebP, all paths relative).
 - **English and Arabic**, switchable in the top bar, with a full right-to-left layout.
 - Data snapshot: **version 7.3 "The World She Loves"**, 2026-12-24.
 - No build step, no dependencies, no framework. Plain HTML, CSS and ES modules.
@@ -22,6 +24,75 @@ domain calendar, and a lore network built from real in-game voice lines.
 
 ---
 
+## Run it locally
+
+ES modules need a real server; opening `index.html` from the file system will not work.
+
+```bash
+# Python (already installed on macOS and most Linux)
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+Any of these work just as well:
+
+```bash
+npx serve .            # Node
+php -S localhost:8000  # PHP
+```
+
+Or open the folder in VS Code and use the **Live Server** extension.
+
+---
+
+## Deploy it for free
+
+### GitHub Pages (recommended, same place as the code)
+
+1. Push the project to a public repo on GitHub.
+2. In the repo, open **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to `Deploy from a branch`.
+4. Pick the `main` branch and the `/ (root)` folder, then **Save**.
+5. Wait about a minute. The site appears at
+   `https://<your-username>.github.io/<repo-name>/`.
+
+Every later push to `main` updates the live site automatically. All paths in the app are
+relative, so it works from a subfolder without any configuration. The `.nojekyll` file in the
+repo stops GitHub from running Jekyll over the `js/` and `css/` folders.
+
+### Netlify Drop (no account needed to try)
+
+1. Go to <https://app.netlify.com/drop>.
+2. Drag the whole project folder onto the page.
+3. You get a live URL in seconds. Create a free account to keep it.
+
+### Vercel
+
+1. <https://vercel.com/new> → import the repo.
+2. Framework preset: **Other**. Build command: leave empty. Output directory: `.`.
+3. Deploy.
+
+### Cloudflare Pages
+
+1. <https://pages.cloudflare.com> → **Create a project** → connect the repo.
+2. Build command: leave empty. Build output directory: `/`.
+
+---
+
+## How to use it
+
+| Action | How |
+| --- | --- |
+| Move between views | Top bar, or keys `1`–`5` |
+| Open a dossier | Click any roster card, or a name in the lore inspector |
+| Search | `/` focuses the search field |
+| Switch language | The `EN / ع` button, or `L` |
+| Switch theme | The theme button, or `T` |
+| Link straight into a state | `?lang=ar&theme=parchment#/dossier` |
+
+The chosen language, theme and server timezone are remembered in `localStorage`.
+
+---
 
 ## Project structure
 
@@ -35,9 +106,9 @@ css/
   base-reset.css                      modern reset, focus rings, base typography
   page-layout-and-topbar.css          shell, top bar, view switcher, grids, breakpoints
   buttons-fields-and-pills.css        buttons, search field, server select, filter pills
-  cards-badges-and-monograms.css      roster cards, typographic portraits, badges, section heads
+  cards-badges-and-monograms.css      roster cards with artwork, team slots, badges, section heads
   tables-steps-and-drawer.css         tables, chips, rotation step pills, empty states, drawer
-  character-dossier.css               dossier rail, talent priority bars, material cards
+  character-dossier.css               dossier rail and splash hero, talent priority, build rows
   lore-graph.css                      graph stage, legend, node inspector
 
 js/
@@ -49,12 +120,14 @@ js/
   data/weapons.js                     weapons, base ATK, substat, R1 passive (generated)
   data/lore-graph.js                  nodes and mention edges (generated)
   data/roster-index.js                all 128 characters as a light index (generated)
+  data/artwork-manifest.js            every bundled image path, keyed by character / item
   ui/roster-view.js                   search, filters, card grid
   ui/dossier-view.js                  the character dossier
   ui/teams-view.js                    archetypes, comps, rotations
   ui/domains-view.js                  schedule, today per server, who needs what
   ui/lore-graph-view.js               force layout, pan and zoom, node inspector
-  ui/character-badges-and-monograms.js  monogram, element and weapon badges, stars
+  ui/artwork-images.js                the one place a view asks for a portrait or an icon
+  ui/character-badges-and-monograms.js  element and weapon badges, stars, monogram fallback
   ui/section-headings.js              the ruled section head used by every long view
   i18n/english-strings.js             every English UI string
   i18n/arabic-strings.js              every Arabic UI string
@@ -63,16 +136,40 @@ js/
   utils/browser-storage-and-time.js   localStorage wrapper, debounce, server clock
   utils/text-formatters.js            initials, star strings, zero padding, escaping
 
-tools/                                data generators (see DATA-NOTES.md)
+assets/
+  character-portraits/                56 character busts, WebP, 300px
+  character-splash-art/               the five on record, WebP, 1100px
+  element-icons/                      the seven element glyphs, SVG
+  weapon-icons/                       49 weapon icons, WebP, 160px
+  artifact-set-icons/                 14 artifact set icons, WebP, 160px
+  asset-source-map.json               source URL, size and credit for every image
+
+tools/                                data generators and the asset fetcher (see DATA-NOTES.md)
 docs/screenshots/                     the images used above
 DATA-NOTES.md                         where every number came from, and what is missing
 ```
 
 ### Changing the look
 
-`css/design-tokens.css` holds two complete themes: `codex` (parchment manuscript, the shipped
-default) and `elemental` (deep slate with louder elemental colour). Switch by changing the
-`data-theme` attribute on `<html>`, or use the theme button. Nothing else needs to change.
+`css/design-tokens.css` holds two complete themes: `night` (deep navy, gold rules, elemental
+light — the shipped default) and `parchment` (warm paper and ink). Switch by changing the
+`data-theme` attribute on `<html>`, or use the theme button. Every colour, including the seven
+element colours and the artwork frames, is a token there. Nothing else needs to change.
+
+### Artwork
+
+Every image in `assets/` is fetched, trimmed and downscaled by one script:
+
+```bash
+python3 tools/fetch-artwork-assets.py      # needs network; skips files that already exist
+FORCE_REFETCH=1 python3 tools/fetch-artwork-assets.py   # re-download everything
+```
+
+It reads the icon names from the yatta indexes, downloads from the public asset mirrors
+(gi.yatta.moe, enka.network) and the element glyphs from the Genshin Impact Wiki, writes the
+WebP files, then regenerates `js/data/artwork-manifest.js` and `assets/asset-source-map.json`.
+A missing image never breaks a view: `ui/artwork-images.js` returns null and the card falls
+back to the typographic monogram.
 
 ### Adding characters
 
@@ -104,6 +201,9 @@ Full provenance, coverage counts and the regeneration steps are in **DATA-NOTES.
 
 ## Notes
 
-Fan project. Genshin Impact, its characters, item names and
-voice lines belong to HoYoverse. No game art or assets are redistributed: portraits are
-typographic monograms drawn in CSS.
+Fan project, not affiliated with or endorsed by HoYoverse. Genshin Impact, its characters,
+item names, voice lines and artwork belong to HoYoverse / COGNOSPHERE. The artwork here is
+bundled only to identify the characters and items the app talks about, and the source URL for
+every file is recorded in `assets/asset-source-map.json`. If HoYoverse asks for it to come
+down, delete the `assets/` folder: the app falls back to typographic monograms and still
+works.

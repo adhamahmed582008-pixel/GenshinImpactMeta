@@ -21,7 +21,13 @@ export function el(spec, props = {}, children = []) {
   for (const [key, value] of Object.entries(props)) {
     if (value == null || value === false) continue;
     if (key === "dataset") Object.assign(node.dataset, value);
-    else if (key === "style" && typeof value === "object") Object.assign(node.style, value);
+    else if (key === "style" && typeof value === "object") {
+      for (const [prop, val] of Object.entries(value)) {
+        // custom properties are not real properties on CSSStyleDeclaration
+        if (prop.startsWith("--")) node.style.setProperty(prop, String(val));
+        else node.style[prop] = val;
+      }
+    }
     else if (key === "html") node.innerHTML = value;
     else if (key === "text") node.textContent = value;
     else if (key.startsWith("on") && typeof value === "function") {

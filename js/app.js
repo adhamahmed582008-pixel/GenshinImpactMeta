@@ -13,15 +13,20 @@ import { createDomains } from "./ui/domains-view.js";
 import { createLoreNetwork } from "./ui/lore-graph-view.js";
 import { qs, qsa, el, append, clear } from "./utils/dom-builders.js";
 import { store } from "./utils/browser-storage-and-time.js";
+import { elementStyle } from "./ui/character-badges-and-monograms.js";
+import { portraitImage } from "./ui/artwork-images.js";
 
 
 const VIEWS = ["roster", "dossier", "teams", "domains", "lore"];
-const THEMES = ["codex", "elemental"];
+const THEMES = ["night", "parchment"];
+const DEFAULT_THEME = "night";
+// older builds stored the two themes under these ids
+const LEGACY_THEMES = { codex: "parchment", elemental: "night" };
 
 const state = {
   view: "roster",
   characterId: characters[0]?.id || null,
-  theme: store.get("theme", "codex"),
+  theme: store.get("theme", DEFAULT_THEME),
   loreReady: false
 };
 
@@ -70,14 +75,20 @@ VIEWS.forEach((view) => {
 });
 
 /* ------------------------------------------------------------------ theme */
+function syncThemeChrome() {
+  const night = state.theme === "night";
+  if (dom.themeLabel) dom.themeLabel.textContent = t(night ? "tool.themeNight" : "tool.themeParchment");
+  if (dom.themeGlyph) dom.themeGlyph.textContent = night ? "◐" : "◑";
+  dom.themeBtn?.setAttribute("aria-pressed", night ? "true" : "false");
+}
+
 function applyTheme(theme) {
-  const next = THEMES.includes(theme) ? theme : "codex";
+  const resolved = LEGACY_THEMES[theme] || theme;
+  const next = THEMES.includes(resolved) ? resolved : DEFAULT_THEME;
   document.documentElement.dataset.theme = next;
   state.theme = next;
   store.set("theme", next);
-  if (dom.themeLabel) dom.themeLabel.textContent = t("tool.theme");
-  if (dom.themeGlyph) dom.themeGlyph.textContent = next === "codex" ? "◑" : "◐";
-  dom.themeBtn?.setAttribute("aria-pressed", next === "elemental" ? "true" : "false");
+  syncThemeChrome();
 }
 
 /* ----------------------------------------------------------------- router */
@@ -120,11 +131,17 @@ function currentCharacter() {
 function characterSwitch(container, activeId, onPick) {
   clear(container);
   characters.forEach((character) => {
-    container.append(el("button.pill" + (character.id === activeId ? ".is-active" : ""), {
-      type: "button",
-      "aria-pressed": character.id === activeId ? "true" : "false",
-      onclick: () => onPick(character.id)
-    }, [el("span", { text: character.name })]));
+    const avatar = portraitImage(character, { className: "pill__avatar" });
+    container.append(el(
+      "button.pill.pill--character" + (character.id === activeId ? ".is-active" : ""),
+      {
+        type: "button",
+        "aria-pressed": character.id === activeId ? "true" : "false",
+        style: elementStyle(character.element),
+        onclick: () => onPick(character.id)
+      },
+      [avatar, el("span", { text: character.name })]
+    ));
   });
 }
 
@@ -209,7 +226,7 @@ function paintChrome() {
     });
   }
   if (dom.langLabel) dom.langLabel.textContent = getLocale() === "ar" ? "ع" : "EN";
-  if (dom.themeLabel) dom.themeLabel.textContent = t("tool.theme");
+  syncThemeChrome();
 }
 
 function boot() {
@@ -221,7 +238,7 @@ function boot() {
   if (themeParam) store.set("theme", themeParam);
 
   setLocale(store.get("locale", "en"), { silent: true });
-  state.theme = store.get("theme", "codex");
+  state.theme = store.get("theme", DEFAULT_THEME);
   applyTheme(state.theme);
 
   const { view, param } = parseHash();
@@ -238,7 +255,7 @@ dom.navButtons.forEach((btn) => {
 });
 
 dom.themeBtn.addEventListener("click", () => {
-  applyTheme(state.theme === "codex" ? "elemental" : "codex");
+  applyTheme(state.theme === "night" ? "parchment" : "night");
 });
 
 dom.langBtn.addEventListener("click", () => {

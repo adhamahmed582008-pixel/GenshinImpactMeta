@@ -19,6 +19,42 @@
   min-width: 0;
 }
 
+/* splash-art hero: the plate the character stands on */
+.sheet__hero {
+  position: relative;
+  width: 100%;
+  /* padding trick, not aspect-ratio: the rail is a flex column and a
+     flex item's height cannot be trusted to follow aspect-ratio */
+  height: 0;
+  padding-block-end: 80%;
+  border: 1px solid var(--art-ring);
+  border-radius: var(--r-3);
+  background: var(--art-plate);
+  overflow: hidden;
+  isolation: isolate;
+  box-shadow: var(--shadow-card);
+}
+.sheet__hero img {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform var(--dur-3) var(--ease);
+}
+.sheet__hero:hover img { transform: scale(1.03); }
+.sheet__hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(to top, color-mix(in srgb, var(--bg) 82%, transparent) 0%, transparent 46%);
+  pointer-events: none;
+}
+.sheet__hero .stars.art { inset-block-end: 12px; }
+
 .sheet__portrait { position: relative; max-width: 240px; }
 .sheet__portrait::before,
 .sheet__portrait::after {
@@ -198,11 +234,28 @@
   margin-block-end: 3px;
 }
 .build-row__names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  align-items: center;
+}
+.build-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-family: var(--font-display);
-  font-size: var(--fs-400);
+  font-size: var(--fs-300);
   line-height: 1.3;
   overflow-wrap: anywhere;
 }
+.build-item img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.4));
+}
+.build-item--set img { width: 26px; height: 26px; }
 .build-row__note { font-size: var(--fs-100); color: var(--ink-2); line-height: 1.55; }
 .build-row__note strong { font-weight: 600; color: var(--ink); }
 
@@ -262,4 +315,53 @@
   .prio__row { grid-template-columns: 6rem minmax(0, 1fr); }
   .mat-grid { grid-template-columns: 1fr 1fr; }
   .talent { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* -------------------------------------------------- character switch pills */
+.pill--character {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding-inline-start: 5px;
+}
+.pill--character { position: relative; overflow: hidden; }
+.pill__avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  object-position: top center;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  flex: 0 0 auto;
+  /* a 24px circle shows the head, not the whole bust */
+  scale: 1.9;
+  transform-origin: 50% 8%;
+  margin-block-end: -2px;
+}
+.pill--character.is-active .pill__avatar { border-color: var(--el, var(--accent)); }
+
+@media (max-width: 640px) {
+  .sheet__hero { padding-block-end: 66%; }
+  .build-item { font-size: var(--fs-200); }
+  .build-item img { width: 26px; height: 26px; }
+}
+
+.build-item__ref {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+  padding: 1px 4px;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-1);
+  white-space: nowrap;
+}
+
+/* character switcher row above the dossier and the teams view */
+.dossier-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-block-end: var(--s-5);
 }

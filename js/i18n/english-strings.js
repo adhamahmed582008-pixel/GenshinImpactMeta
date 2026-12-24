@@ -12,12 +12,13 @@ export default {
   "nav.teams": "Teams",
   "nav.domains": "Domains",
   "nav.lore": "Lore",
-  "tool.theme": "Codex",
+  "tool.themeNight": "Night",
+  "tool.themeParchment": "Parchment",
   "tool.lang": "EN",
 
   "roster.eyebrow": "Meta / Roster",
-  "roster.title": "Five names, fully resolved",
-  "roster.lede": "Builds, teams, rotations and the domain calendar, for five characters, read from the game's own data at version 7.3. Pick a name to open its dossier.",
+  "roster.title": "Five characters, patch 7.3",
+  "roster.lede": "Builds, teams, rotations and the talent book schedule, taken from the game's own data at patch 7.3. Pick a character to open the dossier.",
   "roster.search": "Search name, element, weapon, region, material",
   "roster.reset": "Reset",
   "roster.empty": "No entry matches that search.",
@@ -125,7 +126,7 @@ export default {
   "lore.meta": "{nodes} nodes · {edges} threads · voice lines from the 7.3 game data",
   "lore.close": "Close",
 
-  "footer.legal": "Fan project. Genshin Impact and all character names belong to HoYoverse. No game assets are redistributed.",
+  "footer.legal": "Fan project. Genshin Impact, its characters, names and artwork belong to HoYoverse. Artwork is shown for identification only; this site is not affiliated with or endorsed by HoYoverse.",
   "footer.source": "Data snapshot {date} · patch {patch} “{name}” · {source}",
 
   "element.Anemo": "Anemo",

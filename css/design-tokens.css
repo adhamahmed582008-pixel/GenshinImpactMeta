@@ -1,8 +1,8 @@
 /* ==========================================================================
-   tokens.css — the only file you touch to change the look.
+   design-tokens.css — the only file you touch to change the look.
    Two complete themes live here:
-     [data-theme="codex"]     parchment manuscript (default, the chosen direction)
-     [data-theme="elemental"] deep slate with louder elemental colour
+     [data-theme="night"]     deep navy, gold rules, elemental light (default)
+     [data-theme="parchment"] warm paper, ink and seal red (the alternative)
    Switch by changing the data-theme attribute on <html>. Nothing else moves.
    ========================================================================== */
 
@@ -21,7 +21,7 @@
   --fs-400: 1.0625rem;
   --fs-500: clamp(1.15rem, 0.9rem + 0.5vw, 1.375rem);
   --fs-600: clamp(1.5rem, 1.1rem + 1.2vw, 2rem);
-  --fs-700: clamp(2.1rem, 1.2rem + 3.2vw, 3.6rem);
+  --fs-700: clamp(2.1rem, 1.2rem + 3.2vw, 3.4rem);
   --fs-800: clamp(2.8rem, 1.4rem + 5vw, 5rem);
 
   --lh-tight: 1.06;
@@ -44,13 +44,14 @@
   --s-9: 104px;
 
   /* radii */
-  --r-1: 2px;
-  --r-2: 4px;
-  --r-3: 8px;
+  --r-1: 3px;
+  --r-2: 6px;
+  --r-3: 10px;
+  --r-4: 16px;
   --r-pill: 999px;
 
   /* layout */
-  --shell: 1280px;
+  --shell: 1320px;
   --shell-pad: clamp(16px, 4vw, 56px);
   --rail: 320px;
 
@@ -64,94 +65,131 @@
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
   --dur-1: 120ms;
   --dur-2: 220ms;
-
-  /* elemental accents — shared, nudged per theme below */
-  --el-anemo: #3f9b7c;
-  --el-geo: #b0852f;
-  --el-electro: #7752a6;
-  --el-dendro: #6b8a37;
-  --el-hydro: #2f6ea8;
-  --el-pyro: #c1502d;
-  --el-cryo: #5f97ae;
-  --el-unknown: #6b6b6b;
+  --dur-3: 420ms;
 }
 
-/* ---------------------------------------------------------------- codex */
+/* ------------------------------------------------------- elemental palette
+   Shared by both themes: the accent colour of each element, plus a soft
+   version used for glows behind artwork. */
+:root {
+  --el-anemo: #43d6a4;
+  --el-geo: #efbe62;
+  --el-electro: #b183ff;
+  --el-dendro: #9ad84f;
+  --el-hydro: #48b4f7;
+  --el-pyro: #ff7a4a;
+  --el-cryo: #93ddf3;
+  --el-unknown: #8b8f9c;
+
+  --el-anemo-soft: rgba(67, 214, 164, 0.22);
+  --el-geo-soft: rgba(239, 190, 98, 0.22);
+  --el-electro-soft: rgba(177, 131, 255, 0.24);
+  --el-dendro-soft: rgba(154, 216, 79, 0.22);
+  --el-hydro-soft: rgba(72, 180, 247, 0.24);
+  --el-pyro-soft: rgba(255, 122, 74, 0.24);
+  --el-cryo-soft: rgba(147, 221, 243, 0.22);
+  --el-unknown-soft: rgba(139, 143, 156, 0.2);
+}
+
+/* ---------------------------------------------------------------- night */
 :root,
-[data-theme="codex"] {
-  color-scheme: light;
-
-  --bg: #f4efe3;
-  --bg-2: #efe8d8;
-  --paper: #fbf7ee;
-  --paper-2: #f6f1e4;
-  --ink: #14161a;
-  --ink-2: #4a4a45;
-  --ink-3: #7c7a70;
-  --ink-inverse: #f7f3e8;
-
-  --rule: rgba(20, 22, 26, 0.14);
-  --rule-strong: rgba(20, 22, 26, 0.34);
-
-  --accent: #8a3b2c;          /* seal red, used sparingly */
-  --accent-2: #1f3b52;        /* ink blue */
-  --accent-soft: rgba(138, 59, 44, 0.09);
-
-  --chip: rgba(20, 22, 26, 0.05);
-  --chip-ink: #2b2d31;
-  --shadow-card: 0 1px 0 rgba(20, 22, 26, 0.06), 0 10px 30px -22px rgba(20, 22, 26, 0.5);
-  --shadow-drawer: 0 20px 60px -30px rgba(20, 22, 26, 0.55);
-
-  /* paper grain, pure CSS, no image files */
-  --grain: radial-gradient(circle at 18% 12%, rgba(160, 130, 80, 0.10), transparent 42%),
-           radial-gradient(circle at 82% 88%, rgba(120, 100, 70, 0.08), transparent 46%),
-           repeating-linear-gradient(0deg, rgba(20, 22, 26, 0.018) 0 1px, transparent 1px 3px);
-
-  --el-anemo: #2f7f64;
-  --el-geo: #96702a;
-  --el-electro: #63458c;
-  --el-dendro: #587430;
-  --el-hydro: #275f92;
-  --el-pyro: #a9431f;
-  --el-cryo: #4d879e;
-}
-
-/* ------------------------------------------------------------ elemental */
-[data-theme="elemental"] {
+[data-theme="night"] {
   color-scheme: dark;
 
-  --bg: #0d1015;
-  --bg-2: #11151b;
-  --paper: #161b23;
-  --paper-2: #1b212a;
-  --ink: #f2ede2;
-  --ink-2: #b9b3a6;
-  --ink-3: #7d7869;
-  --ink-inverse: #0d1015;
+  --bg: #070910;
+  --bg-2: #0b0e17;
+  --paper: #121722;
+  --paper-2: #18202e;
+  --paper-3: #1e2739;
+  --ink: #f6f2e9;
+  --ink-2: #b9bfcd;
+  --ink-3: #7f8798;
+  --ink-inverse: #070910;
 
-  --rule: rgba(242, 237, 226, 0.14);
-  --rule-strong: rgba(242, 237, 226, 0.34);
+  --rule: rgba(246, 242, 233, 0.10);
+  --rule-strong: rgba(246, 242, 233, 0.22);
 
-  --accent: #e0b168;
-  --accent-2: #7fb2d6;
-  --accent-soft: rgba(224, 177, 104, 0.12);
+  --accent: #e9bd72;
+  --accent-2: #7cc4ee;
+  --accent-soft: rgba(233, 189, 114, 0.14);
+  --accent-ink: #1a1206;
 
-  --chip: rgba(242, 237, 226, 0.07);
-  --chip-ink: #e8e2d4;
-  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04), 0 20px 50px -34px rgba(0, 0, 0, 0.9);
-  --shadow-drawer: 0 24px 70px -30px rgba(0, 0, 0, 0.9);
+  --chip: rgba(246, 242, 233, 0.06);
+  --chip-ink: #ece7db;
 
-  --grain: radial-gradient(circle at 20% 8%, rgba(120, 170, 220, 0.10), transparent 44%),
-           radial-gradient(circle at 84% 92%, rgba(220, 150, 90, 0.10), transparent 46%),
-           repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.012) 0 1px, transparent 1px 3px);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04), 0 24px 60px -40px rgba(0, 0, 0, 0.95);
+  --shadow-card-hover: 0 1px 0 rgba(255, 255, 255, 0.07), 0 34px 70px -38px rgba(0, 0, 0, 1);
+  --shadow-drawer: 0 30px 80px -40px rgba(0, 0, 0, 0.95);
 
-  --el-anemo: #63d3ac;
-  --el-geo: #e2b45c;
-  --el-electro: #b18cff;
-  --el-dendro: #a6d15c;
-  --el-hydro: #62b4f2;
-  --el-pyro: #ff8a5c;
-  --el-cryo: #8fd3ea;
+  /* ambient light behind the whole page, no image files */
+  --ambient:
+    radial-gradient(60rem 40rem at 12% -6%, rgba(124, 196, 238, 0.10), transparent 62%),
+    radial-gradient(48rem 34rem at 92% 4%, rgba(233, 189, 114, 0.10), transparent 60%),
+    radial-gradient(52rem 40rem at 70% 96%, rgba(177, 131, 255, 0.08), transparent 64%);
+  --grain: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.012) 0 1px, transparent 1px 3px);
+
+  /* artwork frames: the plate a portrait sits on */
+  /* concrete colours, not color-mix: a var() inside color-mix inside a
+     custom property gets dropped, which left every artwork frame blank */
+  --art-plate: linear-gradient(170deg, #1d2637 0%, #141b28 54%, #0a0e16 100%);
+  --art-veil: linear-gradient(to top, rgba(18, 23, 34, 0.97) 0%, rgba(18, 23, 34, 0.6) 34%, rgba(18, 23, 34, 0) 68%);
+  --art-ring: rgba(246, 242, 233, 0.17);
+}
+
+/* ------------------------------------------------------------ parchment */
+[data-theme="parchment"] {
+  color-scheme: light;
+
+  --bg: #f1ebdd;
+  --bg-2: #ece4d3;
+  --paper: #fcf8ef;
+  --paper-2: #f6efe0;
+  --paper-3: #efe6d3;
+  --ink: #14161c;
+  --ink-2: #4c4a44;
+  --ink-3: #7b786d;
+  --ink-inverse: #fbf7ee;
+
+  --rule: rgba(20, 22, 28, 0.14);
+  --rule-strong: rgba(20, 22, 28, 0.34);
+
+  --accent: #9c5a25;
+  --accent-2: #1f3b52;
+  --accent-soft: rgba(156, 90, 37, 0.10);
+  --accent-ink: #fdf8ee;
+
+  --chip: rgba(20, 22, 28, 0.05);
+  --chip-ink: #2b2d31;
+
+  --shadow-card: 0 1px 0 rgba(20, 22, 28, 0.06), 0 12px 30px -24px rgba(20, 22, 28, 0.5);
+  --shadow-card-hover: 0 1px 0 rgba(20, 22, 28, 0.08), 0 22px 44px -26px rgba(20, 22, 28, 0.55);
+  --shadow-drawer: 0 20px 60px -30px rgba(20, 22, 28, 0.55);
+
+  --ambient:
+    radial-gradient(58rem 38rem at 10% -8%, rgba(160, 130, 80, 0.14), transparent 62%),
+    radial-gradient(46rem 32rem at 94% 2%, rgba(120, 150, 180, 0.12), transparent 60%);
+  --grain: repeating-linear-gradient(0deg, rgba(20, 22, 26, 0.018) 0 1px, transparent 1px 3px);
+
+  --el-anemo: #1f8a68;
+  --el-geo: #a8761f;
+  --el-electro: #6b46a0;
+  --el-dendro: #5c8127;
+  --el-hydro: #1d6fa8;
+  --el-pyro: #b8431c;
+  --el-cryo: #3f88a5;
+
+  --el-anemo-soft: rgba(31, 138, 104, 0.14);
+  --el-geo-soft: rgba(168, 118, 31, 0.14);
+  --el-electro-soft: rgba(107, 70, 160, 0.14);
+  --el-dendro-soft: rgba(92, 129, 39, 0.14);
+  --el-hydro-soft: rgba(29, 111, 168, 0.14);
+  --el-pyro-soft: rgba(184, 67, 28, 0.14);
+  --el-cryo-soft: rgba(63, 136, 165, 0.14);
+  --el-unknown-soft: rgba(107, 107, 107, 0.14);
+
+  --art-plate: linear-gradient(170deg, #f8f2e5 0%, #f4ecdc 54%, #eee4d1 100%);
+  --art-veil: linear-gradient(to top, rgba(252, 248, 239, 0.98) 0%, rgba(252, 248, 239, 0.42) 18%, rgba(252, 248, 239, 0) 46%);
+  --art-ring: rgba(20, 22, 28, 0.2);
 }
 
 /* Arabic typography: swap the display and UI faces, keep the scale */

@@ -2,9 +2,11 @@ import { t, term } from "../i18n/translation.js";
 import { el, append, clear } from "../utils/dom-builders.js";
 import { debounce } from "../utils/browser-storage-and-time.js";
 import { pad2 } from "../utils/text-formatters.js";
-import { elementVar, monogram, elementBadge, weaponBadge, starsLine } from "./character-badges-and-monograms.js";
+import {
+  elementVar, elementStyle, monogram, elementBadge, weaponBadge, starsLine
+} from "./character-badges-and-monograms.js";
+import { portraitImage, elementIcon, artifactIcon } from "./artwork-images.js";
 // Roster view: search, element and weapon filters, and the card grid.
-
 
 export function createRoster(ctx) {
   const { characters, gridEl, searchEl, elementEl, weaponEl, emptyEl, metaEl, resetEl, onOpen } = ctx;
@@ -26,26 +28,39 @@ export function createRoster(ctx) {
     ])
   );
 
-  function pillGroup(container, values, current, onPick, renderLabel, dotFor = null, labelKey = null) {
+  function pillGroup(container, values, current, onPick, renderLabel, options = {}) {
+    const { dotFor = null, iconFor = null, labelKey = null } = options;
     clear(container);
     if (labelKey) container.append(el("span.filter-group__label", { text: t(labelKey) }));
-    const makePill = (value, label, dot) => el("button.pill" + (current === value ? ".is-active" : ""), {
-      type: "button",
-      "aria-pressed": current === value ? "true" : "false",
-      onclick: () => onPick(value)
-    }, [
-      dot ? el("span.pill__dot", { style: { "--dot": dot } }) : null,
-      el("span", { text: label })
-    ]);
-    container.append(makePill("all", t("roster.all")));
-    values.forEach((v) => container.append(makePill(v, renderLabel(v), dotFor ? dotFor(v) : null)));
+    const makePill = (value, label, dot, icon) => el(
+      "button.pill" + (icon ? ".pill--icon" : "") + (current === value ? ".is-active" : ""),
+      {
+        type: "button",
+        "aria-pressed": current === value ? "true" : "false",
+        style: dot ? { "--dot": dot } : {},
+        onclick: () => onPick(value)
+      },
+      [
+        icon || null,
+        dot ? el("span.pill__dot", { style: { "--dot": dot } }) : null,
+        el("span", { text: label })
+      ]
+    );
+    container.append(makePill("all", t("roster.all"), null, null));
+    values.forEach((v) => container.append(
+      makePill(v, renderLabel(v), dotFor ? dotFor(v) : null, iconFor ? iconFor(v) : null)
+    ));
   }
 
   function renderFilters() {
     pillGroup(elementEl, elements, state.element, (v) => { state.element = v; renderFilters(); render(); },
-      (v) => term("element", v), (v) => elementVar(v), "roster.filterElement");
+      (v) => term("element", v), {
+        dotFor: (v) => elementVar(v),
+        iconFor: (v) => elementIcon(v, { className: "pill__el-icon" }),
+        labelKey: "roster.filterElement"
+      });
     pillGroup(weaponEl, weapons, state.weapon, (v) => { state.weapon = v; renderFilters(); render(); },
-      (v) => term("weapon", v), null, "roster.filterWeapon");
+      (v) => term("weapon", v), { labelKey: "roster.filterWeapon" });
   }
 
   function matches(character) {
@@ -58,28 +73,35 @@ export function createRoster(ctx) {
 
   function card(character, index) {
     const books = character.talentBooks;
-    return el("button.card", {
+    const bestSet = character.build?.artifacts?.[0]?.sets?.[0] || null;
+    const portrait = portraitImage(character, { className: "char-card__portrait" });
+
+    const art = el("div.char-card__art", {}, [
+      portrait || monogram(character, { index: pad2(index + 1) }),
+      el("span.char-card__el", {}, [elementIcon(character.element, { className: "badge__icon" })]),
+      el("span.char-card__index", { text: pad2(index + 1) }),
+      starsLine(character, { variant: "art" })
+    ]);
+
+    return el("button.char-card", {
       type: "button",
-      style: { "--el": elementVar(character.element) },
+      style: elementStyle(character.element),
       "aria-label": `${character.name} — ${t("roster.open")}`,
       onclick: () => onOpen(character.id)
     }, [
-      el("div.card__top", {}, [
-        monogram(character, { index: pad2(index + 1) }),
-        el("div.card__id", {}, [
-          el("h2.card__name", { text: character.name }),
-          el("p.card__title", { text: character.title || "" }),
-          el("div.card__meta", {}, [
-            elementBadge(character.element),
-            weaponBadge(character.weapon),
-            starsLine(character)
-          ])
+      art,
+      el("div.char-card__head", {}, [
+        el("h2.char-card__name", { text: character.name }),
+        el("p.char-card__title", { text: character.title || "" }),
+        el("div.char-card__meta", {}, [
+          elementBadge(character.element),
+          weaponBadge(character.weapon)
         ])
       ]),
       el("dl.card__rows", {}, [
         row(t("card.region"), character.region || "—"),
         row(t("card.books"), books ? `${books.set}` : "—"),
-        row(t("card.bestSet"), character.build?.artifacts?.[0]?.sets?.[0] || "—"),
+        row(t("card.bestSet"), bestSet || "—", bestSet ? artifactIcon(bestSet, { className: "card__row-icon" }) : null),
         row(t("card.released"), character.released || "—")
       ]),
       el("div.chips", {}, (books?.days || []).map((day) =>
@@ -88,17 +110,20 @@ export function createRoster(ctx) {
     ]);
   }
 
-  function row(label, value) {
+  function row(label, value, icon = null) {
     return el("div.card__row", {}, [
       el("dt", { text: label }),
-      el("dd", { text: value })
+      el("dd", {}, [icon, el("span", { text: value })])
     ]);
   }
 
   function render() {
     const visible = characters.filter(matches);
     clear(gridEl);
-    visible.forEach((c, i) => gridEl.append(card(c, characters.indexOf(c) === -1 ? i : characters.indexOf(c))));
+    visible.forEach((c) => {
+      const absolute = characters.indexOf(c);
+      gridEl.append(card(c, absolute === -1 ? 0 : absolute));
+    });
     emptyEl.hidden = visible.length > 0;
     if (metaEl) {
       metaEl.textContent = t("roster.count", { shown: visible.length, total: characters.length });

@@ -1,24 +1,45 @@
 import { t } from "../i18n/translation.js";
 import { el, append, clear } from "../utils/dom-builders.js";
-import { elementVar } from "./character-badges-and-monograms.js";
+import { elementStyle } from "./character-badges-and-monograms.js";
+import { portraitImage } from "./artwork-images.js";
+import { initials } from "../utils/text-formatters.js";
 import { section } from "./section-headings.js";
 // Teams view: archetypes, compositions with swaps, and ordered rotations.
+// Every slot shows the character's portrait; the swaps sit under it.
 
 
 function indexById(rosterIndex) {
   return new Map(rosterIndex.map((c) => [c.id, c]));
 }
 
-function slotChip(slot, byId) {
+function slotBlock(slot, byId) {
   const picks = (slot.ids || []).map((id) => byId.get(id)).filter(Boolean);
-  if (!picks.length) return el("span.chip", { text: slot.raw || "—" });
+
+  if (!picks.length) {
+    return el("div.slot", {}, [
+      el("div.slot__frame", {}, [el("span.slot__glyph", { text: initials(slot.raw || "?") })]),
+      el("span.slot__name", { text: slot.raw || "—" })
+    ]);
+  }
 
   const [main, ...rest] = picks;
-  return el("span.chip", {}, [
-    el("span.pill__dot", { style: { "--dot": elementVar(main.element) } }),
-    el("span", { text: main.name }),
+  const portrait = portraitImage(main, { className: "slot__portrait" });
+
+  return el("div.slot", { style: elementStyle(main.element) }, [
+    el("div.slot__frame", {}, [
+      portrait || el("span.slot__glyph", { text: initials(main.name) })
+    ]),
+    el("span.slot__name", { text: main.name }),
     rest.length
-      ? el("span", { text: `${t("teams.slotSwap")} ${rest.map((p) => p.name).join(" / ")}`, style: { color: "var(--ink-3)" } })
+      ? el("div.slot__swaps", {}, [
+          el("span.slot__swap-label", { text: t("teams.slotSwap") }),
+          ...rest.map((pick) => el("span.slot__swap", {
+            title: pick.name,
+            style: elementStyle(pick.element)
+          }, [
+            portraitImage(pick) || el("span.slot__swap-glyph", { text: initials(pick.name) })
+          ]))
+        ])
       : null
   ]);
 }
@@ -32,7 +53,7 @@ function compCard(comp, byId, rotation = null) {
   const slots = comp.slots || [];
   const unresolved = slots.some((slot) => !(slot.ids || []).length);
   return el("div.card", { style: { "--el": "var(--accent)" } }, [
-    el("div.chips", {}, slots.map((slot) => slotChip(slot, byId))),
+    el("div.comp-slots", {}, slots.map((slot) => slotBlock(slot, byId))),
     unresolved ? el("p.table__note", { text: comp.line }) : null,
     rotation
       ? el("div.steps", { style: { marginBlockStart: "var(--s-2)" } },

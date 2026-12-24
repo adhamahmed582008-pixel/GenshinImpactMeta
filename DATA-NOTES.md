@@ -25,6 +25,8 @@ where each number came from, what is complete, and what is still open.
 | Builds, talent priority, teams, rotations | Keqing Mains quick guides (123 guides fetched) | parsed; each character keeps its guide's own "updated for" version |
 | Mitya's build and teams | Mobalytics build guide, 2026-12-21 (KQM has no guide for him yet; their TCL page says findings are not added) | transcribed by hand into `overrides.json` |
 | Lore mention edges | genshin-db v7.3 (`voiceovers`), in-game "About X" lines | parsed, line text kept |
+| Character portraits, splash art, weapon icons, artifact set icons | gi.yatta.moe asset mirror (internal icon names from its public avatar / weapon / reliquary indexes); artifact set icons come from enka.network, which carries the relic icons yatta does not | downloaded, alpha-trimmed, downscaled to WebP |
+| Element glyphs | Genshin Impact Wiki (genshin-impact.fandom.com), `File:Element <Name>.svg` | downloaded as SVG |
 
 ## Coverage for the five
 
@@ -66,3 +68,18 @@ python3 tools/generate-lore-graph-module.py           # lore-graph.js
 `active.json` lists which characters get full dossiers. Add an id there and rerun the three
 `gen_*` scripts to widen the app; `overrides.json` holds hand-transcribed builds for characters
 with no Keqing Mains guide, each with its own source and date.
+
+## Artwork coverage
+
+| Kind | Files | Source | Missing |
+| --- | --- | --- | --- |
+| Character portraits | 56 (the five plus every character named in a team comp) | yatta | none |
+| Splash art | 5 (the five on record) | enka | none |
+| Element glyphs | 7 | Genshin wiki, SVG | none |
+| Weapon icons | 49 (every weapon named in a build row) | yatta | none |
+| Artifact set icons | 14 (every set named in a build row) | enka | none |
+
+All 131 files are WebP except the element glyphs, 2.4 MB together. `assets/asset-source-map.json`
+holds the source URL, original name, final size and pixel size for each one.
+`tools/fetch-artwork-assets.py` rebuilds the whole set; re-running skips files that already
+exist, and `FORCE_REFETCH=1` re-downloads.

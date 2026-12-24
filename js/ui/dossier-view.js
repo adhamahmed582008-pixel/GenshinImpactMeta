@@ -1,7 +1,10 @@
 import { t, term, getLocale } from "../i18n/translation.js";
 import { el, append } from "../utils/dom-builders.js";
 import { pad2 } from "../utils/text-formatters.js";
-import { elementVar, monogram, elementBadge, weaponBadge, statusBadge, starsLine } from "./character-badges-and-monograms.js";
+import {
+  elementVar, elementStyle, monogram, elementBadge, weaponBadge, statusBadge, starsLine
+} from "./character-badges-and-monograms.js";
+import { portraitImage, splashImage, weaponIcon, artifactIcon } from "./artwork-images.js";
 import { section } from "./section-headings.js";
 // Character dossier: identity rail, talent priority, builds, materials.
 
@@ -72,6 +75,22 @@ function matCard(labelKey, value, sub = null, accent = false) {
   ]);
 }
 
+/** "4★ R5 Clash of Kings" -> { ref: "4★ R5", name: "Clash of Kings" } */
+function splitRef(raw) {
+  const name = String(raw).replace(/^\s*\d★(\s*R\d)?\s*/, "").trim();
+  return { ref: String(raw).slice(0, String(raw).length - name.length).trim(), name };
+}
+
+function buildItem(raw, kind) {
+  const { ref, name } = splitRef(raw);
+  const icon = kind === "artifact" ? artifactIcon(name) : weaponIcon(name);
+  return el("span.build-item" + (kind === "artifact" ? ".build-item--set" : ""), {}, [
+    icon,
+    el("span", { text: name }),
+    ref ? el("span.build-item__ref", { text: ref }) : null
+  ]);
+}
+
 function buildRows(items, kind) {
   if (!items?.length) return null;
   return el("div.build-list", {}, items.map((item, index) => {
@@ -83,7 +102,7 @@ function buildRows(items, kind) {
     return el("div.build-row", {}, [
       el("div.build-row__pick", {}, [
         el("span.build-row__label", { text: label }),
-        el("span.build-row__names", { text: names.join(" · ") })
+        el("span.build-row__names", {}, names.map((name) => buildItem(name, kind)))
       ]),
       el("p.build-row__note", { text: item.note || "" })
     ]);
@@ -95,8 +114,11 @@ export function renderDossier(character, { characters, onSelect }) {
 
   /* ---------------------------------------------------------------- rail */
   const priority = priorityGroups(character.build?.talentPriority);
+  const hero = splashImage(character, { className: "sheet__hero__img" });
   const rail = el("aside.sheet__rail", {}, [
-    el("div.sheet__portrait", {}, [monogram(character, { index: pad2(characters.indexOf(character) + 1) })]),
+    hero
+      ? el("div.sheet__hero", { style: elementStyle(character.element) }, [hero, starsLine(character, { variant: "art" })])
+      : el("div.sheet__portrait", {}, [monogram(character, { index: pad2(characters.indexOf(character) + 1) })]),
     el("div", {}, [
       el("h1.sheet__name", { id: "dossier-title", text: character.name }),
       character.title ? el("p.sheet__title", { text: character.title }) : null
