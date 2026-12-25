@@ -5,7 +5,7 @@ import { pad2 } from "../utils/text-formatters.js";
 import {
   elementVar, elementStyle, monogram, elementBadge, weaponBadge, starsLine
 } from "./character-badges-and-monograms.js";
-import { portraitImage, elementIcon, artifactIcon } from "./artwork-images.js";
+import { portraitImage, splashImage, splashFocus, elementIcon, artifactIcon } from "./artwork-images.js";
 // Roster view: search, element and weapon filters, and the card grid.
 
 export function createRoster(ctx) {
@@ -98,7 +98,11 @@ export function createRoster(ctx) {
   function card(character, index) {
     const books = character.talentBooks;
     const bestSet = character.build?.artifacts?.[0]?.sets?.[0] || null;
-    const portrait = portraitImage(character, { className: "char-card__portrait" });
+    const splash = splashImage(character, {
+      className: "char-card__splash",
+      style: { objectPosition: splashFocus(character.id) }
+    });
+    const portrait = splash || portraitImage(character, { className: "char-card__portrait" });
     const hasDossier = character.hasDossier !== false;
 
     const art = el("div.char-card__art", {}, [

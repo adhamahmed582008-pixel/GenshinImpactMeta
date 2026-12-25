@@ -10,6 +10,7 @@ import { el } from "../utils/dom-builders.js";
 import {
   characterPortraits,
   characterSplashArt,
+  characterSplashFocus,
   weaponIcons,
   artifactSetIcons,
   elementIcons
@@ -17,6 +18,7 @@ import {
 
 export const portraitPath = (id) => characterPortraits[id] || null;
 export const splashPath = (id) => characterSplashArt[id] || null;
+export const splashFocus = (id) => characterSplashFocus[id] || "center 24%";
 export const elementIconPath = (element) => elementIcons[element] || null;
 export const weaponIconPath = (name) => weaponIcons[name] || null;
 export const artifactIconPath = (name) => artifactSetIcons[name] || null;

@@ -4,7 +4,7 @@ import { pad2 } from "../utils/text-formatters.js";
 import {
   elementVar, elementStyle, monogram, elementBadge, weaponBadge, statusBadge, starsLine
 } from "./character-badges-and-monograms.js";
-import { portraitImage, splashImage, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
+import { portraitImage, splashImage, splashFocus, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
 import { section } from "./section-headings.js";
 import { materialsCalculator, materialIcon } from "./materials-calculator.js";
 import { voiceLinesSection } from "./voice-lines-section.js";
@@ -264,7 +264,10 @@ export function renderDossier(character, { characters, onSelect, travelerElement
 // The picture at the top of the rail: splash art when there is some, the
 // portrait when there is not, and the monogram only when neither exists.
 function railArt(character) {
-  const splash = splashImage(character, { className: "sheet__hero__img" });
+  const splash = splashImage(character, {
+    className: "sheet__hero__img",
+    style: { objectPosition: splashFocus(character.id) }
+  });
   if (splash) {
     return el("div.sheet__hero", { style: elementStyle(character.element) }, [
       splash,

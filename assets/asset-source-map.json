@@ -1392,10 +1392,602 @@
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
  {
+  "file": "assets/character-splash-art/aether.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_PlayerBoy.png",
+  "original_name": "Aether",
+  "bytes": 80212,
+  "pixels": "852x1100",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/aino.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Aino.png",
+  "original_name": "Aino",
+  "bytes": 104848,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/albedo.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Albedo.png",
+  "original_name": "Albedo",
+  "bytes": 206606,
+  "pixels": "1100x655",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/alhaitham.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Alhatham.png",
+  "original_name": "Alhaitham",
+  "bytes": 159658,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/aloy.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Aloy.png",
+  "original_name": "Aloy",
+  "bytes": 95946,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/alyosha.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Alyosha.png",
+  "original_name": "Alyosha",
+  "bytes": 114610,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/amber.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Ambor.png",
+  "original_name": "Amber",
+  "bytes": 110288,
+  "pixels": "1100x686",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/anastasya.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Anastasya.png",
+  "original_name": "Anastasya",
+  "bytes": 195928,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/aratakiitto.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Itto.png",
+  "original_name": "Arataki Itto",
+  "bytes": 100258,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/arlecchino.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Arlecchino.png",
+  "original_name": "Arlecchino",
+  "bytes": 122240,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/baizhu.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Baizhuer.png",
+  "original_name": "Baizhu",
+  "bytes": 122418,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/barbara.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Barbara.png",
+  "original_name": "Barbara",
+  "bytes": 104210,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/beidou.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Beidou.png",
+  "original_name": "Beidou",
+  "bytes": 130078,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/bennett.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Bennett.png",
+  "original_name": "Bennett",
+  "bytes": 122016,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/candace.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Candace.png",
+  "original_name": "Candace",
+  "bytes": 128876,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/charlotte.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Charlotte.png",
+  "original_name": "Charlotte",
+  "bytes": 121034,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/chasca.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Chasca.png",
+  "original_name": "Chasca",
+  "bytes": 201946,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/chevreuse.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Chevreuse.png",
+  "original_name": "Chevreuse",
+  "bytes": 103354,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/chiori.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Chiori.png",
+  "original_name": "Chiori",
+  "bytes": 133430,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/chongyun.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Chongyun.png",
+  "original_name": "Chongyun",
+  "bytes": 114390,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/citlali.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Citlali.png",
+  "original_name": "Citlali",
+  "bytes": 163348,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/clorinde.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Clorinde.png",
+  "original_name": "Clorinde",
+  "bytes": 204586,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/collei.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Collei.png",
+  "original_name": "Collei",
+  "bytes": 98674,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/columbina.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Columbina.png",
+  "original_name": "Columbina",
+  "bytes": 157942,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/cyno.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Cyno.png",
+  "original_name": "Cyno",
+  "bytes": 114314,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/dahlia.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Dahlia.png",
+  "original_name": "Dahlia",
+  "bytes": 150616,
+  "pixels": "918x1024",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/danica.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Danica.png",
+  "original_name": "Danica",
+  "bytes": 213710,
+  "pixels": "1100x656",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/dehya.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Dehya.png",
+  "original_name": "Dehya",
+  "bytes": 224164,
+  "pixels": "1100x648",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/diluc.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Diluc.png",
+  "original_name": "Diluc",
+  "bytes": 164650,
+  "pixels": "1100x558",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/diona.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Diona.png",
+  "original_name": "Diona",
+  "bytes": 126174,
+  "pixels": "1100x702",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/dori.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Dori.png",
+  "original_name": "Dori",
+  "bytes": 84018,
+  "pixels": "1100x539",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/durin.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Durin.png",
+  "original_name": "Durin",
+  "bytes": 153034,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/emilie.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Emilie.png",
+  "original_name": "Emilie",
+  "bytes": 165274,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/escoffier.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Escoffier.png",
+  "original_name": "Escoffier",
+  "bytes": 118490,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/eula.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Eula.png",
+  "original_name": "Eula",
+  "bytes": 147106,
+  "pixels": "1100x590",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/faruzan.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Faruzan.png",
+  "original_name": "Faruzan",
+  "bytes": 86506,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/fischl.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Fischl.png",
+  "original_name": "Fischl",
+  "bytes": 105800,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
   "file": "assets/character-splash-art/flins.webp",
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Flins.png",
   "original_name": "Flins",
-  "bytes": 97420,
+  "bytes": 103646,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/freminet.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Freminet.png",
+  "original_name": "Freminet",
+  "bytes": 138880,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/furina.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Furina.png",
+  "original_name": "Furina",
+  "bytes": 173750,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/gaming.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Gaming.png",
+  "original_name": "Gaming",
+  "bytes": 116148,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/ganyu.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Ganyu.png",
+  "original_name": "Ganyu",
+  "bytes": 124094,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/gorou.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Gorou.png",
+  "original_name": "Gorou",
+  "bytes": 126756,
+  "pixels": "1100x710",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/hutao.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Hutao.png",
+  "original_name": "Hu Tao",
+  "bytes": 154230,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/iansan.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Iansan.png",
+  "original_name": "Iansan",
+  "bytes": 130872,
+  "pixels": "1100x717",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/ifa.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Ifa.png",
+  "original_name": "Ifa",
+  "bytes": 143972,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/illuga.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Illuga.png",
+  "original_name": "Illuga",
+  "bytes": 79720,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/ineffa.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Ineffa.png",
+  "original_name": "Ineffa",
+  "bytes": 160960,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/jahoda.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Jahoda.png",
+  "original_name": "Jahoda",
+  "bytes": 158588,
+  "pixels": "1012x1024",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/jean.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Qin.png",
+  "original_name": "Jean",
+  "bytes": 116788,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kachina.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Kachina.png",
+  "original_name": "Kachina",
+  "bytes": 169180,
+  "pixels": "1100x732",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kaedeharakazuha.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Kazuha.png",
+  "original_name": "Kaedehara Kazuha",
+  "bytes": 118000,
+  "pixels": "1100x674",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kaeya.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Kaeya.png",
+  "original_name": "Kaeya",
+  "bytes": 64904,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kamisatoayaka.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Ayaka.png",
+  "original_name": "Kamisato Ayaka",
+  "bytes": 236730,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kamisatoayato.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Ayato.png",
+  "original_name": "Kamisato Ayato",
+  "bytes": 118368,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kaveh.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Kaveh.png",
+  "original_name": "Kaveh",
+  "bytes": 134448,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/keqing.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Keqing.png",
+  "original_name": "Keqing",
+  "bytes": 127250,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kinich.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Kinich.png",
+  "original_name": "Kinich",
+  "bytes": 116034,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kirara.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Momoka.png",
+  "original_name": "Kirara",
+  "bytes": 185694,
+  "pixels": "1100x681",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/klee.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Klee.png",
+  "original_name": "Klee",
+  "bytes": 57328,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kujousara.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Sara.png",
+  "original_name": "Kujou Sara",
+  "bytes": 68628,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/kukishinobu.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Shinobu.png",
+  "original_name": "Kuki Shinobu",
+  "bytes": 79364,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/lanyan.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Lanyan.png",
+  "original_name": "Lan Yan",
+  "bytes": 189950,
+  "pixels": "1100x736",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/lauma.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Lauma.png",
+  "original_name": "Lauma",
+  "bytes": 177544,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/layla.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Layla.png",
+  "original_name": "Layla",
+  "bytes": 116380,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/linnea.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Linnea.png",
+  "original_name": "Linnea",
+  "bytes": 155614,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/lisa.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Lisa.png",
+  "original_name": "Lisa",
+  "bytes": 131618,
+  "pixels": "867x1024",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/lohen.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Lohen.png",
+  "original_name": "Lohen",
+  "bytes": 135948,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/lumine.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_PlayerGirl.png",
+  "original_name": "Lumine",
+  "bytes": 92946,
+  "pixels": "1009x1099",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/lynette.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Linette.png",
+  "original_name": "Lynette",
+  "bytes": 71702,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/lyney.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Liney.png",
+  "original_name": "Lyney",
+  "bytes": 160296,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/manekin.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_MannequinBoy.png",
+  "original_name": "Manekin",
+  "bytes": 70046,
+  "pixels": "510x759",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/manekina.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_MannequinGirl.png",
+  "original_name": "Manekina",
+  "bytes": 60600,
+  "pixels": "475x751",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/mavuika.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Mavuika.png",
+  "original_name": "Mavuika",
+  "bytes": 191588,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/mika.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Mika.png",
+  "original_name": "Mika",
+  "bytes": 87524,
   "pixels": "1100x550",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -1403,7 +1995,47 @@
   "file": "assets/character-splash-art/mitya.webp",
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Mitya.png",
   "original_name": "Mitya",
-  "bytes": 114254,
+  "bytes": 120952,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/mona.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Mona.png",
+  "original_name": "Mona",
+  "bytes": 147574,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/mualani.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Mualani.png",
+  "original_name": "Mualani",
+  "bytes": 173788,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/nahida.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Nahida.png",
+  "original_name": "Nahida",
+  "bytes": 121806,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/navia.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Navia.png",
+  "original_name": "Navia",
+  "bytes": 102676,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/nefer.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Nefer.png",
+  "original_name": "Nefer",
+  "bytes": 143922,
   "pixels": "1100x550",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -1411,7 +2043,207 @@
   "file": "assets/character-splash-art/neuvillette.webp",
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Neuvillette.png",
   "original_name": "Neuvillette",
-  "bytes": 149672,
+  "bytes": 158292,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/nicole.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Nicole.png",
+  "original_name": "Nicole",
+  "bytes": 134286,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/nilou.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Nilou.png",
+  "original_name": "Nilou",
+  "bytes": 150932,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/ningguang.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Ningguang.png",
+  "original_name": "Ningguang",
+  "bytes": 112076,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/noelle.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Noel.png",
+  "original_name": "Noelle",
+  "bytes": 130166,
+  "pixels": "1100x690",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/odette.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Odette.png",
+  "original_name": "Odette",
+  "bytes": 184676,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/ororon.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Olorun.png",
+  "original_name": "Ororon",
+  "bytes": 97166,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/prune.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Prune.png",
+  "original_name": "Prune",
+  "bytes": 87834,
+  "pixels": "1100x511",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/qiqi.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Qiqi.png",
+  "original_name": "Qiqi",
+  "bytes": 132592,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/raidenshogun.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Shougun.png",
+  "original_name": "Raiden Shogun",
+  "bytes": 132604,
+  "pixels": "1100x694",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/razor.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Razor.png",
+  "original_name": "Razor",
+  "bytes": 105888,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/rosaria.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Rosaria.png",
+  "original_name": "Rosaria",
+  "bytes": 202912,
+  "pixels": "1020x968",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/sandrone.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_MarionetteNew.png",
+  "original_name": "Sandrone",
+  "bytes": 116116,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/sangonomiyakokomi.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Kokomi.png",
+  "original_name": "Sangonomiya Kokomi",
+  "bytes": 142782,
+  "pixels": "1100x689",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/sayu.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Sayu.png",
+  "original_name": "Sayu",
+  "bytes": 84250,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/sethos.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Sethos.png",
+  "original_name": "Sethos",
+  "bytes": 217498,
+  "pixels": "1100x680",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/shenhe.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Shenhe.png",
+  "original_name": "Shenhe",
+  "bytes": 127172,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/shikanoinheizou.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Heizo.png",
+  "original_name": "Shikanoin Heizou",
+  "bytes": 86736,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/sigewinne.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Sigewinne.png",
+  "original_name": "Sigewinne",
+  "bytes": 135726,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/skirk.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_SkirkNew.png",
+  "original_name": "Skirk",
+  "bytes": 126572,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/sucrose.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Sucrose.png",
+  "original_name": "Sucrose",
+  "bytes": 146724,
+  "pixels": "1100x665",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/tartaglia.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Tartaglia.png",
+  "original_name": "Tartaglia",
+  "bytes": 132340,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/thoma.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Tohma.png",
+  "original_name": "Thoma",
+  "bytes": 95692,
+  "pixels": "1100x533",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/tighnari.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Tighnari.png",
+  "original_name": "Tighnari",
+  "bytes": 133222,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/valeriy.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Valeriy.png",
+  "original_name": "Valeriy",
+  "bytes": 117452,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/varesa.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Varesa.png",
+  "original_name": "Varesa",
+  "bytes": 118744,
   "pixels": "1100x550",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -1419,7 +2251,39 @@
   "file": "assets/character-splash-art/varka.webp",
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Varka.png",
   "original_name": "Varka",
-  "bytes": 146956,
+  "bytes": 155896,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/venti.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Venti.png",
+  "original_name": "Venti",
+  "bytes": 114974,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/vesna.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Vesna.png",
+  "original_name": "Vesna",
+  "bytes": 160046,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/vodyanitsa.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Vodyanitsa.png",
+  "original_name": "Vodyanitsa",
+  "bytes": 145976,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/wanderer.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Wanderer.png",
+  "original_name": "Wanderer",
+  "bytes": 105976,
   "pixels": "1100x550",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
@@ -1427,7 +2291,127 @@
   "file": "assets/character-splash-art/wriothesley.webp",
   "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Wriothesley.png",
   "original_name": "Wriothesley",
-  "bytes": 186644,
+  "bytes": 199056,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/xiangling.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Xiangling.png",
+  "original_name": "Xiangling",
+  "bytes": 78414,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/xianyun.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Liuyun.png",
+  "original_name": "Xianyun",
+  "bytes": 230072,
+  "pixels": "1100x669",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/xiao.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Xiao.png",
+  "original_name": "Xiao",
+  "bytes": 161064,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/xilonen.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Xilonen.png",
+  "original_name": "Xilonen",
+  "bytes": 149160,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/xingqiu.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Xingqiu.png",
+  "original_name": "Xingqiu",
+  "bytes": 86084,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/xinyan.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Xinyan.png",
+  "original_name": "Xinyan",
+  "bytes": 239790,
+  "pixels": "1100x658",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/yaemiko.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Yae.png",
+  "original_name": "Yae Miko",
+  "bytes": 102388,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/yanfei.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Feiyan.png",
+  "original_name": "Yanfei",
+  "bytes": 261224,
+  "pixels": "1100x915",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/yaoyao.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Yaoyao.png",
+  "original_name": "Yaoyao",
+  "bytes": 58266,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/yelan.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Yelan.png",
+  "original_name": "Yelan",
+  "bytes": 142930,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/yoimiya.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Yoimiya.png",
+  "original_name": "Yoimiya",
+  "bytes": 138476,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/yumemizukimizuki.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Mizuki.png",
+  "original_name": "Yumemizuki Mizuki",
+  "bytes": 83642,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/yunjin.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Yunjin.png",
+  "original_name": "Yun Jin",
+  "bytes": 63358,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/zhongli.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Zhongli.png",
+  "original_name": "Zhongli",
+  "bytes": 81574,
+  "pixels": "1100x550",
+  "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
+ },
+ {
+  "file": "assets/character-splash-art/zibai.webp",
+  "source": "https://enka.network/ui/UI_Gacha_AvatarImg_Zibai.png",
+  "original_name": "Zibai",
+  "bytes": 176018,
   "pixels": "1100x550",
   "credit": "Game artwork (c) HoYoverse / COGNOSPHERE, via public asset mirror"
  },
