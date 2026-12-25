@@ -100,6 +100,7 @@ export function createRoster(ctx) {
     const bestSet = character.build?.artifacts?.[0]?.sets?.[0] || null;
     const splash = splashImage(character, {
       className: "char-card__splash",
+      loading: "lazy",
       style: { objectPosition: splashFocus(character.id) }
     });
     const portrait = splash || portraitImage(character, { className: "char-card__portrait" });
