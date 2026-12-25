@@ -23,14 +23,18 @@
 /* splash-art hero: the plate the character stands on */
 .sheet__hero {
   position: relative;
+  grid-column: 1 / -1;
   width: 100%;
   /* padding trick, not aspect-ratio: the rail is a flex column and a
      flex item's height cannot be trusted to follow aspect-ratio */
   height: 0;
-  padding-block-end: 80%;
+  padding-block-end: 50%;
   border: 1px solid var(--art-ring);
   border-radius: var(--r-3);
-  background: var(--art-plate);
+  background-color: var(--art-plate);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   overflow: hidden;
   isolation: isolate;
   box-shadow: var(--shadow-card);
@@ -42,7 +46,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center;
   transition: transform var(--dur-3) var(--ease);
 }
 .sheet__hero:hover img { transform: scale(1.03); }
@@ -51,7 +55,7 @@
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(to top, color-mix(in srgb, var(--bg) 82%, transparent) 0%, transparent 46%);
+  background: linear-gradient(to top, color-mix(in srgb, var(--bg) 72%, transparent) 0%, transparent 22%);
   pointer-events: none;
 }
 .sheet__hero .stars.art { inset-block-end: 12px; }

@@ -4,7 +4,7 @@ import { pad2 } from "../utils/text-formatters.js";
 import {
   elementVar, elementStyle, monogram, elementBadge, weaponBadge, statusBadge, starsLine
 } from "./character-badges-and-monograms.js";
-import { portraitImage, splashImage, splashFocus, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
+import { portraitImage, splashPath, weaponIcon, artifactIcon, elementIcon } from "./artwork-images.js";
 import { section } from "./section-headings.js";
 import { materialsCalculator, materialIcon } from "./materials-calculator.js";
 import { voiceLinesSection } from "./voice-lines-section.js";
@@ -112,8 +112,8 @@ export function renderDossier(character, { characters, onSelect, travelerElement
   const talents = activeForm ? activeForm.talents : character.talents;
   const books = activeForm ? activeForm.talentBooks : character.talentBooks;
   const weekly = activeForm ? activeForm.weeklyBoss : character.weeklyBoss;
+  const hero = railArt(character);
   const rail = el("aside.sheet__rail", {}, [
-    railArt(character),
     el("div", {}, [
       el("h1.sheet__name", { id: "dossier-title", text: character.name }),
       character.title ? el("p.sheet__title", { text: character.title }) : null
@@ -257,20 +257,20 @@ export function renderDossier(character, { characters, onSelect, travelerElement
   // what the character says: loaded once the page is on screen
   body.append(voiceLinesSection(character));
 
-  wrap.append(rail, body);
+  wrap.append(hero, rail, body);
   return wrap;
 }
 
-// The picture at the top of the rail: splash art when there is some, the
+// The picture across the top of the page: splash art when there is some, the
 // portrait when there is not, and the monogram only when neither exists.
 function railArt(character) {
-  const splash = splashImage(character, {
-    className: "sheet__hero__img",
-    style: { objectPosition: splashFocus(character.id) }
-  });
-  if (splash) {
-    return el("div.sheet__hero", { style: elementStyle(character.element) }, [
-      splash,
+  const art = splashPath(character.id);
+  if (art) {
+    return el("div.sheet__hero", {
+      style: { ...elementStyle(character.element), backgroundImage: `url("${art}")` },
+      role: "img",
+      "aria-label": character.name
+    }, [
       starsLine(character, { variant: "art" })
     ]);
   }
