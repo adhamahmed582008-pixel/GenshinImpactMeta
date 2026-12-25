@@ -121,11 +121,11 @@
   --shadow-card-hover: 0 1px 0 rgba(255, 255, 255, 0.07), 0 34px 70px -38px rgba(0, 0, 0, 1);
   --shadow-drawer: 0 30px 80px -40px rgba(0, 0, 0, 0.95);
 
-  /* ambient light behind the whole page, no image files */
-  --ambient:
-    radial-gradient(60rem 40rem at 12% -6%, rgba(124, 196, 238, 0.10), transparent 62%),
-    radial-gradient(48rem 34rem at 92% 4%, rgba(233, 189, 114, 0.10), transparent 60%),
-    radial-gradient(52rem 40rem at 70% 96%, rgba(177, 131, 255, 0.08), transparent 64%);
+  /* the page background: one drawn picture (a gold vision wheel, a constellation
+     web and one cold light shaft) plus a vignette that keeps the edges quiet.
+     assets/page-background-night.jpg is made by tools/make-page-background.py */
+  --page-art: url("../assets/page-background-night.jpg");
+  --ambient: radial-gradient(150% 110% at 50% 0%, transparent 42%, rgba(3, 5, 10, 0.66) 100%);
   --grain: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.012) 0 1px, transparent 1px 3px);
 
   /* artwork frames: the plate a portrait sits on */
@@ -168,6 +168,7 @@
   --ambient:
     radial-gradient(58rem 38rem at 10% -8%, rgba(160, 130, 80, 0.14), transparent 62%),
     radial-gradient(46rem 32rem at 94% 2%, rgba(120, 150, 180, 0.12), transparent 60%);
+  --page-art: none;
   --grain: repeating-linear-gradient(0deg, rgba(20, 22, 26, 0.018) 0 1px, transparent 1px 3px);
 
   --el-anemo: #1f8a68;

@@ -163,3 +163,13 @@ marked as gaps on the page. Every dossier names the source its rows came from.
 
 The data files are committed as ES modules. The generator scripts are not part of the
 project and are not shipped with it; the site is HTML, CSS and vanilla JavaScript only.
+
+## Page background and link preview
+
+`assets/page-background-night.jpg` is drawn by a script, not a photograph or a stock image:
+a deep navy field with a gold vision wheel cut off by the top right corner, a thin constellation
+web, one cold light shaft from the top left and a vignette over it. `css/design-tokens.css`
+places it under the vignette and grain; the parchment theme has no picture layer.
+
+`assets/social-preview.png` is the 1200x630 image the link preview uses. `index.html` points
+Open Graph and Twitter tags at it with absolute URLs, because previews need an absolute path.

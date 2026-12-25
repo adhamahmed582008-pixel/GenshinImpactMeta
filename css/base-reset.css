@@ -26,9 +26,11 @@ html {
 body {
   min-height: 100vh;
   background-color: var(--bg);
-  background-image: var(--ambient), var(--grain);
-  background-attachment: fixed, fixed;
-  background-repeat: no-repeat, repeat;
+  background-image: var(--ambient), var(--grain), var(--page-art);
+  background-attachment: fixed, fixed, fixed;
+  background-repeat: no-repeat, repeat, no-repeat;
+  background-position: center top, left top, center top;
+  background-size: auto, auto, cover;
   color: var(--ink);
   font-family: var(--font-ui);
   font-size: var(--fs-300);
