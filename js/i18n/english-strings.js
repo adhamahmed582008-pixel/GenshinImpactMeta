@@ -137,6 +137,7 @@ export default {
   "teams.rotation": "Rotation",
   "teams.notes": "Notes",
   "teams.none": "No team data for this character yet.",
+  "teams.loading": "Loading teams…",
   "teams.source": "Teams source",
   "teams.slotSwap": "or",
   "teams.compCount": "{n} comps",

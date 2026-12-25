@@ -4,9 +4,26 @@ import { elementStyle } from "./character-badges-and-monograms.js";
 import { portraitImage } from "./artwork-images.js";
 import { initials } from "../utils/text-formatters.js";
 import { section } from "./section-headings.js";
+import { teamArchetypeCounts } from "../data/teams/index.js";
 // Teams view: archetypes, compositions with swaps, and ordered rotations.
 // Every slot shows the character's portrait; the swaps sit under it.
+// One character's teams are loaded only when that character is opened.
 
+
+async function loadTeams(character) {
+  if (!teamArchetypeCounts[character.id]) return null;
+  try {
+    const module = await import(`../data/teams/${character.id}.js`);
+    return module.default;
+  } catch {
+    return null;
+  }
+}
+
+function slotLabel(slot, main) {
+  const first = String(slot.raw || "").split(" / ")[0].trim();
+  return first || main.name;
+}
 
 function slotBlock(slot, byId) {
   const picks = (slot.ids || []).map((id) => byId.get(id)).filter(Boolean);
@@ -25,7 +42,7 @@ function slotBlock(slot, byId) {
     el("div.slot__frame", {}, [
       portrait || el("span.slot__glyph", { text: initials(main.name) })
     ]),
-    el("span.slot__name", { text: main.name }),
+    el("span.slot__name", { text: slotLabel(slot, main) }),
     rest.length
       ? el("div.slot__swaps", {}, [
           el("span.slot__swap-label", { text: t("teams.slotSwap") }),
@@ -73,51 +90,64 @@ function rotationBlock(rotations) {
   ]);
 }
 
-export function renderTeams(character, { teamsByCharacter, rosterIndex, onSelectCharacter }) {
-  const byId = new Map(rosterIndex.map((character) => [character.id, character]));
-  const entry = teamsByCharacter[character.id];
+function archetypeBlock(archetype, byId) {
+  const compCount = archetype.comps?.length || 0;
+  const paired = compCount > 0 && compCount === (archetype.rotations?.length || 0);
+  return el("section.section", {}, [
+    el("div.section__head", {}, [
+      el("h2.section__title", { text: archetype.archetype }),
+      el("span.section__note", { text: t("teams.compCount", { n: compCount }) })
+    ]),
+    compCount
+      ? el("div.team-comps", {}, archetype.comps.map((comp, i) =>
+          compCard(comp, byId, paired ? archetype.rotations[i] : null)))
+      : null,
+    paired ? null : rotationBlock(archetype.rotations),
+    archetype.notes?.length
+      ? el("ul", { style: { display: "grid", gap: "6px", marginBlockStart: "var(--s-3)" } },
+          archetype.notes.map((note) => el("li.table__note", { text: `— ${note}` })))
+      : null
+  ]);
+}
 
-  if (!entry?.teams?.length) {
-    return el("div.callout", {}, [
+function sourceNote(source) {
+  return el("div.callout", {}, [
+    el("span.callout__tag", { text: t("teams.source") }),
+    el("span", {}, [
+      el("strong", { text: source.name }),
+      ` · ${source.updatedFor || "—"}`,
+      source.url ? el("a", { href: source.url, target: "_blank", rel: "noopener", text: " ↗" }) : null
+    ])
+  ]);
+}
+
+function emptyNote() {
+  return el("div.callout", {}, [
+    el("span.callout__tag", { text: t("status.needsUpdate") }),
+    el("span", { text: t("teams.none") })
+  ]);
+}
+
+export function renderTeams(character, { rosterIndex, onSelectCharacter }) {
+  const byId = new Map(rosterIndex.map((item) => [item.id, item]));
+  const body = el("div.sheet__body", {}, [
+    el("div.callout", {}, [
       el("span.callout__tag", { text: t("status.needsUpdate") }),
-      el("span", { text: t("teams.none") })
-    ]);
-  }
+      el("span", { text: t("teams.loading") })
+    ])
+  ]);
 
-  const blocks = entry.teams.map((archetype) => {
-    const compCount = archetype.comps?.length || 0;
-    const paired = compCount > 0 && compCount === (archetype.rotations?.length || 0);
-    return el("section.section", {}, [
-      el("div.section__head", {}, [
-        el("h2.section__title", { text: archetype.archetype }),
-        el("span.section__note", { text: t("teams.compCount", { n: compCount }) })
-      ]),
-      compCount
-        ? el("div.team-comps", {}, archetype.comps.map((comp, i) =>
-            compCard(comp, byId, paired ? archetype.rotations[i] : null)))
-        : null,
-      paired ? null : rotationBlock(archetype.rotations),
-      archetype.notes?.length
-        ? el("ul", { style: { display: "grid", gap: "6px", marginBlockStart: "var(--s-3)" } },
-            archetype.notes.map((note) => el("li.table__note", { text: `— ${note}` })))
-        : null
-    ]);
+  loadTeams(character).then((entry) => {
+    clear(body);
+    if (!entry?.teams?.length) {
+      body.append(emptyNote());
+      return;
+    }
+    append(body, entry.teams.map((archetype) => archetypeBlock(archetype, byId)));
+    if (entry.source) body.append(sourceNote(entry.source));
   });
 
-  const wrap = el("div.sheet__body", {}, blocks);
-
-  if (entry.source) {
-    wrap.append(el("div.callout", {}, [
-      el("span.callout__tag", { text: t("teams.source") }),
-      el("span", {}, [
-        el("strong", { text: entry.source.name }),
-        ` · ${entry.source.updatedFor || "—"}`,
-        entry.source.url ? el("a", { href: entry.source.url, target: "_blank", rel: "noopener", text: " ↗" }) : null
-      ])
-    ]));
-  }
-
-  return wrap;
+  return body;
 }
 
 export { clear, section };

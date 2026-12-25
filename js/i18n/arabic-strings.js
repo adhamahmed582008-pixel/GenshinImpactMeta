@@ -136,6 +136,7 @@ export default {
   "teams.comp": "التشكيلة",
   "teams.rotation": "التتابع",
   "teams.notes": "ملاحظات",
+  "teams.loading": "جارٍ تحميل الفرق…",
   "teams.none": "لا توجد بيانات فرق لهذه الشخصية بعد.",
   "teams.source": "مصدر الفرق",
   "teams.slotSwap": "أو",

@@ -2,7 +2,6 @@
 
 import { characters, featuredIds, PATCH } from "./data/character-dossiers.js";
 import { talentBookSets } from "./data/talent-book-domains.js";
-import { teamsByCharacter } from "./data/team-compositions.js";
 import { loreGraph } from "./data/lore-graph.js";
 import { rosterIndex } from "./data/roster-index.js";
 import { setLocale, getLocale, t, translateDom, toggleLocale } from "./i18n/translation.js";
@@ -229,7 +228,6 @@ function renderTeamsView() {
   teamsPicker.setActive(character.id);
   clear(dom.teamsBody);
   dom.teamsBody.append(renderTeams(character, {
-    teamsByCharacter,
     rosterIndex,
     onSelectCharacter: (id) => goTo("dossier", id)
   }));

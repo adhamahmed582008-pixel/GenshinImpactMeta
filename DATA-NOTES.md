@@ -7,10 +7,8 @@ where each number came from, what is complete, and what is still open.
 
 - Game version: **7.3 "The World She Loves"**, live since 2026-12-16.
 - Data snapshot date: **2026-12-24**.
-- Roster in the app: **five characters** — Flins, Mitya, Varka, Wriothesley, Neuvillette.
-- The wider game roster (128 entries = 124 characters + Traveler and Manekin pairs) is kept as a
-  light index in `js/data/roster-index.js` so team slots and lore edges can name people who do
-  not have a dossier yet.
+- Roster in the app: **all 128 entries** — 124 characters plus the Traveler and the Manekin pair — each with a full profile.
+- Teams are one small file per character in `js/data/teams/`, loaded only when that character's teams are opened.
 
 ## Sources
 
@@ -22,13 +20,27 @@ where each number came from, what is complete, and what is still open.
 | Artifact sets and set bonuses | genshin-db v7.3 (`artifacts`) | raw JSON |
 | Weapons, base ATK, substat, R1 passive | genshin-db v7.3 (`weapons`) | raw JSON |
 | Release dates | Genshin wiki roster page (fextralife), last edited 2026-12-18 | parsed from the roster table |
-| Builds, talent priority, teams, rotations | Keqing Mains quick guides (123 guides fetched) | parsed; each character keeps its guide's own "updated for" version |
+| Builds, talent priority | Keqing Mains quick guides (123 guides fetched) | parsed; each character keeps its guide's own "updated for" version |
+| Teams and rotations | Keqing Mains quick guides, read as markdown from the guide pages (123 guides, plus 38 long ones read in full) | parsed per archetype; 120 of 128 characters have teams |
 | Mitya's build and teams | Mobalytics build guide, 2026-12-21 (KQM has no guide for him yet; their TCL page says findings are not added) | transcribed by hand into `overrides.json` |
 | Lore mention edges | genshin-db v7.3 (`voiceovers`), in-game "About X" lines | parsed, line text kept |
 | Character portraits, splash art, weapon icons, artifact set icons | gi.yatta.moe asset mirror (internal icon names from its public avatar / weapon / reliquary indexes); artifact set icons come from enka.network, which carries the relic icons yatta does not | downloaded, alpha-trimmed, downscaled to WebP |
 | Element glyphs | Genshin Impact Wiki (genshin-impact.fandom.com), `File:Element <Name>.svg` | downloaded as SVG |
 
+### What is still missing
+
+- Teams: 8 characters have no team section we could read: Anastasya, Danica, Manekin, Manekina,
+  Valeriy, Vesna, Xinyan and Lisa. Lisa's guide lists only slot templates with no comps; Xinyan
+  and the six new Nod-Krai names have no Keqing Mains quick guide at all. Their teams view says
+  so plainly instead of showing a made-up comp.
+- Voice lines: 31 characters are newer than the genshin-db voice line data.
+- Builds: the six new Nod-Krai characters and the Traveler pair have no artifact or weapon rows;
+  every other character has them.
+
 ## Coverage for the five
+
+Every character's profile shows the same sections; a section with no source data says so instead
+of showing an empty box. The five the site opens on:
 
 | Character | Identity + materials | Build | Teams |
 | --- | --- | --- | --- |
