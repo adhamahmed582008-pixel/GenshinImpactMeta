@@ -24,6 +24,7 @@ where each number came from, what is complete, and what is still open.
 | Teams and rotations | Keqing Mains quick guides, read as markdown from the guide pages (123 guides, plus 38 long ones read in full) | parsed per archetype; 120 of 128 characters have teams |
 | Mitya's build and teams | Mobalytics build guide, 2026-12-21 (KQM has no guide for him yet; their TCL page says findings are not added) | transcribed by hand into `overrides.json` |
 | Lore mention edges | genshin-db v7.3 (`voiceovers`), in-game "About X" lines | parsed, line text kept |
+| Voice lines for characters newer than genshin-db | Genshin Impact Wiki, each character's `<Name>/Voice-Overs` page | parsed from the line table; friendship requirements kept as the unlock badge |
 | Character portraits, splash art, weapon icons, artifact set icons | gi.yatta.moe asset mirror (internal icon names from its public avatar / weapon / reliquary indexes); artifact set icons come from enka.network, which carries the relic icons yatta does not | downloaded, alpha-trimmed, downscaled to WebP |
 | Element glyphs | Genshin Impact Wiki (genshin-impact.fandom.com), `File:Element <Name>.svg` | downloaded as SVG |
 
@@ -33,7 +34,9 @@ where each number came from, what is complete, and what is still open.
   Valeriy, Vesna, Xinyan and Lisa. Lisa's guide lists only slot templates with no comps; Xinyan
   and the six new Nod-Krai names have no Keqing Mains quick guide at all. Their teams view says
   so plainly instead of showing a made-up comp.
-- Voice lines: 31 characters are newer than the genshin-db voice line data.
+- Voice lines: 126 of 128 characters have them. The 29 that genshin-db does not cover yet come
+  from the Genshin Impact Wiki. Manekin and Manekina have no wiki voice-over page, so their
+  profile says there are none recorded.
 - Builds: the six new Nod-Krai characters and the Traveler pair have no artifact or weapon rows;
   every other character has them.
 
