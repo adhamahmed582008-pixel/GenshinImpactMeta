@@ -171,5 +171,6 @@ a deep navy field with a gold vision wheel cut off by the top right corner, a th
 web, one cold light shaft from the top left and a vignette over it. `css/design-tokens.css`
 places it under the vignette and grain; the parchment theme has no picture layer.
 
-`assets/social-preview.png` is the 1200x630 image the link preview uses. `index.html` points
-Open Graph and Twitter tags at it with absolute URLs, because previews need an absolute path.
+The link preview is text only: `index.html` carries the title and description in the plain
+description tag and in the Open Graph and Twitter tags, with `twitter:card` set to `summary`.
+There is deliberately no preview image, so no `og:image` and no `twitter:image`.
